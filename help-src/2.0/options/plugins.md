@@ -3,6 +3,8 @@ order: 100
 
 The **Event Plugins** tab lists the plugins in MaLa's `plugins` folder. A plugin is a `.mplugin` file that reacts to what MaLa does -- a game starting, a game selected, the screensaver -- to drive LED boards, displays, sounds or anything else.
 
+![The Event Plugins tab](plugins.png)
+
 ## Using plugins {#using}
 
 1. Put the `.mplugin` file in the `plugins` folder in MaLa's folder.

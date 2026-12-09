@@ -12,6 +12,9 @@
 .sidebar a.here{color:var(--neon-g)}
 main h2{margin-top:1.8rem}
 main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
 .help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
 @media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
 </style></head>
@@ -22,6 +25,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/getting-started.html">Getting started</a></p>
 <p><a href="/help/2.0/" class="here">Help home</a></p>
 <p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
@@ -44,6 +50,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <tr><td>Upgrade from MaLa 1.x</td><td><a href="#upgrade">Upgrading from MaLa 1.x</a> below</td></tr>
 <tr><td>Fix a problem</td><td><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></td></tr>
 <tr><td>Look up a setting</td><td>The Options pages below, one for each tab</td></tr>
+<tr><td>Build a menu tree</td><td><a href="/help/2.0/tree/">The MaLa Tree</a></td></tr>
+<tr><td>Edit a game list by hand</td><td><a href="/help/2.0/game-list-editor/">The Game List Editor</a></td></tr>
+<tr><td>Look up a placeholder or a file</td><td><a href="/help/2.0/reference/">Placeholders and files</a></td></tr>
 </table>
 <h2 id="options">The Options window</h2>
 <p>Right-click anywhere in MaLa and choose <strong>Options</strong>. Use a mouse and keyboard here; the joystick is for playing. Each tab has its own help page:</p>
@@ -70,10 +79,10 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p>These come in the same download, next to <code>MaLa.exe</code>:</p>
 <table class="cmd-table">
 <tr><th>Program</th><th>What it does</th></tr>
-<tr><td><code>MalaGamelist.exe</code></td><td>Game List Editor (also opened from <span class="opt-path">Options &rarr; Game Lists</span>)</td></tr>
+<tr><td><code>MalaGamelist.exe</code></td><td><a href="/help/2.0/game-list-editor/">Game List Editor</a> (also opened from <span class="opt-path">Options &rarr; Game Lists</span>)</td></tr>
 <tr><td><code>MalaLayout.exe</code></td><td>Layout Editor</td></tr>
 <tr><td><code>MalaAttractMode.exe</code></td><td>LED attract mode and control panel editor</td></tr>
-<tr><td><code>MalaTree.exe</code></td><td>Tree Editor (also opened from <span class="opt-path">Options &rarr; GUI &rarr; Layout</span>)</td></tr>
+<tr><td><code>MalaTree.exe</code></td><td><a href="/help/2.0/tree/">Tree Editor</a> (also opened from <span class="opt-path">Options &rarr; GUI &rarr; Layout</span>)</td></tr>
 <tr><td><code>MaLaControlCmd.exe</code></td><td>Control a running MaLa from a script, a shortcut or a Stream Deck button; <code>MaLaControlCmd.exe --help</code> lists the commands</td></tr>
 <tr><td><code>MaLaControlGui.exe</code></td><td>The same controls as buttons</td></tr>
 <tr><td><code>MaLaPluginTester.exe</code></td><td>Tests event plugins (for plugin writers)</td></tr>

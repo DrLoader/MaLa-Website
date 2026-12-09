@@ -68,6 +68,36 @@ Plugins keep their own settings files, which MaLa can't check. Open each plugin'
 
 Yes, if you installed 2.0 in a copy: your original folder is untouched, so just run 1.x from there. MaLa 1.x can't read some of the files MaLa 2.0 writes, so don't point 1.x at a 2.0 folder. MaLa 2.0 also saved your 1.x files in the `v1_backup` folder of the copy.
 
+## Questions {#questions}
+
+### How do I get back to Options? {#options}
+
+Right-click anywhere in MaLa and choose **Options**. If you've set a key for it on [[Controller > Keyboard > Options]], press that instead.
+
+### Does MaLa work with my keyboard encoder (I-PAC and others)? {#encoders}
+
+Yes. An encoder sends keys, so set the keys on [[Controller > Keyboard]]. If your encoder can be programmed from a command line, MaLa can also load a key layout per emulator or game: see [Controller](/help/2.0/options/controller/#encoder).
+
+### Does MaLa support the LEDWiz? {#ledwiz}
+
+Yes, through a plugin. See the [Plugins page](/plugins.html) and [Event Plugins](/help/2.0/options/plugins/).
+
+### Can I change the names of games? {#names}
+
+Yes, with the [Game List Editor](/help/2.0/game-list-editor/).
+
+### Can each emulator or game list have its own layout? {#layout-per-list}
+
+Yes: see [Layout names for Auto layout switch](/help/2.0/options/gui/#layout-switch).
+
+### Can I move MaLa to another folder or PC? {#move}
+
+Yes. Everything MaLa keeps is in its own folder. Make the paths relative first ([[Backup / Paths > Paths]]), so the copy doesn't keep using the old folder. See [Backup / Paths](/help/2.0/options/backup-and-paths/#paths).
+
+### Which picture, video and music formats work? {#formats}
+
+See the [reference page](/help/2.0/reference/#formats).
+
 ## Sending a log {#log}
 
 MaLa writes `MaLa.log` in its own folder. When something goes wrong:

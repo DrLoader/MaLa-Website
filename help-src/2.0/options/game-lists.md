@@ -5,6 +5,8 @@ The **Game Lists** tab manages the game lists of each emulator. Pick the **Emula
 
 **All Games** is built by MaLa from the games it finds (for MAME, from `mame.xml` and your ROM folder). Your own lists hold the games you add to them, with the **Add game** key or the Game List Editor.
 
+![The Game Lists tab](game-lists.png)
+
 ## Games {#games}
 
 | Setting | What it does |

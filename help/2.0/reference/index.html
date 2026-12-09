@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - Reference: placeholders and files</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html" class="active">Support</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/" class="here">Placeholders and files</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#placeholders">Command-line placeholders</a><br><a href="#files">MaLa&rsquo;s files</a><br><a href="#formats">Pictures, videos and music</a><br><a href="#windows">Windows settings MaLa changes</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a></div><h1>Reference: placeholders and files</h1>
+<h2 id="placeholders">Command-line placeholders</h2>
+<p>MaLa replaces these in a command line before it runs the program.</p>
+<table class="cmd-table">
+<tr><th>Placeholder</th><th>Becomes</th><th>Where</th></tr>
+<tr><td><code>%path%</code></td><td>The folder the game&rsquo;s ROM file is in</td><td>MAME, other emulators, pre and post commands</td></tr>
+<tr><td><code>%rom%</code></td><td>The ROM name, without extension</td><td>Everywhere, including the control panel viewer</td></tr>
+<tr><td><code>%parent%</code></td><td>The parent ROM of a clone</td><td>Everywhere, including the control panel viewer</td></tr>
+<tr><td><code>%ext%</code></td><td>The ROM file&rsquo;s extension</td><td>MAME, other emulators, pre and post commands</td></tr>
+<tr><td><code>%config%</code></td><td>The encoder config file, with extension</td><td>Keyboard encoder programming</td></tr>
+</table>
+<p>Example for an emulator: <code>"%path%\%rom%.%ext%"</code>. MaLa passes your command line exactly as you type it, so put quotes round anything that may contain a space.</p>
+<h2 id="files">MaLa&rsquo;s files</h2>
+<p>Everything MaLa keeps is in its own folder: copying the whole folder copies your setup. <span class="opt-path">Options &rarr; Backup / Paths</span> backs these files up.</p>
+<table class="cmd-table">
+<tr><th>File</th><th>Holds</th></tr>
+<tr><td><code>mala.ini</code></td><td>MaLa&rsquo;s settings</td></tr>
+<tr><td><code>*.mlg</code></td><td>MAME game lists</td></tr>
+<tr><td><code>*.mlb</code></td><td>MAME BIOS list</td></tr>
+<tr><td><code>mala.mle</code></td><td>Your other emulators</td></tr>
+<tr><td><code>*.ml0</code>, <code>*.ml1</code> ...</td><td>Game lists of other emulators</td></tr>
+<tr><td><code>*.mll</code></td><td>Layouts</td></tr>
+<tr><td><code>*.mlt</code></td><td>The tree</td></tr>
+<tr><td><code>*.mlf</code></td><td>Filter sets</td></tr>
+<tr><td><code>*.mls</code></td><td>Controller setups</td></tr>
+<tr><td><code>*.mld</code></td><td>LCD screens</td></tr>
+<tr><td><code>*.mlx</code>, <code>*.mlc</code></td><td>LED config and LED attract mode (<code>.mlc</code> is the MaLa 1.x format; MaLa 2.0 upgrades it and keeps the original)</td></tr>
+<tr><td><code>*.mli</code></td><td>Info window pages</td></tr>
+<tr><td><code>*.mlj</code></td><td>Jukebox lists</td></tr>
+<tr><td><code>*.mln</code></td><td>Game name files from the Game List Editor</td></tr>
+<tr><td><code>*.clc</code></td><td>MAME command-line conditions (the <strong>Advanced</strong> button on <span class="opt-path">MAME Config &rarr; Basics</span>)</td></tr>
+<tr><td><code>mala.pls</code></td><td>The background music playlist</td></tr>
+<tr><td><code>selection.ini</code></td><td>The last selected list and game</td></tr>
+<tr><td><code>Most Played Games.ini</code></td><td>Play counts for Most played</td></tr>
+<tr><td><code>emulator_presets.ini</code></td><td>Your own emulator presets (optional)</td></tr>
+<tr><td><code>*.mlp</code>, <code>*.pnx</code>, <code>*.pnl</code></td><td>Settings of the Layout Editor and the Attract Mode Editor</td></tr>
+<tr><td><code>MaLaMultiMon.ini</code></td><td>MaLaMultiMon&rsquo;s screen setup</td></tr>
+<tr><td><code>MaLa.log</code>, <code>MaLa.1.log</code> ...</td><td>The log (<a href="/help/2.0/options/logging/">Credits, Help and Logging</a>)</td></tr>
+<tr><td><code>plugins\*.mplugin</code></td><td>Event plugins</td></tr>
+<tr><td><code>backups\</code></td><td>Your backups</td></tr>
+<tr><td><code>v1_backup\</code></td><td>Your MaLa 1.x files, saved the first time MaLa 2.0 started in a folder copied from 1.x</td></tr>
+</table>
+<h2 id="formats">Pictures, videos and music</h2>
+<ul><li><strong>Pictures:</strong> PNG, JPG, GIF and BMP.</li><li><strong>Videos:</strong> AVI, MP4 and animated GIF. No codec packs needed.</li><li><strong>Music and sounds:</strong> MP3, MP2, MP1, OGG, WAV and AIFF.</li></ul>
+<h2 id="windows">Windows settings MaLa changes</h2>
+<p>Almost nothing outside its folder. Two options change Windows settings for your Windows user: <strong>Start with windows</strong> (a startup entry in the registry; MaLa 2.0 switches it on the first time it starts, and you can switch it off) and <strong>Start MaLa sooner</strong> (Windows&rsquo; startup delay, only if you tick it; unticking it puts it back). Both are on <span class="opt-path">GUI &rarr; MaLa Start</span>.</p>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>

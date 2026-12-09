@@ -25,6 +25,8 @@ The body is a small Markdown subset:
                                     TIP, WARNING, IMPORTANT also work)
   **bold**  `code`  [text](url)    inline
   [[Menu > Path]]                  an Options path, shown highlighted
+  ![Caption](mame.png)             a picture on a line of its own, from
+                                    help-src/2.0/images/ (copied to help/2.0/images/)
   <raw html>                       a line starting with < is passed through
 
 The addresses are a public interface: MaLa 2.0's Help button opens
@@ -128,6 +130,18 @@ def convert(body):
             if level == 2:
                 toc.append((hid, text))
             out.append('<h%d id="%s">%s</h%d>' % (level, hid, inline(text), level))
+            i += 1
+            continue
+        im = re.fullmatch(r'!\[([^\]]*)\]\(([^)\s]+)\)', s)
+        if im:
+            flush_para()
+            alt, src = im.group(1), im.group(2)
+            if not src.startswith('/'):
+                if not os.path.exists(os.path.join(SRC, 'images', src)):
+                    sys.exit('Picture not found: help-src/2.0/images/' + src)
+                src = BASE + 'images/' + src
+            out.append('<figure class="help-shot"><img src="%s" alt="%s" loading="lazy">'
+                       '<figcaption>%s</figcaption></figure>' % (src, html.escape(alt), inline(alt)))
             i += 1
             continue
         if s.startswith('<'):
@@ -267,6 +281,12 @@ def render(page, pages, template):
 def main():
     template = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read().replace('\r\n', '\n')
     pages = collect()
+    imgdir = os.path.join(SRC, 'images')
+    if os.path.isdir(imgdir):
+        import shutil
+        os.makedirs(os.path.join(OUT, 'images'), exist_ok=True)
+        for name in sorted(os.listdir(imgdir)):
+            shutil.copy2(os.path.join(imgdir, name), os.path.join(OUT, 'images', name))
     written = []
     for page in pages:
         rel = page['url'][len('/'):]

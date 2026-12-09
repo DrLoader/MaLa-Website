@@ -4,6 +4,8 @@ order: 110
 
 The **Credits, Help and Logging** tab has the credits, links to this website and the forum, and the setting for MaLa's log file.
 
+![Credits, Help and Logging. In a beta the logging level is locked at Debug.](logging.png)
+
 ## The log file {#log}
 
 MaLa writes what it does to `MaLa.log` in its own folder. When the file gets big, MaLa starts a new one and keeps the older ones as `MaLa.1.log` to `MaLa.4.log`.

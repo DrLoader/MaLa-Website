@@ -7,13 +7,15 @@ The **MAME Config** tab tells MaLa where MAME is, where your ROMs are, and where
 
 ## Basics {#basics}
 
+![The MAME Config tab, Basics](mame.png)
+
 | Setting | What it does |
 |---|---|
 | **Title** | The name shown for MAME in your layout. |
 | **MAME executable** | Your `mame.exe`. Click **...** to pick it; MaLa tells you which MAME it found. **Config** opens `mame.ini` for editing. |
 | **Rom info file (XML)** | MAME's list of every game it knows (`mame.xml`). MaLa needs it to build the MAME game list. **Create** makes it for you from your MAME: say Yes when MaLa offers. It takes a minute or two with a modern MAME. Make it again whenever you update MAME. |
 | **Rom path** | The folder your ROM zips are in. The number box beside it selects one of up to three ROM folders. **Search in subfolders** looks in folders below it too. |
-| **Game Collection Options** | Which games MaLa collects when it builds the game list. |
+| **Game Collection Options** | Which games go into All Games when MaLa builds the list: **only games whose ROMs are found**, **only working games**, **only masters** (no clones), and an **exclude** word that leaves out games by description (`japan` drops the Japanese versions). |
 | **Dos Window state** | How MAME's console window is shown when a game starts. Use **Normal** while testing, so you can read any error MAME prints; **Minimized** or **Hidden** for everyday use. |
 | **Command line** | What MaLa passes to MAME after the program name. Normally just `%rom%`, or `-rp %path% %rom%`. Placeholders: `%path%` (the ROM folder), `%rom%` (the ROM name), `%parent%` (the parent ROM of a clone), `%ext%`. **Advanced** sets extra command-line options for some games only. |
 

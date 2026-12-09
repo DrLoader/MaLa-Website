@@ -5,6 +5,8 @@ The **Hardware** tab is for LED and LCD boards that MaLa drives itself. Connect 
 
 > NOTE: Many LED boards (LEDWiz, for example) are driven by an event plugin instead. Those are set up on [Event Plugins](/help/2.0/options/plugins/), not here.
 
+![The Hardware tab with no board connected](hardware.png)
+
 ## Controller {#controller}
 
 MaLa uses up to two boards: **Primary Hardware** and **Secondary Hardware**. Pick a detected board under **Hardware to allocate** and click **Set** beside the slot; **Clear** frees the slot. Each slot shows the board it was given and how many LEDs it has. **Enable lcd** uses the primary board's LCD, with its **Rows** and **Cols**.

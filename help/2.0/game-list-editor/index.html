@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - The Game List Editor</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html" class="active">Support</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/" class="here">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#adding">Adding games</a><br><a href="#editing">Editing games</a><br><a href="#removing">Removing games</a><br><a href="#saving-names">Saving names</a><br><a href="#saving">Saving</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a></div><h1>The Game List Editor</h1>
+<p>The Game List Editor (<code>MalaGamelist.exe</code>, in the MaLa folder) builds and edits your game lists. Open it from <span class="opt-path">Options &rarr; Game Lists</span> (<strong>Edit game list...</strong>), or start it from the MaLa folder with MaLa closed.</p>
+<p>The left side shows all the games for the selected emulator. The right side is the list you are editing.</p>
+<figure class="help-shot"><img src="/help/2.0/images/game-list-editor.png" alt="The Game List Editor: all games on the left, your list on the right" loading="lazy"><figcaption>The Game List Editor: all games on the left, your list on the right</figcaption></figure>
+<h2 id="adding">Adding games</h2>
+<ul><li>Double-click a game on the left, drag games across, or select them and click the arrows between the two lists.</li><li><strong>Add selection</strong> (MAME): add games by genre, control type and so on.</li><li><strong>Add by name content</strong>: add every game whose name contains some text, such as <code>(Japan)</code> or <code>[U]</code>.</li></ul>
+<h2 id="editing">Editing games</h2>
+<ul><li>Double-click a game in your list to change its name, ROM path and extension.</li><li><strong>Replace part of name</strong>: search and replace part of many game names in one step.</li></ul>
+<h2 id="removing">Removing games</h2>
+<ul><li>Right-click your list and choose <strong>Delete</strong>.</li><li><strong>Remove selection</strong> (MAME): remove games by genre, control type and so on.</li><li><strong>Remove by name content</strong>: remove every game whose name contains some text.</li></ul>
+<h2 id="saving-names">Saving names</h2>
+<p>Your name changes can be saved to a names file (<code>.mln</code>), then loaded into other lists to give the same games the same names &ndash; handy after building a new list. On a very big list this can take a while.</p>
+<h2 id="saving">Saving</h2>
+<p>Save writes the list safely: if the save fails, the file on disk is left as it was, and the editor tells you. Restart MaLa (or say Yes when Options asks to refresh) to see the change.</p>
+<div class="info-box" style="border-color:rgba(0,229,255,.35);background:rgba(0,229,255,.04)"><span class="info-label" style="color:var(--neon-c)">&#9658; NOTE</span>Use the 2.0 Game List Editor with MaLa 2.0. The 1.x editor can&rsquo;t read every file MaLa 2.0 writes.</div>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>

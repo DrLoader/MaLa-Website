@@ -15,6 +15,8 @@ A sound for each event: moving through the list or menu, reaching the end, start
 
 ## Background Music {#music}
 
+![Sounds and Music, Background Music](sounds-and-music.png)
+
 The **playlist** plays while you browse. **Add**, **Delete** and **Clear** change it; **Export** saves it to a file; **Play**, **Stop**, **|<** and **>|** try it out. **Shuffle**, **Repeat playlist** and **Fade in/out** (with **Fade Throttling**: 1 is fastest) set how it plays, and **Save last position on exit** carries on from the same place next time.
 
 If **Use background music from layout** is ticked on [[GUI > Layout]], the layout's music plays instead, and this page says so.

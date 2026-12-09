@@ -12,6 +12,9 @@
 .sidebar a.here{color:var(--neon-g)}
 main h2{margin-top:1.8rem}
 main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
 .help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
 @media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
 </style></head>
@@ -22,6 +25,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/getting-started.html">Getting started</a></p>
 <p><a href="/help/2.0/">Help home</a></p>
 <p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
@@ -36,6 +42,7 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
 </div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#backup">Backup</a><br><a href="#restore">Restore</a><br><a href="#paths">Paths</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; Options</div><h1>Backup / Paths</h1>
 <p>The <strong>Backup / Paths</strong> tab makes and restores backups of your MaLa setup, and changes how the paths in your settings are stored.</p>
+<figure class="help-shot"><img src="/help/2.0/images/backup-and-paths.png" alt="Backup / Paths, the Paths page" loading="lazy"><figcaption>Backup / Paths, the Paths page</figcaption></figure>
 <h2 id="backup">Backup</h2>
 <p>Type a <strong>Name</strong> (and a <strong>Comment</strong> if you like) and click <strong>Backup</strong>. Make one before big changes, or before installing a new version.</p>
 <p>A backup saves MaLa&rsquo;s settings, game lists, layouts, tree, filter sets, controller setups, LCD screens and LED setup: everything MaLa keeps in its own folder, including the Info pages, <code>emulator_presets.ini</code>, and the settings of the Layout Editor and Attract Mode Editor. Hover over the <strong>Backup</strong> button for the full list of files.</p>

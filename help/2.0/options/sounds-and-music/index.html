@@ -12,6 +12,9 @@
 .sidebar a.here{color:var(--neon-g)}
 main h2{margin-top:1.8rem}
 main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
 .help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
 @media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
 </style></head>
@@ -22,6 +25,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/getting-started.html">Getting started</a></p>
 <p><a href="/help/2.0/">Help home</a></p>
 <p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
@@ -42,6 +48,7 @@ main ol li,main ul li{margin-bottom:.4rem}
 <h2 id="event-sounds">Event Sounds</h2>
 <p>A sound for each event: moving through the list or menu, reaching the end, starting and quitting a game, switching list, emulator or orientation, choosing in the menu, exiting, the screensaver and moving in the tree. Click <strong>...</strong> to pick a file and the play button to hear it. Leave a box empty for silence.</p>
 <h2 id="music">Background Music</h2>
+<figure class="help-shot"><img src="/help/2.0/images/sounds-and-music.png" alt="Sounds and Music, Background Music" loading="lazy"><figcaption>Sounds and Music, Background Music</figcaption></figure>
 <p>The <strong>playlist</strong> plays while you browse. <strong>Add</strong>, <strong>Delete</strong> and <strong>Clear</strong> change it; <strong>Export</strong> saves it to a file; <strong>Play</strong>, <strong>Stop</strong>, <strong>|&lt;</strong> and <strong>&gt;|</strong> try it out. <strong>Shuffle</strong>, <strong>Repeat playlist</strong> and <strong>Fade in/out</strong> (with <strong>Fade Throttling</strong>: 1 is fastest) set how it plays, and <strong>Save last position on exit</strong> carries on from the same place next time.</p>
 <p>If <strong>Use background music from layout</strong> is ticked on <span class="opt-path">GUI &rarr; Layout</span>, the layout&rsquo;s music plays instead, and this page says so.</p>
 <p>To stop the music while a game runs, tick <strong>Pause background music on game start</strong> on <span class="opt-path">GUI &rarr; Game Start/Quit</span>.</p>

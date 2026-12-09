@@ -12,6 +12,9 @@
 .sidebar a.here{color:var(--neon-g)}
 main h2{margin-top:1.8rem}
 main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
 .help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
 @media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
 </style></head>
@@ -22,6 +25,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/getting-started.html">Getting started</a></p>
 <p><a href="/help/2.0/">Help home</a></p>
 <p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
@@ -37,6 +43,7 @@ main ol li,main ul li{margin-bottom:.4rem}
 </div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#layout">Layout</a><br><a href="#options">Options</a><br><a href="#filter">Filter</a><br><a href="#start">MaLa Start</a><br><a href="#exit">MaLa Exit</a><br><a href="#game-start">Game Start/Quit</a><br><a href="#screensaver">Screensaver</a><br><a href="#display">Display</a><br><a href="#info-window">Info Window</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; Options</div><h1>GUI</h1>
 <p>The <strong>GUI</strong> tab sets how MaLa looks and behaves: the layout, pictures and videos, filters, what happens when MaLa starts and exits, when a game starts, the screensaver, the display and the Info window.</p>
 <h2 id="layout">Layout</h2>
+<figure class="help-shot"><img src="/help/2.0/images/gui.png" alt="The GUI tab, Layout" loading="lazy"><figcaption>The GUI tab, Layout</figcaption></figure>
 <table class="cmd-table">
 <tr><th>Setting</th><th>What it does</th></tr>
 <tr><td><strong>Layout folder</strong></td><td>The folder your layout files (<code>.mll</code>) and their pictures are in. Empty means MaLa&rsquo;s own folder.</td></tr>
@@ -47,6 +54,17 @@ main ol li,main ul li{margin-bottom:.4rem}
 <tr><td><strong>Use sounds from layout</strong> / <strong>Use background music from layout</strong></td><td>Use the layout&rsquo;s own sounds and music instead of those on <a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a>.</td></tr>
 <tr><td><strong>Use tree</strong>, <strong>Tree menu snaps</strong>, <strong>Edit Tree</strong></td><td>Tree mode: browse your games through a menu tree instead of flat game lists. <strong>Edit Tree</strong> opens <code>MalaTree.exe</code>.</td></tr>
 </table>
+<h3 id="layout-switch">Layout names for Auto layout switch</h3>
+<p>Name the layouts after the emulator and game list (as MaLa shows them), in lower or upper case:</p>
+<table class="cmd-table">
+<tr><th>Layout file</th><th>Used for</th></tr>
+<tr><td><code>mame.mll</code></td><td>Every MAME game list</td></tr>
+<tr><td><code>mame_all games.mll</code></td><td>MAME, the All Games list only</td></tr>
+<tr><td><code>mame_shooter.mll</code></td><td>MAME, a list called Shooter</td></tr>
+<tr><td><code>c64_all games.mll</code></td><td>An emulator called C64, its All Games list</td></tr>
+<tr><td><code>jukebox.mll</code></td><td>The MP3 jukebox</td></tr>
+</table>
+<p>If there&rsquo;s no layout for the list, MaLa tries the emulator&rsquo;s layout, then <code>standard.mll</code>.</p>
 <div class="info-box" style="border-color:rgba(255,221,0,.35);background:rgba(255,221,0,.04)"><span class="info-label" style="color:var(--neon-y)">&#9658; IMPORTANT</span>MaLa finds a layout&rsquo;s pictures by file name in the <strong>layout folder</strong>, whatever folder the layout file itself names. If a layout&rsquo;s background or logo is missing, check the layout folder first. After copying a MaLa 1.x folder, make sure it points into your new install, not the old one.</div>
 <h2 id="options">Options</h2>
 <p>Three sub-tabs.</p>
@@ -66,13 +84,14 @@ main ol li,main ul li{margin-bottom:.4rem}
 <h3 id="gamelists-misc">Gamelists / Misc</h3>
 <p><strong>Wrap games and gamelists</strong> and <strong>Wrap emulators</strong> go round from the end of a list to the start. <strong>Track selected game list and game</strong> starts MaLa where you left it. <strong>Remove brackets from names</strong> hides bracketed text, such as <code>(US)</code>, in the list (the files are not changed). <strong>Rotate clockwise on vertical orientation</strong> sets which way MaLa turns.</p>
 <h2 id="filter">Filter</h2>
-<p>Up to four filters for the MaLa menu (genre, players, controls and so on; genres need <code>catver.ini</code>, see <a href="/help/2.0/options/mame/#additional">MAME Config</a>). The box beside each filter preselects a value. <strong>Save as filter set</strong> keeps the current choice under a name; <strong>Delete filter set</strong> removes one. If a game list looks too short, check no filter is set here.</p>
+<p>Up to four filters choose which games the game list shows. Change them at any time from the MaLa menu. Filter on genre, orientation, manufacturer, year, number of players, control type, screen type, BIOS, or master/clone (genres need <code>catver.ini</code>, controls <code>controls.ini</code>, players <code>nplayers.ini</code>: see <a href="/help/2.0/options/mame/#additional">MAME Config</a>). The box beside each filter preselects a value. <strong>Save as filter set</strong> keeps the current choice under a name; <strong>Delete filter set</strong> removes one. If a game list looks too short, check no filter is set here.</p>
+<figure class="help-shot"><img src="/help/2.0/images/gui-filter.png" alt="GUI, Filter" loading="lazy"><figcaption>GUI, Filter</figcaption></figure>
 <h2 id="start">MaLa Start</h2>
 <table class="cmd-table">
 <tr><th>Setting</th><th>What it does</th></tr>
 <tr><td><strong>Start game on mala start</strong></td><td>Starts a game as soon as MaLa starts: the <strong>Emulator</strong>, <strong>Game list</strong> and <strong>Game</strong> you choose, a <strong>random game</strong>, or the <strong>last played game</strong>.</td></tr>
 <tr><td><strong>Play video on MaLa start</strong></td><td>Plays a video once when MaLa starts.</td></tr>
-<tr><td><strong>Start with windows</strong></td><td>Starts MaLa when Windows starts (an entry in the Windows registry).</td></tr>
+<tr><td><strong>Start with windows</strong></td><td>Starts MaLa when Windows starts (an entry in the Windows registry). MaLa 2.0 switches this on the first time it starts; untick it if you don&rsquo;t want it.</td></tr>
 <tr><td><strong>Start MaLa sooner: don&rsquo;t let Windows delay startup apps</strong></td><td>Windows holds back every startup program for a while after it starts. This turns that wait off, which roughly halved the time to MaLa on our test PC. It affects every startup program for your Windows user, not just MaLa. Unticking it puts the Windows setting back as it was. Only available while <strong>Start with windows</strong> is ticked.</td></tr>
 <tr><td><strong>Permit Multiple instances of MaLa to start</strong></td><td>MultiMaLa. Normally off: a second MaLa just stops.</td></tr>
 </table>

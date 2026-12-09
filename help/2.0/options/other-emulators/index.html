@@ -12,6 +12,9 @@
 .sidebar a.here{color:var(--neon-g)}
 main h2{margin-top:1.8rem}
 main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
 .help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
 @media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
 </style></head>
@@ -22,6 +25,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/getting-started.html">Getting started</a></p>
 <p><a href="/help/2.0/">Help home</a></p>
 <p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/" class="here">Other Emu Config</a></p>
@@ -38,6 +44,7 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p>The <strong>Other Emu Config</strong> tab holds every emulator other than MAME. The list on the left is your emulators: <strong>New</strong> adds one, <strong>Del</strong> deletes the selected one, and the arrows change the order MaLa switches through them.</p>
 <div class="info-box" style="border-color:rgba(255,221,0,.35);background:rgba(255,221,0,.04)"><span class="info-label" style="color:var(--neon-y)">&#9658; IMPORTANT</span>Before you add an emulator to MaLa, start a game in it from a command prompt, with whatever options it needs. MaLa passes that same command for you; it can&rsquo;t work it out. <a href="/getting-started.html#other-emulators">Getting started</a> has a worked example with Stella.</div>
 <h2 id="basics">Basics</h2>
+<figure class="help-shot"><img src="/help/2.0/images/other-emulators.png" alt="The Other Emu Config tab: your emulators on the left" loading="lazy"><figcaption>The Other Emu Config tab: your emulators on the left</figcaption></figure>
 <table class="cmd-table">
 <tr><th>Setting</th><th>What it does</th></tr>
 <tr><td><strong>Name</strong></td><td>The emulator&rsquo;s name in MaLa.</td></tr>
@@ -53,10 +60,14 @@ main ol li,main ul li{margin-bottom:.4rem}
 <tr><td><strong>Pre commands / Post commands</strong></td><td>Programs to run before the emulator starts and after it closes. Right-click the list to add, edit or remove one.</td></tr>
 <tr><td><strong>Window state</strong></td><td>How the emulator&rsquo;s window opens. Use <strong>Normal</strong> while testing.</td></tr>
 </table>
-<p>MaLa passes the command line to Windows exactly as you type it, quotes and all.</p>
+<p>MaLa passes the command line to Windows exactly as you type it, quotes and all. All the placeholders are listed on the <a href="/help/2.0/reference/#placeholders">reference page</a>.</p>
+<h3 id="batch-and-pc-games">Batch files and PC games</h3>
+<ul><li><strong>Batch files:</strong> leave <strong>Executable</strong> empty, and use <code>bat</code> as the ROM extension.</li><li><strong>PC games:</strong> put shortcuts (<code>.lnk</code>) to the games in a folder, use <code>lnk</code> as the ROM extension and just <code>%rom%</code> as the command line.</li></ul>
+<p>After you add an emulator and press OK, switch to it from the MaLa menu and choose <strong>Refresh main game list</strong> to collect its games.</p>
 <h2 id="options">Options</h2>
 <p><strong>Standard:</strong> the folders for <strong>Snap / Title</strong>, <strong>Marquee Pic</strong>, <strong>CPanel Pic</strong> and <strong>Video</strong> for this emulator, named after each game&rsquo;s file name. Also:</p>
-<ul><li><strong>Use hotkeys</strong> and <strong>Edit hotkeys</strong> &ndash; keys MaLa watches while the emulator runs: one can close the emulator (handy for an emulator with no exit key of its own), others are passed to it as a different key.</li><li><strong>Use exit hook</strong> &ndash; works on Windows 98 and ME only. On Windows 10 and 11, use hotkeys.</li></ul>
+<ul><li><strong>Use hotkeys</strong> and <strong>Edit hotkeys</strong> &ndash; keys MaLa watches while the emulator runs. A hotkey can close the emulator, block a key, or send it on as a different key: for example, Esc can become Alt+F4 to close an emulator that has no exit key of its own.</li><li><strong>Use exit hook</strong> &ndash; works on Windows 98 and ME only. On Windows 10 and 11, use hotkeys.</li></ul>
+<figure class="help-shot"><img src="/help/2.0/images/hotkeys.png" alt="The Hotkeys window: here Esc closes the emulator" loading="lazy"><figcaption>The Hotkeys window: here Esc closes the emulator</figcaption></figure>
 <p><strong>Definables:</strong> folders for Definable 1-5, the extra layout pictures, as on <a href="/help/2.0/options/mame/#pictures">MAME Config</a>.</p>
 <h2 id="encoder">Encoder</h2>
 <p>A default keyboard encoder config file for this emulator, and optional per-game config files, as on <a href="/help/2.0/options/mame/#encoder">MAME Config</a>.</p>

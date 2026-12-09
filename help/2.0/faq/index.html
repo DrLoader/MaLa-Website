@@ -12,6 +12,9 @@
 .sidebar a.here{color:var(--neon-g)}
 main h2{margin-top:1.8rem}
 main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
 .help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
 @media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
 </style></head>
@@ -22,6 +25,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/getting-started.html">Getting started</a></p>
 <p><a href="/help/2.0/">Help home</a></p>
 <p><a href="/help/2.0/faq/" class="here">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
@@ -34,7 +40,7 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
 <p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
 <p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
-</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#setup">Setting up</a><br><a href="#playing">Playing</a><br><a href="#upgrade">Upgrading from 1.x</a><br><a href="#log">Sending a log</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a></div><h1>Troubleshooting and FAQ</h1>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#setup">Setting up</a><br><a href="#playing">Playing</a><br><a href="#upgrade">Upgrading from 1.x</a><br><a href="#questions">Questions</a><br><a href="#log">Sending a log</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a></div><h1>Troubleshooting and FAQ</h1>
 <p>Most problems have a simple cause. Work down the list for what you see. Still stuck? Send the log (see <a href="#log">the end of this page</a>).</p>
 <h2 id="setup">Setting up</h2>
 <h3 id="xml-not-set">"Mame XML file not set!"</h3>
@@ -65,6 +71,21 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p>Plugins keep their own settings files, which MaLa can&rsquo;t check. Open each plugin&rsquo;s settings from <span class="opt-path">Options &rarr; Event Plugins</span> (<strong>Configure</strong>) and save them again from the new folder.</p>
 <h3 id="go-back">Can I go back to MaLa 1.x?</h3>
 <p>Yes, if you installed 2.0 in a copy: your original folder is untouched, so just run 1.x from there. MaLa 1.x can&rsquo;t read some of the files MaLa 2.0 writes, so don&rsquo;t point 1.x at a 2.0 folder. MaLa 2.0 also saved your 1.x files in the <code>v1_backup</code> folder of the copy.</p>
+<h2 id="questions">Questions</h2>
+<h3 id="options">How do I get back to Options?</h3>
+<p>Right-click anywhere in MaLa and choose <strong>Options</strong>. If you&rsquo;ve set a key for it on <span class="opt-path">Controller &rarr; Keyboard &rarr; Options</span>, press that instead.</p>
+<h3 id="encoders">Does MaLa work with my keyboard encoder (I-PAC and others)?</h3>
+<p>Yes. An encoder sends keys, so set the keys on <span class="opt-path">Controller &rarr; Keyboard</span>. If your encoder can be programmed from a command line, MaLa can also load a key layout per emulator or game: see <a href="/help/2.0/options/controller/#encoder">Controller</a>.</p>
+<h3 id="ledwiz">Does MaLa support the LEDWiz?</h3>
+<p>Yes, through a plugin. See the <a href="/plugins.html">Plugins page</a> and <a href="/help/2.0/options/plugins/">Event Plugins</a>.</p>
+<h3 id="names">Can I change the names of games?</h3>
+<p>Yes, with the <a href="/help/2.0/game-list-editor/">Game List Editor</a>.</p>
+<h3 id="layout-per-list">Can each emulator or game list have its own layout?</h3>
+<p>Yes: see <a href="/help/2.0/options/gui/#layout-switch">Layout names for Auto layout switch</a>.</p>
+<h3 id="move">Can I move MaLa to another folder or PC?</h3>
+<p>Yes. Everything MaLa keeps is in its own folder. Make the paths relative first (<span class="opt-path">Backup / Paths &rarr; Paths</span>), so the copy doesn&rsquo;t keep using the old folder. See <a href="/help/2.0/options/backup-and-paths/#paths">Backup / Paths</a>.</p>
+<h3 id="formats">Which picture, video and music formats work?</h3>
+<p>See the <a href="/help/2.0/reference/#formats">reference page</a>.</p>
 <h2 id="log">Sending a log</h2>
 <p>MaLa writes <code>MaLa.log</code> in its own folder. When something goes wrong:</p>
 <ol><li>Make the problem happen again.</li><li>Email <code>MaLa.log</code> to <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>, with a line on what you did and what you expected. Logs roll over when they get big, so send <code>MaLa.1.log</code> to <code>MaLa.4.log</code> too if they are there.</li><li>Say which Windows version you have, and which emulator or tool you were using.</li></ol>

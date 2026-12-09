@@ -5,6 +5,8 @@ The **GUI** tab sets how MaLa looks and behaves: the layout, pictures and videos
 
 ## Layout {#layout}
 
+![The GUI tab, Layout](gui.png)
+
 | Setting | What it does |
 |---|---|
 | **Layout folder** | The folder your layout files (`.mll`) and their pictures are in. Empty means MaLa's own folder. |
@@ -14,6 +16,20 @@ The **GUI** tab sets how MaLa looks and behaves: the layout, pictures and videos
 | **Disable layout animation** | Turns off all layout animation. Use it on a slow computer. |
 | **Use sounds from layout** / **Use background music from layout** | Use the layout's own sounds and music instead of those on [Sounds and Music](/help/2.0/options/sounds-and-music/). |
 | **Use tree**, **Tree menu snaps**, **Edit Tree** | Tree mode: browse your games through a menu tree instead of flat game lists. **Edit Tree** opens `MalaTree.exe`. |
+
+### Layout names for Auto layout switch {#layout-switch}
+
+Name the layouts after the emulator and game list (as MaLa shows them), in lower or upper case:
+
+| Layout file | Used for |
+|---|---|
+| `mame.mll` | Every MAME game list |
+| `mame_all games.mll` | MAME, the All Games list only |
+| `mame_shooter.mll` | MAME, a list called Shooter |
+| `c64_all games.mll` | An emulator called C64, its All Games list |
+| `jukebox.mll` | The MP3 jukebox |
+
+If there's no layout for the list, MaLa tries the emulator's layout, then `standard.mll`.
 
 > IMPORTANT: MaLa finds a layout's pictures by file name in the **layout folder**, whatever folder the layout file itself names. If a layout's background or logo is missing, check the layout folder first. After copying a MaLa 1.x folder, make sure it points into your new install, not the old one.
 
@@ -44,7 +60,9 @@ Three sub-tabs.
 
 ## Filter {#filter}
 
-Up to four filters for the MaLa menu (genre, players, controls and so on; genres need `catver.ini`, see [MAME Config](/help/2.0/options/mame/#additional)). The box beside each filter preselects a value. **Save as filter set** keeps the current choice under a name; **Delete filter set** removes one. If a game list looks too short, check no filter is set here.
+Up to four filters choose which games the game list shows. Change them at any time from the MaLa menu. Filter on genre, orientation, manufacturer, year, number of players, control type, screen type, BIOS, or master/clone (genres need `catver.ini`, controls `controls.ini`, players `nplayers.ini`: see [MAME Config](/help/2.0/options/mame/#additional)). The box beside each filter preselects a value. **Save as filter set** keeps the current choice under a name; **Delete filter set** removes one. If a game list looks too short, check no filter is set here.
+
+![GUI, Filter](gui-filter.png)
 
 ## MaLa Start {#start}
 
@@ -52,7 +70,7 @@ Up to four filters for the MaLa menu (genre, players, controls and so on; genres
 |---|---|
 | **Start game on mala start** | Starts a game as soon as MaLa starts: the **Emulator**, **Game list** and **Game** you choose, a **random game**, or the **last played game**. |
 | **Play video on MaLa start** | Plays a video once when MaLa starts. |
-| **Start with windows** | Starts MaLa when Windows starts (an entry in the Windows registry). |
+| **Start with windows** | Starts MaLa when Windows starts (an entry in the Windows registry). MaLa 2.0 switches this on the first time it starts; untick it if you don't want it. |
 | **Start MaLa sooner: don't let Windows delay startup apps** | Windows holds back every startup program for a while after it starts. This turns that wait off, which roughly halved the time to MaLa on our test PC. It affects every startup program for your Windows user, not just MaLa. Unticking it puts the Windows setting back as it was. Only available while **Start with windows** is ticked. |
 | **Permit Multiple instances of MaLa to start** | MultiMaLa. Normally off: a second MaLa just stops. |
 

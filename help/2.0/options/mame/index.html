@@ -12,6 +12,9 @@
 .sidebar a.here{color:var(--neon-g)}
 main h2{margin-top:1.8rem}
 main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
 .help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
 @media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
 </style></head>
@@ -22,6 +25,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/getting-started.html">Getting started</a></p>
 <p><a href="/help/2.0/">Help home</a></p>
 <p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/" class="here">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
@@ -38,13 +44,14 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p>The <strong>MAME Config</strong> tab tells MaLa where MAME is, where your ROMs are, and where to find the pictures, videos and extra files for MAME games. Set up the <strong>Basics</strong> first: nothing else works until MaLa can run MAME.</p>
 <div class="info-box" style="border-color:rgba(0,255,136,.4);background:rgba(0,255,136,.05)"><span class="info-label" style="color:var(--neon-g)">&#9658; TIP</span>Get MAME running a game on its own first (<code>mame pacman</code> in a command prompt, in MAME&rsquo;s folder). If MAME can&rsquo;t run a game, MaLa can&rsquo;t either. <a href="/getting-started.html#step1">Getting started</a> walks through it.</div>
 <h2 id="basics">Basics</h2>
+<figure class="help-shot"><img src="/help/2.0/images/mame.png" alt="The MAME Config tab, Basics" loading="lazy"><figcaption>The MAME Config tab, Basics</figcaption></figure>
 <table class="cmd-table">
 <tr><th>Setting</th><th>What it does</th></tr>
 <tr><td><strong>Title</strong></td><td>The name shown for MAME in your layout.</td></tr>
 <tr><td><strong>MAME executable</strong></td><td>Your <code>mame.exe</code>. Click <strong>...</strong> to pick it; MaLa tells you which MAME it found. <strong>Config</strong> opens <code>mame.ini</code> for editing.</td></tr>
 <tr><td><strong>Rom info file (XML)</strong></td><td>MAME&rsquo;s list of every game it knows (<code>mame.xml</code>). MaLa needs it to build the MAME game list. <strong>Create</strong> makes it for you from your MAME: say Yes when MaLa offers. It takes a minute or two with a modern MAME. Make it again whenever you update MAME.</td></tr>
 <tr><td><strong>Rom path</strong></td><td>The folder your ROM zips are in. The number box beside it selects one of up to three ROM folders. <strong>Search in subfolders</strong> looks in folders below it too.</td></tr>
-<tr><td><strong>Game Collection Options</strong></td><td>Which games MaLa collects when it builds the game list.</td></tr>
+<tr><td><strong>Game Collection Options</strong></td><td>Which games go into All Games when MaLa builds the list: <strong>only games whose ROMs are found</strong>, <strong>only working games</strong>, <strong>only masters</strong> (no clones), and an <strong>exclude</strong> word that leaves out games by description (<code>japan</code> drops the Japanese versions).</td></tr>
 <tr><td><strong>Dos Window state</strong></td><td>How MAME&rsquo;s console window is shown when a game starts. Use <strong>Normal</strong> while testing, so you can read any error MAME prints; <strong>Minimized</strong> or <strong>Hidden</strong> for everyday use.</td></tr>
 <tr><td><strong>Command line</strong></td><td>What MaLa passes to MAME after the program name. Normally just <code>%rom%</code>, or <code>-rp %path% %rom%</code>. Placeholders: <code>%path%</code> (the ROM folder), <code>%rom%</code> (the ROM name), <code>%parent%</code> (the parent ROM of a clone), <code>%ext%</code>. <strong>Advanced</strong> sets extra command-line options for some games only.</td></tr>
 </table>

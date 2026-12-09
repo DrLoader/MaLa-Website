@@ -8,6 +8,8 @@ The **Other Emu Config** tab holds every emulator other than MAME. The list on t
 
 ## Basics {#basics}
 
+![The Other Emu Config tab: your emulators on the left](other-emulators.png)
+
 | Setting | What it does |
 |---|---|
 | **Name** | The emulator's name in MaLa. |
@@ -24,14 +26,23 @@ The **Other Emu Config** tab holds every emulator other than MAME. The list on t
 | **Pre commands / Post commands** | Programs to run before the emulator starts and after it closes. Right-click the list to add, edit or remove one. |
 | **Window state** | How the emulator's window opens. Use **Normal** while testing. |
 
-MaLa passes the command line to Windows exactly as you type it, quotes and all.
+MaLa passes the command line to Windows exactly as you type it, quotes and all. All the placeholders are listed on the [reference page](/help/2.0/reference/#placeholders).
+
+### Batch files and PC games {#batch-and-pc-games}
+
+- **Batch files:** leave **Executable** empty, and use `bat` as the ROM extension.
+- **PC games:** put shortcuts (`.lnk`) to the games in a folder, use `lnk` as the ROM extension and just `%rom%` as the command line.
+
+After you add an emulator and press OK, switch to it from the MaLa menu and choose **Refresh main game list** to collect its games.
 
 ## Options {#options}
 
 **Standard:** the folders for **Snap / Title**, **Marquee Pic**, **CPanel Pic** and **Video** for this emulator, named after each game's file name. Also:
 
-- **Use hotkeys** and **Edit hotkeys** -- keys MaLa watches while the emulator runs: one can close the emulator (handy for an emulator with no exit key of its own), others are passed to it as a different key.
+- **Use hotkeys** and **Edit hotkeys** -- keys MaLa watches while the emulator runs. A hotkey can close the emulator, block a key, or send it on as a different key: for example, Esc can become Alt+F4 to close an emulator that has no exit key of its own.
 - **Use exit hook** -- works on Windows 98 and ME only. On Windows 10 and 11, use hotkeys.
+
+![The Hotkeys window: here Esc closes the emulator](hotkeys.png)
 
 **Definables:** folders for Definable 1-5, the extra layout pictures, as on [MAME Config](/help/2.0/options/mame/#pictures).
 

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>MaLa Frontend :: MaLa 1.x Documentation</title><link rel="stylesheet" href="style.css?v=6"><style>
+.doc-img{max-width:400px;border:1px solid var(--border);display:block;margin:1rem 0;filter:saturate(.85)}
+.doc-img-full{max-width:100%}
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text)}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.key{display:inline-block;background:var(--panel);border:1px solid var(--border);color:var(--neon-y);font-size:.8rem;padding:.1rem .4rem;border-radius:3px}
+.ext-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.4rem;margin:.75rem 0}
+.ext-item{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--neon-g);padding:.4rem .6rem;font-size:.8rem}
+.ext-item strong{color:var(--neon-g)}
+.toc{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--neon-m);padding:1rem 1.25rem;margin-bottom:2rem;border-radius:0 4px 4px 0;columns:2}
+.toc a{color:var(--neon-c);font-size:.8rem;text-decoration:none;display:block;padding:.12rem 0}
+.faq-q{font-family:'Orbitron',sans-serif;font-size:.78rem;color:var(--neon-y);margin:1rem 0 .3rem}
+.faq-a{font-size:.82rem;color:var(--text);margin-bottom:.75rem;padding-left:.75rem;border-left:2px solid var(--border)}
+.sec{margin-bottom:2rem}
+@media (max-width:700px){main,aside{min-width:0}main img{max-width:100%!important;height:auto}main div[style*="1fr 1fr 1fr"]{grid-template-columns:1fr!important}.cmd-table{display:block;overflow-x:auto}}
+</style></head><body><header class="banner-header"><a href="index.html"><img src="images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="index.html">About</a><a href="story.html">Story</a><a href="download.html">Download</a><a href="getting-started.html">Getting Started</a><a href="screenshots.html">Screenshots</a><a href="hardware.html">Hardware</a><a href="layouts.html">Layouts</a><a href="plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="presets.html">Emu Presets</a><a href="history.html">History</a><a href="wip.html">WIP</a><a href="roadmap.html">Roadmap</a><a href="docs.html" class="active">Support</a><a href="usercabs.html">User Cabs</a><a href="links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Sections</div><p><a href="#started">Getting Started</a></p><p><a href="#keys">Default Keys</a></p><p><a href="#controller">Controller Setup</a></p><p><a href="#mame">MAME Config</a></p><p><a href="#emulator">Emulator Config</a></p><p><a href="#layout-switch">Layout Naming</a></p><p><a href="#cmdline">Command Line</a></p><p><a href="#gamelist">Game List Editor</a></p><p><a href="#hw-setup">Hardware Setup</a></p><p><a href="#hotkeys">Hotkeys</a></p><p><a href="#filter">Filter</a></p><p><a href="#extensions">File Extensions</a></p><p><a href="#tree">MaLa Tree</a></p><p><a href="#detection">Controller Detection</a></p><p><a href="#faq">FAQ</a></p></div><div class="sidebar-section">
+<div class="sidebar-heading">Built With</div>
+<a href="https://www.embarcadero.com/products/delphi/starter" target="_blank"><img src="images/delphi-logo.png" alt="Embarcadero Delphi" style="width:64px;height:64px;display:block;margin:0 auto .5rem"></a>
+<p style="text-align:center;font-size:.75rem">MaLa is built with <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Embarcadero Delphi</a></p>
+</div></aside><main><h1>MaLa 1.x documentation</h1>
+<div class="info-box" style="border-color:rgba(255,221,0,.3);background:rgba(255,221,0,.04);margin-bottom:1.5rem"><span class="info-label" style="color:var(--neon-y)">► MaLa 1.x</span>This page is for <strong>MaLa 1.74 and 1.9</strong> (Windows XP and older). Using MaLa 2.0? See the <a href="/help/2.0/"><strong>MaLa 2.0 help</strong></a> instead.</div>
+
+
+<div class="info-box" style="margin-bottom:1rem"><span class="info-label">► WIKI</span>Full English documentation also on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki at Arcadecontrols</a>.</div>
+<div class="info-box" style="border-color:rgba(255,0,170,.3);background:rgba(255,0,170,.04);margin-bottom:1.5rem"><span class="info-label" style="color:var(--neon-m)">► GUIDES</span>
+<a href="files/download/MalaEmuSetup-v1.3.doc" target="_blank">Emulator Setup &amp; Visual Pinball guide</a> by UncleT &nbsp;·&nbsp;
+<a href="files/download/MalaEmuSetup_av1.doc" target="_blank">Zinc &amp; ePSXe Addon</a> by Loadman &nbsp;·&nbsp;
+<a href="files/download/Mala_Attract.doc" target="_blank">Attract Mode Setup</a> by Loadman</div>
+<div class="toc"><a href="#started">Getting Started</a><a href="#keys">Default Keys</a><a href="#controller">Controller Setup</a><a href="#mame">MAME Configuration</a><a href="#emulator">Emulator Configuration</a><a href="#layout-switch">Layout Switch &amp; Naming</a><a href="#tree-naming">Tree Snap Naming</a><a href="#cmdline">Command Line Placeholders</a><a href="#gamelist">Game List Editor</a><a href="#hw-setup">MaLa Hardware Setup</a><a href="#hotkeys">Hotkeys</a><a href="#filter">Filter</a><a href="#extensions">File Extensions</a><a href="#tree">MaLa Tree</a><a href="#detection">Controller Detection</a><a href="#faq">FAQ</a></div>
+
+<div class="sec" id="started"><h2>Getting Started</h2>
+<ol><li><a href="https://www.mamedev.org/" target="_blank">Download MAME (Windows command-line version)</a> and extract it (e.g. <code style="color:var(--neon-g)">c:\mame</code>)</li>
+<li>Optionally add community-maintained MAME support files such as category, control and history data. See the <a href="https://github.com/AntoPISA/MAME_SupportFiles" target="_blank">MAME Support Files collection</a> for current downloads.</li>
+<li><a href="download.html">Download and install MaLa</a></li>
+<li>Run MaLa — the options dialog opens automatically</li>
+<li>Point the MAME executable to your <code style="color:var(--neon-g)">mame.exe</code></li>
+<li>MaLa creates <code style="color:var(--neon-g)">mame.ini</code> and <code style="color:var(--neon-g)">mame.xml</code> if not found</li>
+<li>Enter a ROM path and snap path, close the dialog, and refresh the game list when prompted</li></ol>
+<p>To access more options at any time: <strong>right-click</strong> on the background to open the popup menu.</p></div>
+
+<div class="sec" id="keys"><h2>Default Keys (v1.0)</h2>
+<p>MaLa shift key: <span class="key">LCtrl</span> (Player 1 Button 1)</p>
+<table class="cmd-table"><tr><th>Action</th><th>Key</th><th>Arcade equivalent</th></tr>
+<tr><td>One game up</td><td><span class="key">↑</span></td><td>Player 1 Up</td></tr>
+<tr><td>One game down</td><td><span class="key">↓</span></td><td>Player 1 Down</td></tr>
+<tr><td>x games up</td><td><span class="key">Shift+↑</span></td><td>P1 B1 + Up</td></tr>
+<tr><td>x games down</td><td><span class="key">Shift+↓</span></td><td>P1 B1 + Down</td></tr>
+<tr><td>Start game</td><td><span class="key">1</span></td><td>Start 1</td></tr>
+<tr><td>Start random game</td><td><span class="key">Shift+1</span></td><td>P1 B1 + Start 1</td></tr>
+<tr><td>Exit MaLa</td><td><span class="key">Esc</span></td><td>Start 1 + Start 2</td></tr>
+<tr><td>Open/close menu</td><td><span class="key">2</span></td><td>Start 2</td></tr>
+<tr><td>Previous game list</td><td><span class="key">←</span></td><td>Player 1 Left</td></tr>
+<tr><td>Next game list</td><td><span class="key">→</span></td><td>Player 1 Right</td></tr>
+<tr><td>Previous emulator</td><td><span class="key">Shift+←</span></td><td>P1 B1 + Left</td></tr>
+<tr><td>Next emulator</td><td><span class="key">Shift+→</span></td><td>P1 B1 + Right</td></tr>
+<tr><td>Show info window</td><td><span class="key">LAlt</span></td><td>Player 1 Button 2</td></tr>
+<tr><td>Switch info window</td><td><span class="key">Space</span></td><td>Player 1 Button 3</td></tr></table>
+<p>All keys can be redefined in the options dialog on the controller tab sheet.</p>
+<img src="images/controller7.gif" alt="Default controller mapping" class="doc-img">
+<img src="images/controller8.gif" alt="Default controller mapping 2" class="doc-img"></div>
+
+<div class="sec" id="controller"><h2>Controller Setup</h2>
+<img src="images/controller2.gif" alt="Controller setup" class="doc-img">
+<p>To delete predefined settings, <strong>right-click</strong> on the edit fields.</p>
+<img src="images/controller3.gif" alt="Controller mapping" class="doc-img">
+<p><strong>Left-click</strong> to map a controller to a MaLa function — the colour changes to grey while waiting for input. Move a joystick or press a button.</p>
+<img src="images/controller5.gif" alt="Shift key" class="doc-img">
+<p>The <strong>Shift key</strong> works like the keyboard Shift. Shifted keys appear in blue and only activate in combination with the Shift key.</p>
+<img src="images/controller6.gif" alt="Shifted keys" class="doc-img">
+<p>To set a shifted key, click an edit field and press Shift + another key.</p></div>
+
+<div class="sec" id="mame"><h2>MAME Configuration</h2>
+<img src="images/mameconf1.gif" alt="MAME config" class="doc-img">
+<p>Select the MAME executable via the '...' button. MaLa extracts the version and displays it in the title field.</p>
+<img src="images/mameconfig2.gif" alt="MAME ini prompt" class="doc-img">
+<img src="images/mameconfig3.gif" alt="MAME xml prompt" class="doc-img">
+<p>If no ini or XML ROM info file is found, MaLa prompts to create them.</p>
+<img src="images/mameconfig4.gif" alt="Optional files" class="doc-img">
+<p>MaLa uses optional files (<code style="color:var(--neon-g)">catver.ini</code>, <code style="color:var(--neon-g)">controls.ini</code>, <code style="color:var(--neon-g)">history.dat</code>) if placed in the MAME directory.</p>
+<img src="images/mameconf2.gif" alt="ROM paths" class="doc-img">
+<p>Enter up to 3 ROM file locations. <strong>Only games with rom</strong> shows only games with ROMs present. <strong>Only working games</strong> hides bad-status games. <strong>Only master</strong> hides clones.</p>
+<img src="images/mameconf3.gif" alt="Exclude" class="doc-img">
+<p>The <strong>exclude parameter</strong> excludes games by description — e.g. enter 'japan' to exclude all Japanese versions.</p>
+<img src="images/mameconf4.gif" alt="MAME optional tab" class="doc-img">
+<p>The Optional tab lets you specify locations for optional ini files and configure window state.</p>
+<img src="images/mameconf5.gif" alt="Pictures path" class="doc-img">
+<p>Enter a valid path for pictures used by your layout. Close with OK.</p>
+<img src="images/mameconfig11.gif" alt="Refresh prompt" class="doc-img doc-img-full">
+<p>MaLa will ask you to refresh the game list — yes is a good choice!</p></div>
+
+<div class="sec" id="emulator"><h2>Emulator Configuration</h2>
+<img src="images/emuconf1.gif" alt="New emulator" class="doc-img">
+<p>Click 'New' to create a new emulator.</p>
+<img src="images/emuconf2.gif" alt="Emulator exe" class="doc-img">
+<p>Choose the emulator executable via '...'.</p>
+<img src="images/emuconf3.gif" alt="ROM path" class="doc-img">
+<p>Select a ROM path. MaLa collects all extensions found there and adds them to the rom extensions field.</p>
+<img src="images/emuconf4.gif" alt="Command line" class="doc-img">
+<p>Define how MaLa calls the emulator using these placeholders:</p>
+<table class="cmd-table"><tr><th>Placeholder</th><th>Meaning</th></tr>
+<tr><td><span class="key">%path%</span></td><td>Full path of ROM file</td></tr>
+<tr><td><span class="key">%rom%</span></td><td>Name of ROM file</td></tr>
+<tr><td><span class="key">%parent%</span></td><td>Name of parent ROM file</td></tr>
+<tr><td><span class="key">%ext%</span></td><td>Extension of ROM file</td></tr></table>
+<p>Click <strong>Presets</strong> to paste default or emulator-specific command lines.</p>
+<img src="images/emuconf5.gif" alt="Pre/post commands" class="doc-img">
+<p>Add pre and post commands. Right-click list boxes to add/edit/delete/move items.</p>
+<img src="images/emuconf8.gif" alt="Options tab" class="doc-img">
+<p>The Options tab lets you add folders for pictures and videos and define hotkeys to control the emulator.</p>
+<img src="images/emuconf6.gif" alt="Emulator batch files" class="doc-img">
+<p>To run <strong>batch files</strong>, leave the emulator executable empty and use batch files as the rom extension.</p>
+<img src="images/emuconf7.gif" alt="Emulator shortcuts" class="doc-img">
+<p>For <strong>PC game shortcuts</strong>, use 'lnk' as the ROM extension and <span class="key">%rom%</span> only in the command line.</p>
+<img src="images/emuconf9.gif" alt="Select emulator" class="doc-img doc-img-full">
+<p>After closing options, select the new emulator from the MaLa menu then use 'Refresh main game list'.</p></div>
+
+<div class="sec" id="layout-switch"><h2>Layout Switch &amp; Naming</h2>
+<img src="images/layout1.gif" alt="Layout selection" class="doc-img">
+<p>Enable <strong>Auto layout switch</strong> to use different layouts per emulator/list, naming them as follows:</p>
+<div class="info-box" style="font-family:'Share Tech Mono',monospace;font-size:.82rem;line-height:1.9">
+<span style="color:var(--neon-c)">MAME — all games:</span> <span style="color:var(--neon-g)">mame_all games.mll</span><br>
+<span style="color:var(--neon-c)">MAME — shooters:</span> <span style="color:var(--neon-g)">mame_shooter.mll</span><br>
+<span style="color:var(--neon-c)">MAME — all lists:</span> <span style="color:var(--neon-g)">mame.mll</span><br>
+<span style="color:var(--neon-c)">C64 — all games:</span> <span style="color:var(--neon-g)">c64_all games.mll</span><br>
+<span style="color:var(--neon-c)">Jukebox:</span> <span style="color:var(--neon-g)">jukebox.mll</span></div>
+<p>If a layout for the selected list is not found, MaLa tries the emulator layout, then the default <code style="color:var(--neon-g)">standard.mll</code>.</p></div>
+
+<div class="sec" id="tree-naming"><h2>MaLa Tree Snap Naming</h2>
+<p>Format: <code style="color:var(--neon-g)">menutitle_menunode.ext</code> (png, jpg, gif or bmp)</p>
+<div class="info-box" style="font-family:'Share Tech Mono',monospace;font-size:.82rem;line-height:1.9">
+Menu: <strong>MaLa Menu</strong> / nodes Arcade, N64, Jukebox:<br>
+<span style="color:var(--neon-g)">mala menu_arcade.ext &nbsp; mala menu_n64.ext &nbsp; mala menu_jukebox.ext</span><br><br>
+Menu: <strong>Nintendo 64</strong> / nodes Favorite, All Games:<br>
+<span style="color:var(--neon-g)">nintendo 64_favorite.ext &nbsp; nintendo 64_all games.ext</span></div></div>
+
+<div class="sec" id="cmdline"><h2>Command Line Placeholders</h2>
+<table class="cmd-table"><tr><th>Placeholder</th><th>Available in</th><th>Meaning</th></tr>
+<tr><td><span class="key">%path%</span></td><td>MAME, Emulator, Pre/Post</td><td>Full path of ROM file</td></tr>
+<tr><td><span class="key">%rom%</span></td><td>All + CPViewer</td><td>Name of ROM file</td></tr>
+<tr><td><span class="key">%parent%</span></td><td>All + CPViewer</td><td>Name of parent ROM file</td></tr>
+<tr><td><span class="key">%ext%</span></td><td>MAME, Emulator, Pre/Post</td><td>Extension of ROM file</td></tr>
+<tr><td><span class="key">%config%</span></td><td>Encoder programming</td><td>Config file name with extension</td></tr></table></div>
+
+<div class="sec" id="gamelist"><h2>MaLa Game List Editor</h2>
+<img src="images/malagamelist1.gif" alt="Game List Editor" class="doc-img">
+<p>Left side shows all games for the selected emulator. Right side shows the game list being edited.</p>
+<h3>Adding Games</h3>
+<ul><li><strong>Double-click</strong> a game in the source list</li>
+<li><strong>Drag and drop</strong> games from source to destination</li>
+<li>Select and click the <strong>arrows</strong> between the lists</li></ul>
+<img src="images/malagamelist4.gif" alt="Add selection" class="doc-img doc-img-full">
+<p><strong>Add selection</strong> (MAME only) — add by genre, control type etc.</p>
+<h3>Editing Games</h3>
+<img src="images/malagamelist2.gif" alt="Edit game" class="doc-img doc-img-full">
+<p><strong>Double-click</strong> a game in the destination to edit its name, ROM path and extension.</p>
+<img src="images/malagamelist5.gif" alt="Add by name" class="doc-img doc-img-full">
+<p><strong>Add by name content</strong> — add games with specific substrings e.g. [U] or (Japan).</p>
+<img src="images/malagamelist3.gif" alt="Gamelist menu" class="doc-img doc-img-full">
+<h3>Editing Games</h3>
+<img src="images/malagamelist6.gif" alt="Replace name" class="doc-img doc-img-full">
+<p><strong>Replace part of name</strong> — search and replace parts of game names in one step.</p>
+<h3>Removing Games</h3>
+<p><strong>Right-click</strong> destination list → Delete. Or use <strong>Remove selection</strong> (MAME only) to remove by genre/control type.</p>
+<img src="images/malagamelist7.gif" alt="Remove by name" class="doc-img doc-img-full">
+<p><strong>Remove by name content</strong> — delete all games with a specific substring in one step.</p>
+<h3>Saving Names</h3>
+<img src="images/malagamelist8.gif" alt="Save names" class="doc-img doc-img-full">
+<img src="images/malagamelist9.gif" alt="Save names 2" class="doc-img doc-img-full">
+<p>Save all name edits to a file so you can reload and rematch names on new game lists.</p></div>
+
+<div class="sec" id="hw-setup"><h2>MaLa Hardware Setup</h2>
+<img src="images/hardware0.gif" alt="Hardware connection" class="doc-img">
+<p>Plug in MaLa Hardware while MaLa is running, or before starting MaLa.</p>
+<img src="images/hardware1.gif" alt="Board list" class="doc-img">
+<p>The tab sheet shows all connected boards. Click 'Refresh device list' to update.</p>
+<img src="images/hardware2.gif" alt="Hardware slots" class="doc-img">
+<p>Click 'Set' to connect a hardware ID to a slot. Only the first slot can have an LCD.</p>
+<img src="images/hardware3.gif" alt="LCD config" class="doc-img">
+<p>For LCD/LED16 boards, enable LCD use and set your LCD type (columns and rows).</p>
+<img src="images/hardware4.gif" alt="Enable LEDs" class="doc-img">
+<p>Enable LEDs to light up your buttons.</p>
+<img src="images/hardware5.gif" alt="Restart" class="doc-img">
+<p>Restart MaLa — you should see a greeting text on the LCD.</p></div>
+
+<div class="sec" id="hotkeys"><h2>Hotkeys</h2>
+<p>Convert, block and send keystrokes to a running emulator. For example, map <span class="key">Esc</span> to <span class="key">Alt+F4</span> to close the emulator.</p>
+<img src="images/hotkey1.gif" alt="Hotkey mapping" class="doc-img">
+<img src="images/hotkey2.gif" alt="Hotkey catching" class="doc-img">
+<img src="images/hotkey3.gif" alt="Hotkey catch example" class="doc-img"></div>
+
+<div class="sec" id="filter"><h2>Filter</h2>
+<img src="images/filter1.gif" alt="Filter settings" class="doc-img">
+<p>Use up to 4 filters to control which games appear in the game list. Access from the MaLa menu at any time.</p>
+<img src="images/filter4.gif" alt="Genre submenu" class="doc-img doc-img-full">
+<img src="images/filter2.gif" alt="Filter set example" class="doc-img">
+<p>Filter sets can be saved and accessed from the MaLa menu.</p>
+<img src="images/filter5.gif" alt="Filter set saved" class="doc-img doc-img-full">
+<img src="images/filter6.gif" alt="Filter genre" class="doc-img doc-img-full">
+<p>Available criteria: Genre · Orientation · Manufacturer · Year · Player count · Control type · Screen type · Bios · Master/Clone</p></div>
+
+<div class="sec" id="extensions"><h2>MaLa File Extensions</h2>
+<div class="ext-grid">
+<div class="ext-item"><strong>.mlg</strong> — MAME game list files</div>
+<div class="ext-item"><strong>.mlb</strong> — MAME bios list</div>
+<div class="ext-item"><strong>.mll</strong> — Layout files</div>
+<div class="ext-item"><strong>.mle</strong> — Non-MAME emulator settings</div>
+<div class="ext-item"><strong>.mlt</strong> — Tree files</div>
+<div class="ext-item"><strong>.ml0, .ml1…</strong> — Non-MAME game list files</div>
+<div class="ext-item"><strong>.mls</strong> — Controller setup</div>
+<div class="ext-item"><strong>.mld</strong> — LCD screens</div>
+<div class="ext-item"><strong>.mlc</strong> — LED config &amp; attract mode</div>
+<div class="ext-item"><strong>.mlj</strong> — Jukebox list</div>
+<div class="ext-item"><strong>.mlf</strong> — Filter sets</div>
+<div class="ext-item"><strong>.mln</strong> — Game name files</div>
+<div class="ext-item"><strong>.mplugin</strong> — MaLa plugin</div>
+</div></div>
+
+<div class="sec" id="tree"><h2>MaLa Tree</h2>
+<img src="images/malatree01.gif" alt="MaLa Tree tool" class="doc-img">
+<p>Create an emulator/game list tree with the MaLa Tree tool. Combined with nice graphics in a menu layout this produces great results.</p>
+<img src="images/menu01.jpg" alt="Tree menu example" class="doc-img">
+<img src="images/menu02.jpg" alt="Tree menu example 2" class="doc-img">
+<img src="images/menu03.jpg" alt="Tree menu example 3" class="doc-img">
+<p>Arcade menu examples:</p>
+<img src="images/menu04.jpg" alt="Arcade menu 4" class="doc-img">
+<img src="images/menu05.jpg" alt="Arcade menu 5" class="doc-img">
+<img src="images/menu06.jpg" alt="Arcade menu 6" class="doc-img">
+<img src="images/menu07.jpg" alt="Arcade menu 7" class="doc-img"></div>
+
+<div class="sec" id="detection"><h2>Controller Detection</h2>
+<p>Detection is triggered by the joystick buttons allocated to 1 up, 1 down and start. MaLa rotates to the corresponding side automatically and can switch game lists at the same time. Useful for cocktail tables.</p>
+<img src="images/ctrl1.gif" alt="Controller detection 1" class="doc-img">
+<img src="images/ctrl2.gif" alt="Controller detection 2" class="doc-img"></div>
+
+<div class="sec" id="faq"><h2>FAQ</h2>
+<div class="faq-q">What are the computer requirements for MaLa?</div>
+<div class="faq-a">Swindus runs MaLa on a Pentium III/650MHz with 512MB RAM and it works well. For which Windows versions MaLa v2.0 runs on, see <a href="download.html#v2-compat">Windows compatibility</a>.</div>
+<div class="faq-q">How do I get back to the options dialog?</div>
+<div class="faq-a">Right-click anywhere on the screen and choose "Options" from the menu.</div>
+<div class="faq-q">What image formats are supported?</div>
+<div class="faq-a">PNG, JPG, GIF and BMP.</div>
+<div class="faq-q">What video formats are supported?</div>
+<div class="faq-a">AVI (all installed codecs), MPG and WMV.</div>
+<div class="faq-q">Does MaLa change any registry or hidden settings?</div>
+<div class="faq-a">No. All files and settings reside in the MaLa folder. Copying the complete folder to another computer should work fine.</div>
+<div class="faq-q">Does MaLa support the LED-Wiz?</div>
+<div class="faq-a">Yes — check the <a href="plugins.html">Plugins page</a>.</div>
+<div class="faq-q">Can I edit ROM titles in MaLa?</div>
+<div class="faq-a">Yes, with MaLaGamelist.</div>
+<div class="faq-q">Does MaLa allow a different layout per emulator?</div>
+<div class="faq-a">Yes, for each emulator or game list. See the <a href="#layout-switch">Layout Switch</a> section above.</div>
+<div class="faq-q">Does MaLa implicitly recognise keyboard encoders like the IPAC?</div>
+<div class="faq-a">MaLa supports all keyboard encoders. If you can program your encoder on the command line, the on-the-fly programming should work.</div></div>
+
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">Wiki</div>
+<p>Full English documentation on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki at Arcadecontrols</a>.</p></div>
+<div class="sidebar-section"><div class="sidebar-heading">Sections</div>
+<p><a href="#started">Getting Started</a></p>
+<p><a href="#keys">Default Keys</a></p>
+<p><a href="#controller">Controller Setup</a></p>
+<p><a href="#mame">MAME Config</a></p>
+<p><a href="#emulator">Emulator Config</a></p>
+<p><a href="#gamelist">Game List Editor</a></p>
+<p><a href="#hw-setup">Hardware Setup</a></p>
+<p><a href="#faq">FAQ</a></p></div></aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>

@@ -12,6 +12,9 @@
 .sidebar a.here{color:var(--neon-g)}
 main h2{margin-top:1.8rem}
 main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
 .help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
 @media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
 </style></head>
@@ -22,6 +25,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/getting-started.html">Getting started</a></p>
 <p><a href="/help/2.0/">Help home</a></p>
 <p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
@@ -34,16 +40,34 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
 <p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
 <p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
-</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#keyboard">Keyboard</a><br><a href="#joystick">Joystick</a><br><a href="#mouse">Mouse</a><br><a href="#options">Options</a><br><a href="#mapping">Controller Mapping</a><br><a href="#encoder">Encoder</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; Options</div><h1>Controller</h1>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#keyboard">Keyboard</a><br><a href="#default-keys">Default keys</a><br><a href="#joystick">Joystick</a><br><a href="#mouse">Mouse</a><br><a href="#options">Options</a><br><a href="#mapping">Controller Mapping</a><br><a href="#encoder">Encoder</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; Options</div><h1>Controller</h1>
 <p>The <strong>Controller</strong> tab sets which keys, joystick buttons and mouse movements do what in MaLa. A keyboard encoder (I-PAC and similar) sends keys, so set it up on the <strong>Keyboard</strong> sub-tab.</p>
 <h2 id="keyboard">Keyboard</h2>
-<p>MaLa has four key sets (<strong>Set</strong> 1-4), for example one per player position. Click a box and press the key you want.</p>
+<figure class="help-shot"><img src="/help/2.0/images/controller.png" alt="Controller, Keyboard, Basic: key set 1 as it comes" loading="lazy"><figcaption>Controller, Keyboard, Basic: key set 1 as it comes</figcaption></figure>
+<p>MaLa has four key sets (<strong>Set</strong> 1-4), for example one per player position (see <a href="#mapping">Controller Mapping</a>).</p>
+<p><strong>To set a key:</strong> click the box (it turns grey while it waits), then press the key. For a shifted key, hold the <strong>&rsquo;Shift&rsquo; key</strong> and press the other key. Right-click a box to clear it.</p>
 <p><strong>Basic:</strong> move one game (<strong>1 up</strong> / <strong>1 down</strong>) or several (<strong>X up</strong> / <strong>X down</strong>), one letter up or down, <strong>Start game</strong>, <strong>Exit Menu/MaLa</strong>, open and close the MaLa menu and choose in it, previous and next game list and emulator. The list and emulator keys don&rsquo;t apply in tree mode.</p>
 <p><strong>Advanced:</strong> volume and songs, the Info window (open, previous and next page), random game, add the game to another list or remove it from this one, and screen orientation (switch, flip, or turn to 0, 90, 180 or 270 degrees).</p>
 <p><strong>External applications:</strong> up to three programs started by a key, each for MAME, other emulators or the jukebox.</p>
 <p><strong>Options:</strong> <strong>Key polling</strong> (raise it if the list scrolls too fast), <strong>Use key for options dialog</strong> (opens Options from a key instead of the right mouse button), and <strong>Use scrolling acceleration</strong>.</p>
 <p>The <strong>&rsquo;Shift&rsquo; key</strong> box sets a key that gives every other key a second job while held (shifted keys show in blue).</p>
-<p>Out of the box: Up and Down arrows move through the list, Left and Right switch list, <strong>1</strong> starts the game, <strong>2</strong> opens the menu and <strong>Esc</strong> exits (MaLa asks first).</p>
+<h2 id="default-keys">Default keys</h2>
+<p>Set 1 out of the box. The &rsquo;Shift&rsquo; key is <strong>Left Ctrl</strong> (Player 1 Button 1 on most keyboard encoders). Keys not listed are unassigned, so they can&rsquo;t clash with your encoder.</p>
+<table class="cmd-table">
+<tr><th>Action</th><th>Key</th><th>Arcade equivalent</th></tr>
+<tr><td>One game up / down</td><td>Up / Down</td><td>Player 1 Up / Down</td></tr>
+<tr><td>X games up / down</td><td>Shift + Up / Down</td><td>P1 Button 1 + Up / Down</td></tr>
+<tr><td>Previous / next game list</td><td>Left / Right</td><td>Player 1 Left / Right</td></tr>
+<tr><td>Previous / next emulator</td><td>Shift + Left / Right</td><td>P1 Button 1 + Left / Right</td></tr>
+<tr><td>Start game</td><td>1</td><td>Start 1</td></tr>
+<tr><td>Start a random game</td><td>Shift + 1</td><td>P1 Button 1 + Start 1</td></tr>
+<tr><td>Open / close the MaLa menu</td><td>2</td><td>Start 2</td></tr>
+<tr><td>Choose in the menu</td><td>1</td><td>Start 1</td></tr>
+<tr><td>Exit MaLa (it asks first)</td><td>Esc</td><td>--</td></tr>
+<tr><td>Open / close the Info window</td><td>Left Alt</td><td>Player 1 Button 2</td></tr>
+<tr><td>Next Info page</td><td>Space</td><td>Player 1 Button 3</td></tr>
+</table>
+<p>The joystick has no buttons assigned until you set them.</p>
 <h2 id="joystick">Joystick</h2>
 <p>Tick <strong>Use joystick</strong> (and <strong>Use multiple Joysticks/Gamepads</strong> for more than one), then choose a button or direction for each action on <strong>Basic</strong> and <strong>Advanced</strong>, as for the keyboard.</p>
 <ul><li><strong>Check</strong> shows which buttons and directions Windows reports as you press them. Use it to find a button&rsquo;s number. <strong>Open Windows Control Panel</strong> opens Windows&rsquo; own game controller settings.</li><li><strong>Options:</strong> <strong>Joystick polling</strong>, <strong>Joystick deadzone</strong> (how far the stick must move before it counts) and scrolling acceleration.</li><li>The <strong>&rsquo;Shift&rsquo;</strong> button works like the keyboard Shift key; or choose <strong>Use Keyboard Shift</strong> to share the keyboard&rsquo;s.</li></ul>
@@ -53,6 +77,7 @@ main ol li,main ul li{margin-bottom:.4rem}
 <h2 id="options">Options</h2>
 <ul><li><strong>Controller setups:</strong> <strong>Save</strong> keeps the whole controller setup under a name, <strong>Load</strong> brings one back, <strong>Delete</strong> removes it. A setup can be linked to a MAME controller file (<strong>Associated mame controller file</strong>).</li><li><strong>Up interval / Down interval:</strong> how many games <strong>X up</strong> and <strong>X down</strong> move. <strong>Use one page for interval</strong> moves one screen of the list; <strong>Use letters instead interval</strong> jumps to the next letter.</li><li><strong>Start game after random select:</strong> the random-game key starts the game, not just selects it.</li></ul>
 <h2 id="mapping">Controller Mapping</h2>
+<figure class="help-shot"><img src="/help/2.0/images/controller-mapping.png" alt="Controller, Controller Mapping: a key set for each side of a cocktail cabinet" loading="lazy"><figcaption>Controller, Controller Mapping: a key set for each side of a cocktail cabinet</figcaption></figure>
 <p>For cocktail and multi-sided cabinets. Give each side of the screen a key set or joystick (<strong>Set</strong>), and optionally a <strong>Gamelist</strong> and a <strong>Command</strong>. With <strong>Use mapping</strong> on, MaLa notices which side is being used (from 1 Up, 1 Down and Start game) and turns the screen to face it. Double-click the screen picture to turn it. <strong>Switch game list</strong> changes the list as well.</p>
 <h2 id="encoder">Encoder</h2>
 <p><strong>Use keyboard encoder on the fly programming</strong> runs your encoder&rsquo;s programming software to load a different key layout for each emulator or game. Set the <strong>Encoder software</strong>, a <strong>Default config (MaLa)</strong> for MaLa itself, and the <strong>Command line</strong> (placeholders <code>%config%</code> and <code>%rom%</code>). Per-emulator and per-game config files are set on <a href="/help/2.0/options/mame/#encoder">MAME Config</a> and <a href="/help/2.0/options/other-emulators/#encoder">Other Emu Config</a>.</p>

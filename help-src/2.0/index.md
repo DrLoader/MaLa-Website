@@ -14,6 +14,9 @@ This is the help for **MaLa 2.0** on Windows 10 and 11. The **Help** button in M
 | Upgrade from MaLa 1.x | [Upgrading from MaLa 1.x](#upgrade) below |
 | Fix a problem | [Troubleshooting and FAQ](/help/2.0/faq/) |
 | Look up a setting | The Options pages below, one for each tab |
+| Build a menu tree | [The MaLa Tree](/help/2.0/tree/) |
+| Edit a game list by hand | [The Game List Editor](/help/2.0/game-list-editor/) |
+| Look up a placeholder or a file | [Placeholders and files](/help/2.0/reference/) |
 
 ## The Options window {#options}
 
@@ -52,10 +55,10 @@ These come in the same download, next to `MaLa.exe`:
 
 | Program | What it does |
 |---|---|
-| `MalaGamelist.exe` | Game List Editor (also opened from [[Options > Game Lists]]) |
+| `MalaGamelist.exe` | [Game List Editor](/help/2.0/game-list-editor/) (also opened from [[Options > Game Lists]]) |
 | `MalaLayout.exe` | Layout Editor |
 | `MalaAttractMode.exe` | LED attract mode and control panel editor |
-| `MalaTree.exe` | Tree Editor (also opened from [[Options > GUI > Layout]]) |
+| `MalaTree.exe` | [Tree Editor](/help/2.0/tree/) (also opened from [[Options > GUI > Layout]]) |
 | `MaLaControlCmd.exe` | Control a running MaLa from a script, a shortcut or a Stream Deck button; `MaLaControlCmd.exe --help` lists the commands |
 | `MaLaControlGui.exe` | The same controls as buttons |
 | `MaLaPluginTester.exe` | Tests event plugins (for plugin writers) |

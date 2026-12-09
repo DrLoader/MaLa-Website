@@ -3,6 +3,8 @@ order: 80
 
 **Multi-screen support is coming in a later version of MaLa.** MaLa 2.0 uses one screen, as before.
 
+![The Screens tab in MaLa 2.0](screens.png)
+
 The plan is up to three screens on one cabinet:
 
 | Screen | Shows |

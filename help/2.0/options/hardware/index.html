@@ -12,6 +12,9 @@
 .sidebar a.here{color:var(--neon-g)}
 main h2{margin-top:1.8rem}
 main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
 .help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
 @media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
 </style></head>
@@ -22,6 +25,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/getting-started.html">Getting started</a></p>
 <p><a href="/help/2.0/">Help home</a></p>
 <p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
@@ -37,6 +43,7 @@ main ol li,main ul li{margin-bottom:.4rem}
 </div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#controller">Controller</a><br><a href="#lcd">LCD</a><br><a href="#led">LED</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; Options</div><h1>Hardware</h1>
 <p>The <strong>Hardware</strong> tab is for LED and LCD boards that MaLa drives itself. Connect the board first, then click <strong>Scan for Connected Hardware</strong>.</p>
 <div class="info-box" style="border-color:rgba(0,229,255,.35);background:rgba(0,229,255,.04)"><span class="info-label" style="color:var(--neon-c)">&#9658; NOTE</span>Many LED boards (LEDWiz, for example) are driven by an event plugin instead. Those are set up on <a href="/help/2.0/options/plugins/">Event Plugins</a>, not here.</div>
+<figure class="help-shot"><img src="/help/2.0/images/hardware.png" alt="The Hardware tab with no board connected" loading="lazy"><figcaption>The Hardware tab with no board connected</figcaption></figure>
 <h2 id="controller">Controller</h2>
 <p>MaLa uses up to two boards: <strong>Primary Hardware</strong> and <strong>Secondary Hardware</strong>. Pick a detected board under <strong>Hardware to allocate</strong> and click <strong>Set</strong> beside the slot; <strong>Clear</strong> frees the slot. Each slot shows the board it was given and how many LEDs it has. <strong>Enable lcd</strong> uses the primary board&rsquo;s LCD, with its <strong>Rows</strong> and <strong>Cols</strong>.</p>
 <p>If a board you set up isn&rsquo;t found when MaLa starts (a different cabinet, or the board unplugged), MaLa tells you. Clear or reassign the slot here; you don&rsquo;t need the old board connected.</p>

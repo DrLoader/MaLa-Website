@@ -4,6 +4,8 @@ order: 90
 
 The **Backup / Paths** tab makes and restores backups of your MaLa setup, and changes how the paths in your settings are stored.
 
+![Backup / Paths, the Paths page](backup-and-paths.png)
+
 ## Backup {#backup}
 
 Type a **Name** (and a **Comment** if you like) and click **Backup**. Make one before big changes, or before installing a new version.
