@@ -23,7 +23,7 @@ The body is a small Markdown subset:
                                     |---| row under it is optional)
   > NOTE: text                     a highlighted box ("NOTE" is the label;
                                     TIP, WARNING, IMPORTANT also work)
-  **bold**  `code`  [text](url)    inline
+  **bold**  *italic*  `code`  [text](url)    inline
   [[Menu > Path]]                  an Options path, shown highlighted
   ![Caption](mame.png)             a picture on a line of its own, from
                                     help-src/2.0/images/ (copied to help/2.0/images/)
@@ -79,6 +79,7 @@ def inline_plain(text):
                lambda m: '<span class="opt-path">' +
                m.group(1).replace(' &gt; ', ' &rarr; ') + '</span>', t)
     t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
+    t = re.sub(r'(?<![\w*])\*(?![\s*])([^*]+?)\*(?![\w*])', r'<em>\1</em>', t)
 
     def link(m):
         label, url = m.group(1), m.group(2)
