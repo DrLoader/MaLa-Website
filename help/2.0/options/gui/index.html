@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - GUI</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html" class="active">Support</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/" class="here">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#layout">Layout</a><br><a href="#options">Options</a><br><a href="#filter">Filter</a><br><a href="#start">MaLa Start</a><br><a href="#exit">MaLa Exit</a><br><a href="#game-start">Game Start/Quit</a><br><a href="#screensaver">Screensaver</a><br><a href="#display">Display</a><br><a href="#info-window">Info Window</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; Options</div><h1>GUI</h1>
+<p>The <strong>GUI</strong> tab sets how MaLa looks and behaves: the layout, pictures and videos, filters, what happens when MaLa starts and exits, when a game starts, the screensaver, the display and the Info window.</p>
+<h2 id="layout">Layout</h2>
+<table class="cmd-table">
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td><strong>Layout folder</strong></td><td>The folder your layout files (<code>.mll</code>) and their pictures are in. Empty means MaLa&rsquo;s own folder.</td></tr>
+<tr><td><strong>Available layouts</strong></td><td>The layouts found in the layout folder. Pick the one to use. Layouts are made and edited with <code>MalaLayout.exe</code>.</td></tr>
+<tr><td><strong>Layout files are located in a folder with the same name as the layout</strong></td><td>Each layout&rsquo;s pictures are in a subfolder named after the layout (for example <code>Neon\</code> for <code>Neon.mll</code>).</td></tr>
+<tr><td><strong>Auto layout switch</strong></td><td>Switch layout automatically: <strong>Emulator</strong> uses <code>emulatorname.mll</code> when you switch emulator; <strong>Gamelist</strong> uses <code>emulatorname_gamelistname.mll</code> when you switch game list.</td></tr>
+<tr><td><strong>Disable layout animation</strong></td><td>Turns off all layout animation. Use it on a slow computer.</td></tr>
+<tr><td><strong>Use sounds from layout</strong> / <strong>Use background music from layout</strong></td><td>Use the layout&rsquo;s own sounds and music instead of those on <a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a>.</td></tr>
+<tr><td><strong>Use tree</strong>, <strong>Tree menu snaps</strong>, <strong>Edit Tree</strong></td><td>Tree mode: browse your games through a menu tree instead of flat game lists. <strong>Edit Tree</strong> opens <code>MalaTree.exe</code>.</td></tr>
+</table>
+<div class="info-box" style="border-color:rgba(255,221,0,.35);background:rgba(255,221,0,.04)"><span class="info-label" style="color:var(--neon-y)">&#9658; IMPORTANT</span>MaLa finds a layout&rsquo;s pictures by file name in the <strong>layout folder</strong>, whatever folder the layout file itself names. If a layout&rsquo;s background or logo is missing, check the layout folder first. After copying a MaLa 1.x folder, make sure it points into your new install, not the old one.</div>
+<h2 id="options">Options</h2>
+<p>Three sub-tabs.</p>
+<h3 id="display-delay">Display Delay (for faster scrolling)</h3>
+<p><strong>Enable display delay</strong> waits a moment (<strong>Delay (ms)</strong>) before showing pictures, text and videos while you scroll, so scrolling stays fast. The <strong>Exceptions</strong> are updated at once even with the delay on (Text is recommended). <strong>Video display delay</strong> adds an extra wait before videos start.</p>
+<h3 id="pictures-and-video">Pictures and Video</h3>
+<table class="cmd-table">
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td><strong>Show pictures</strong></td><td>Show snaps, marquees, control panels and definable pictures. Off means none are shown, anywhere.</td></tr>
+<tr><td><strong>Show videos</strong></td><td>Show game videos and layout videos. Off means no videos at all.</td></tr>
+<tr><td><strong>Disable video sound</strong></td><td>Videos play silently.</td></tr>
+<tr><td><strong>Keep aspect ratio of pictures / videos</strong></td><td>Don&rsquo;t stretch pictures or videos to fill their box.</td></tr>
+<tr><td><strong>Picture Quality</strong></td><td>How pictures are scaled: faster or smoother.</td></tr>
+<tr><td><strong>Play Video Once (do not loop) then</strong></td><td>Play a video once, then <strong>Hide</strong> it or <strong>Freeze</strong> on the last frame.</td></tr>
+</table>
+<div class="info-box" style="border-color:rgba(0,229,255,.35);background:rgba(0,229,255,.04)"><span class="info-label" style="color:var(--neon-c)">&#9658; NOTE</span>A test install with <strong>Show videos</strong> off looks exactly like a broken video player. Check these two boxes first when pictures or videos are missing.</div>
+<h3 id="gamelists-misc">Gamelists / Misc</h3>
+<p><strong>Wrap games and gamelists</strong> and <strong>Wrap emulators</strong> go round from the end of a list to the start. <strong>Track selected game list and game</strong> starts MaLa where you left it. <strong>Remove brackets from names</strong> hides bracketed text, such as <code>(US)</code>, in the list (the files are not changed). <strong>Rotate clockwise on vertical orientation</strong> sets which way MaLa turns.</p>
+<h2 id="filter">Filter</h2>
+<p>Up to four filters for the MaLa menu (genre, players, controls and so on; genres need <code>catver.ini</code>, see <a href="/help/2.0/options/mame/#additional">MAME Config</a>). The box beside each filter preselects a value. <strong>Save as filter set</strong> keeps the current choice under a name; <strong>Delete filter set</strong> removes one. If a game list looks too short, check no filter is set here.</p>
+<h2 id="start">MaLa Start</h2>
+<table class="cmd-table">
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td><strong>Start game on mala start</strong></td><td>Starts a game as soon as MaLa starts: the <strong>Emulator</strong>, <strong>Game list</strong> and <strong>Game</strong> you choose, a <strong>random game</strong>, or the <strong>last played game</strong>.</td></tr>
+<tr><td><strong>Play video on MaLa start</strong></td><td>Plays a video once when MaLa starts.</td></tr>
+<tr><td><strong>Start with windows</strong></td><td>Starts MaLa when Windows starts (an entry in the Windows registry).</td></tr>
+<tr><td><strong>Start MaLa sooner: don&rsquo;t let Windows delay startup apps</strong></td><td>Windows holds back every startup program for a while after it starts. This turns that wait off, which roughly halved the time to MaLa on our test PC. It affects every startup program for your Windows user, not just MaLa. Unticking it puts the Windows setting back as it was. Only available while <strong>Start with windows</strong> is ticked.</td></tr>
+<tr><td><strong>Permit Multiple instances of MaLa to start</strong></td><td>MultiMaLa. Normally off: a second MaLa just stops.</td></tr>
+</table>
+<div class="info-box" style="border-color:rgba(0,255,136,.4);background:rgba(0,255,136,.05)"><span class="info-label" style="color:var(--neon-g)">&#9658; TIP</span>If your cabinet already starts MaLa another way (a shortcut in the Startup folder, or Task Scheduler), switch off one of the two.</div>
+<h2 id="exit">MaLa Exit</h2>
+<table class="cmd-table">
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td><strong>Exit action</strong></td><td>What happens when you exit MaLa: <strong>Quit</strong> to Windows, or <strong>Shutdown</strong>, <strong>Standby</strong> or <strong>Hibernate</strong> the PC.</td></tr>
+<tr><td><strong>Use alternative shutdown method</strong></td><td>Uses <code>shutdown.exe</code>. Only if the normal shutdown doesn&rsquo;t work on your PC.</td></tr>
+<tr><td><strong>Run application on exit</strong></td><td>Runs a program when MaLa exits.</td></tr>
+<tr><td><strong>Disable exit function in GUI</strong></td><td>Stops players exiting MaLa by accident.</td></tr>
+<tr><td><strong>Confirm Exit</strong></td><td>Asks before exiting.</td></tr>
+</table>
+<div class="info-box" style="border-color:rgba(0,255,136,.4);background:rgba(0,255,136,.05)"><span class="info-label" style="color:var(--neon-g)">&#9658; TIP</span>If MaLa ever stops responding, hold <strong>Ctrl+Q</strong> for about a second. MaLa closes and shows the Windows taskbar again.</div>
+<h2 id="game-start">Game Start/Quit</h2>
+<table class="cmd-table">
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td><strong>Pause background music on game start</strong></td><td>Music stops while you play and carries on after.</td></tr>
+<tr><td><strong>Use fullscreen starting picture instead of starting window</strong></td><td>Shows a full-screen picture (<strong>Horizontal</strong> and <strong>Vertical</strong>) as a game starts, or the layout&rsquo;s own with <strong>Use pictures from layout</strong>.</td></tr>
+<tr><td><strong>Sleep Before Start</strong></td><td>Waits (<strong>Sleep time (ms)</strong>) before starting the game, so the starting picture can be seen. Ticking the starting picture ticks this too: on a modern PC the game covers the picture almost at once.</td></tr>
+<tr><td><strong>Reorder layout after game quit</strong></td><td>Redraws the layout when you come back from a game. Only if the layout looks muddled after a game.</td></tr>
+</table>
+<h2 id="screensaver">Screensaver</h2>
+<p><strong>Use screensaver</strong> starts it after the number of seconds you set (300 = 5 minutes). On <strong>Files</strong>, choose <strong>Pictures</strong> or <strong>Video</strong> from your own folders, or those of the selected <strong>Emulator</strong> or <strong>Gamelist</strong>. On <strong>Options</strong>: how long each picture shows, random order, video sound, a watermark on videos, and stretching to full screen. <strong>Send plugin event only</strong> tells plugins the screensaver started without showing it.</p>
+<p>The screensaver never starts while a game is running.</p>
+<h2 id="display">Display</h2>
+<p><strong>Misc:</strong></p>
+<table class="cmd-table">
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td><strong>Disable splash screen</strong> / <strong>Splash time</strong></td><td>The MaLa logo when MaLa starts.</td></tr>
+<tr><td><strong>Show windows taskbar</strong></td><td>Keep the taskbar visible. Normally off on a cabinet.</td></tr>
+<tr><td><strong>Lo res mode</strong></td><td>For screens below 640 x 480.</td></tr>
+<tr><td><strong>Change desktop resolution to layout size</strong> / <strong>change resolution to</strong></td><td>Switches the screen resolution while MaLa runs: to a fixed-size layout&rsquo;s size, or to a size you choose. A layout with no fixed size leaves the resolution alone. <strong>Restore desktop resolution on options dialog</strong> switches back while Options is open.</td></tr>
+<tr><td><strong>Display Options in center of screen</strong></td><td>Where the Options window opens.</td></tr>
+<tr><td><strong>Use modern VCL Style</strong></td><td>A visual style for Options and MaLa&rsquo;s other windows (needs Windows 10 or later; restart MaLa to apply). The game list and layout are never styled.</td></tr>
+</table>
+<p><strong>Fades:</strong> fade in and out when MaLa starts and quits, when you switch list or emulator, and for the menu and Info window &ndash; <strong>None</strong>, <strong>Fast</strong> or <strong>Slow</strong>, with the two speeds set below.</p>
+<h2 id="info-window">Info Window</h2>
+<p>The Info window shows pages of information about the selected game. <strong>Info window size</strong> is a share of the screen. On <strong>Mame Pages</strong> and <strong>Other Emus Pages</strong>, add (<strong>New</strong>), remove (<strong>Del</strong>) and reorder the pages. A page can show <strong>History</strong>, <strong>Controls</strong>, <strong>Recommended Games</strong>, <strong>Hi Score</strong> or one of the game&rsquo;s pictures. History and Controls need the files on <a href="/help/2.0/options/mame/#additional">MAME Config</a>.</p>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>

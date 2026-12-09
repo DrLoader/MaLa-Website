@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - MAME Config</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html" class="active">Support</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/" class="here">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#basics">Basics</a><br><a href="#additional">Additional</a><br><a href="#pictures">Pictures and Videos</a><br><a href="#options">Options</a><br><a href="#encoder">Encoder</a><br><a href="#cp-viewer">Control Panel Viewer</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; Options</div><h1>MAME Config</h1>
+<p>The <strong>MAME Config</strong> tab tells MaLa where MAME is, where your ROMs are, and where to find the pictures, videos and extra files for MAME games. Set up the <strong>Basics</strong> first: nothing else works until MaLa can run MAME.</p>
+<div class="info-box" style="border-color:rgba(0,255,136,.4);background:rgba(0,255,136,.05)"><span class="info-label" style="color:var(--neon-g)">&#9658; TIP</span>Get MAME running a game on its own first (<code>mame pacman</code> in a command prompt, in MAME&rsquo;s folder). If MAME can&rsquo;t run a game, MaLa can&rsquo;t either. <a href="/getting-started.html#step1">Getting started</a> walks through it.</div>
+<h2 id="basics">Basics</h2>
+<table class="cmd-table">
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td><strong>Title</strong></td><td>The name shown for MAME in your layout.</td></tr>
+<tr><td><strong>MAME executable</strong></td><td>Your <code>mame.exe</code>. Click <strong>...</strong> to pick it; MaLa tells you which MAME it found. <strong>Config</strong> opens <code>mame.ini</code> for editing.</td></tr>
+<tr><td><strong>Rom info file (XML)</strong></td><td>MAME&rsquo;s list of every game it knows (<code>mame.xml</code>). MaLa needs it to build the MAME game list. <strong>Create</strong> makes it for you from your MAME: say Yes when MaLa offers. It takes a minute or two with a modern MAME. Make it again whenever you update MAME.</td></tr>
+<tr><td><strong>Rom path</strong></td><td>The folder your ROM zips are in. The number box beside it selects one of up to three ROM folders. <strong>Search in subfolders</strong> looks in folders below it too.</td></tr>
+<tr><td><strong>Game Collection Options</strong></td><td>Which games MaLa collects when it builds the game list.</td></tr>
+<tr><td><strong>Dos Window state</strong></td><td>How MAME&rsquo;s console window is shown when a game starts. Use <strong>Normal</strong> while testing, so you can read any error MAME prints; <strong>Minimized</strong> or <strong>Hidden</strong> for everyday use.</td></tr>
+<tr><td><strong>Command line</strong></td><td>What MaLa passes to MAME after the program name. Normally just <code>%rom%</code>, or <code>-rp %path% %rom%</code>. Placeholders: <code>%path%</code> (the ROM folder), <code>%rom%</code> (the ROM name), <code>%parent%</code> (the parent ROM of a clone), <code>%ext%</code>. <strong>Advanced</strong> sets extra command-line options for some games only.</td></tr>
+</table>
+<p>After you change the MAME executable, the XML file or the ROM folder, MaLa asks to refresh the game list when you press OK. Say <strong>Yes</strong>.</p>
+<h2 id="additional">Additional</h2>
+<p>Optional files that add information about each game. Get current copies from the <a href="https://github.com/AntoPISA/MAME_SupportFiles" target="_blank">MAME support files collection</a> or similar sites.</p>
+<table class="cmd-table">
+<tr><th>File</th><th>Used for</th></tr>
+<tr><td><strong>Catver.ini</strong></td><td>Genres: the genre filter and LCD screens.</td></tr>
+<tr><td><strong>Controls.ini</strong></td><td>Controls: filters and LCD screens.</td></tr>
+<tr><td><strong>History.dat</strong></td><td>Game history, shown in the Info window.</td></tr>
+<tr><td><strong>Mameinfo.dat</strong></td><td>MAME information, shown in the Info window.</td></tr>
+<tr><td><strong>Nplayers.ini</strong></td><td>Number of players: filters, LCD screens and LED lighting by player count. If set, it overrides the player information from controls.ini.</td></tr>
+</table>
+<h2 id="pictures">Pictures and Videos</h2>
+<p>The folders MaLa looks in for each game&rsquo;s pictures and videos. Each file is named after the game&rsquo;s ROM name: <code>pacman.png</code>, <code>pacman.mp4</code>.</p>
+<table class="cmd-table">
+<tr><th>Folder</th><th>What goes in it</th></tr>
+<tr><td><strong>Snap / Title</strong></td><td>Screenshots or title screens.</td></tr>
+<tr><td><strong>Marquee Pic</strong></td><td>Marquee pictures.</td></tr>
+<tr><td><strong>Control Panel Pic</strong></td><td>Control panel pictures.</td></tr>
+<tr><td><strong>Attract videos</strong></td><td>Game videos: <code>.avi</code>, <code>.mp4</code> or animated <code>.gif</code>. No codec packs needed.</td></tr>
+<tr><td><strong>Definable 1-5</strong></td><td>Extra layout pictures (cabinets, flyers, logos...), for layouts that have Definable boxes. The box beside each folder chooses how the files are named.</td></tr>
+</table>
+<div class="info-box" style="border-color:rgba(0,229,255,.35);background:rgba(0,229,255,.04)"><span class="info-label" style="color:var(--neon-c)">&#9658; NOTE</span>If <strong>Show pictures</strong> or <strong>Show videos</strong> is switched off on <span class="opt-path">GUI &rarr; Options &rarr; Pictures and Video</span>, nothing from these folders is shown, and Options says so beside the folders. Check that first when pictures or videos are missing.</div>
+<h2 id="options">Options</h2>
+<table class="cmd-table">
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td><strong>Gamelist for horizontal / vertical orientation</strong> with <strong>Auto gamelist switch</strong></td><td>Loads a different game list when you switch the screen orientation (not while controller mapping is on).</td></tr>
+<tr><td><strong>Auto rotate</strong></td><td>Rotates for vertical games. <strong>Rotate Mame with MaLa</strong> edits <code>mame.ini</code>; <strong>Rotate MaLa with Mame after quitting game</strong> turns MaLa round to match.</td></tr>
+<tr><td><strong>Use pictures and videos of master for clones</strong></td><td>A clone with no picture or video of its own uses its parent&rsquo;s.</td></tr>
+<tr><td><strong>Search definables in layout path</strong></td><td>Looks for Definable pictures in the layout folder as well.</td></tr>
+</table>
+<h2 id="encoder">Encoder</h2>
+<p>For keyboard encoders that can be reprogrammed per game (I-PAC and similar). <strong>Encoder config file</strong> is the default for MAME; tick <strong>Use game based encoder programming</strong> to load a per-game file from <strong>Config files path</strong>, named after the ROM with the <strong>Config file extension</strong> (for example <code>ipc</code>). The encoder program itself is set on <span class="opt-path">Controller &rarr; Encoder</span>.</p>
+<h2 id="cp-viewer">Control Panel Viewer</h2>
+<p>Runs an external control panel viewer program for the selected game. Set its <strong>Executable</strong> and <strong>Command line</strong> (placeholders <code>%rom%</code> and <code>%parent%</code>). <strong>Start viewer on game start</strong> shows it as the game starts; <strong>Replace Info Window with viewer</strong> opens the viewer instead of MaLa&rsquo;s Info window.</p>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>

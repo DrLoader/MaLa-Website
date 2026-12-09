@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - Backup / Paths</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html" class="active">Support</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/" class="here">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#backup">Backup</a><br><a href="#restore">Restore</a><br><a href="#paths">Paths</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; Options</div><h1>Backup / Paths</h1>
+<p>The <strong>Backup / Paths</strong> tab makes and restores backups of your MaLa setup, and changes how the paths in your settings are stored.</p>
+<h2 id="backup">Backup</h2>
+<p>Type a <strong>Name</strong> (and a <strong>Comment</strong> if you like) and click <strong>Backup</strong>. Make one before big changes, or before installing a new version.</p>
+<p>A backup saves MaLa&rsquo;s settings, game lists, layouts, tree, filter sets, controller setups, LCD screens and LED setup: everything MaLa keeps in its own folder, including the Info pages, <code>emulator_presets.ini</code>, and the settings of the Layout Editor and Attract Mode Editor. Hover over the <strong>Backup</strong> button for the full list of files.</p>
+<p>It does <strong>not</strong> save pictures, videos, sounds, music files, LED game files, plugins, MAME, or anything outside the MaLa folder.</p>
+<p>Backups are kept in the <code>backups</code> folder in MaLa&rsquo;s folder. <strong>Delete</strong> removes the selected backup.</p>
+<h2 id="restore">Restore</h2>
+<p>Pick a backup and click <strong>Restore</strong>. MaLa puts the saved files back and restarts. <strong>Show selection</strong> lets you restore only some of them (MaLa settings, MAME files, other emulators, LCD, LED, controller setups, layouts, filter sets, the tree, and the editors&rsquo; settings).</p>
+<h2 id="paths">Paths</h2>
+<p><strong>Saved paths now</strong> counts the paths in your settings that are relative (to MaLa&rsquo;s folder) and full.</p>
+<table class="cmd-table">
+<tr><th>Button</th><th>What it does</th></tr>
+<tr><td><strong>Make all paths relative</strong></td><td>Stores every path inside MaLa&rsquo;s folder relative to it, so the whole folder can be moved or renamed and keep working. Paths on other drives are never changed. MaLa 1.x can&rsquo;t read relative paths.</td></tr>
+<tr><td><strong>Make all paths full</strong></td><td>The opposite: full paths everywhere.</td></tr>
+<tr><td><strong>Use this install&rsquo;s folders</strong></td><td>For a folder copied from another MaLa install: points every setting that still uses the other install at the same folder in this one, wherever it exists here, then restarts MaLa. Anything without a match is left for you to change.</td></tr>
+</table>
+<p>Each button makes a backup first, so you can undo it with <strong>Restore</strong>.</p>
+<p><strong>Remind me when I change a path</strong> reminds you about this page when you change a folder elsewhere in Options.</p>
+<h3 id="old-paths">When MaLa says a setting points into another MaLa install</h3>
+<p>After you copy a MaLa folder (from 1.x, say), your settings still name the old folder. MaLa checks at every start, and if any of them points into another MaLa install it shows a window about it. Click <strong>Use this install&rsquo;s folders</strong> here to fix it.</p>
+<p>If your setup uses another install&rsquo;s folders on purpose, tick <strong>No old-paths notice at startup</strong> (or "Don&rsquo;t show this again" in the window). That covers the paths you have now; a new or changed one brings the notice back.</p>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>

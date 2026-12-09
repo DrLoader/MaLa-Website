@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - MaLa 2.0 help</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html" class="active">Support</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/" class="here">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#start">Where to start</a><br><a href="#options">The Options window</a><br><a href="#upgrade">Upgrading from MaLa 1.x</a><br><a href="#tools">The companion tools</a><br><a href="#contact">Getting help from a person</a></p></div></aside><main><div class="help-crumbs">MaLa 2.0 help</div><h1>MaLa 2.0 help</h1>
+<p>This is the help for <strong>MaLa 2.0</strong> on Windows 10 and 11. The <strong>Help</strong> button in MaLa&rsquo;s Options window brings you straight to the page for the tab you are on.</p>
+<div class="info-box" style="border-color:rgba(0,255,136,.4);background:rgba(0,255,136,.05)"><span class="info-label" style="color:var(--neon-g)">&#9658; TIP</span>New to MaLa, or no games showing yet? Start with <a href="/getting-started.html">Getting started</a>: it takes you from MAME to a working game list in about 15 minutes.</div>
+<h2 id="start">Where to start</h2>
+<table class="cmd-table">
+<tr><th>If you want to...</th><th>Go to</th></tr>
+<tr><td>Set MaLa up for the first time</td><td><a href="/getting-started.html">Getting started</a></td></tr>
+<tr><td>Upgrade from MaLa 1.x</td><td><a href="#upgrade">Upgrading from MaLa 1.x</a> below</td></tr>
+<tr><td>Fix a problem</td><td><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></td></tr>
+<tr><td>Look up a setting</td><td>The Options pages below, one for each tab</td></tr>
+</table>
+<h2 id="options">The Options window</h2>
+<p>Right-click anywhere in MaLa and choose <strong>Options</strong>. Use a mouse and keyboard here; the joystick is for playing. Each tab has its own help page:</p>
+<table class="cmd-table">
+<tr><th>Tab</th><th>What it sets</th></tr>
+<tr><td><a href="/help/2.0/options/mame/">MAME Config</a></td><td>Where MAME, your ROMs and mame.xml are; pictures, videos and extra files for MAME games</td></tr>
+<tr><td><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></td><td>Every emulator other than MAME: program, ROM folder, command line, pictures</td></tr>
+<tr><td><a href="/help/2.0/options/gui/">GUI</a></td><td>Layouts, display, filters, what happens when MaLa starts and exits, the screensaver, the Info window</td></tr>
+<tr><td><a href="/help/2.0/options/controller/">Controller</a></td><td>Keys, joysticks, mouse, controller mapping and keyboard encoders</td></tr>
+<tr><td><a href="/help/2.0/options/game-lists/">Game Lists</a></td><td>Your game lists, Most played, hiding lists</td></tr>
+<tr><td><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></td><td>Volume, event sounds, background music and the MP3 jukebox</td></tr>
+<tr><td><a href="/help/2.0/options/hardware/">Hardware</a></td><td>LED and LCD boards, LED attract mode</td></tr>
+<tr><td><a href="/help/2.0/options/screens/">Screens</a></td><td>Multi-screen cabinets (coming in a later version)</td></tr>
+<tr><td><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></td><td>Backups, Restore, and where your paths point</td></tr>
+<tr><td><a href="/help/2.0/options/plugins/">Event Plugins</a></td><td>Plugins that react to what MaLa does</td></tr>
+<tr><td><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></td><td>MaLa.log and how much it records</td></tr>
+</table>
+<p>Press <strong>OK</strong> to keep your changes or <strong>Cancel</strong> to throw them away. Some changes ask to refresh the game list, and a few (marked in Options) need MaLa to restart.</p>
+<h2 id="upgrade">Upgrading from MaLa 1.x</h2>
+<p>Install MaLa 2.0 in a <strong>copy</strong> of your MaLa 1.x folder, never over it. The Read Me First in the download explains each step. In short:</p>
+<ol><li>Copy your whole MaLa folder somewhere new, for example <code>C:\MaLa2</code>.</li><li>Copy everything in the zip&rsquo;s <code>MaLa2_00</code> folder into the copy.</li><li>Start <code>MaLa.exe</code> from the copy. It saves your 1.x files in a <code>v1_backup</code> folder before it changes anything.</li><li>If MaLa says some settings still point into your old MaLa folder, use <span class="opt-path">Options &rarr; Backup / Paths &rarr; Paths</span> <strong>Use this install&rsquo;s folders</strong>. See <a href="/help/2.0/options/backup-and-paths/#paths">Backup / Paths</a>.</li></ol>
+<p>Keep the old folder until you are happy with 2.0: MaLa 1.x cannot read every file MaLa 2.0 writes.</p>
+<h2 id="tools">The companion tools</h2>
+<p>These come in the same download, next to <code>MaLa.exe</code>:</p>
+<table class="cmd-table">
+<tr><th>Program</th><th>What it does</th></tr>
+<tr><td><code>MalaGamelist.exe</code></td><td>Game List Editor (also opened from <span class="opt-path">Options &rarr; Game Lists</span>)</td></tr>
+<tr><td><code>MalaLayout.exe</code></td><td>Layout Editor</td></tr>
+<tr><td><code>MalaAttractMode.exe</code></td><td>LED attract mode and control panel editor</td></tr>
+<tr><td><code>MalaTree.exe</code></td><td>Tree Editor (also opened from <span class="opt-path">Options &rarr; GUI &rarr; Layout</span>)</td></tr>
+<tr><td><code>MaLaControlCmd.exe</code></td><td>Control a running MaLa from a script, a shortcut or a Stream Deck button; <code>MaLaControlCmd.exe --help</code> lists the commands</td></tr>
+<tr><td><code>MaLaControlGui.exe</code></td><td>The same controls as buttons</td></tr>
+<tr><td><code>MaLaPluginTester.exe</code></td><td>Tests event plugins (for plugin writers)</td></tr>
+<tr><td><code>MaLaMultiMon.exe</code></td><td>Screen setup for multi-screen cabinets (a preview)</td></tr>
+</table>
+<p>Close MaLa before you use a tool that changes its files (all of them except the two Control programs), then start MaLa again. Use the 2.0 tools with MaLa 2.0, and keep your old 1.x tools with your old folder.</p>
+<h2 id="contact">Getting help from a person</h2>
+<p>Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>, or post in the <a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">MaLa board on the BYOAC forum</a>. For a problem, attach <code>MaLa.log</code> from MaLa&rsquo;s folder: see <a href="/help/2.0/options/logging/">Credits, Help and Logging</a>.</p>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>

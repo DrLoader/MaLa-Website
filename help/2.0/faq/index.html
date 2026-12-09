@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - Troubleshooting and FAQ</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html" class="active">Support</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/" class="here">Troubleshooting and FAQ</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#setup">Setting up</a><br><a href="#playing">Playing</a><br><a href="#upgrade">Upgrading from 1.x</a><br><a href="#log">Sending a log</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a></div><h1>Troubleshooting and FAQ</h1>
+<p>Most problems have a simple cause. Work down the list for what you see. Still stuck? Send the log (see <a href="#log">the end of this page</a>).</p>
+<h2 id="setup">Setting up</h2>
+<h3 id="xml-not-set">"Mame XML file not set!"</h3>
+<p>MaLa doesn&rsquo;t know where MAME is yet. Set <strong>MAME executable</strong> and <strong>Rom info file (XML)</strong> on <span class="opt-path">Options &rarr; MAME Config &rarr; Basics</span>. See <a href="/help/2.0/options/mame/#basics">MAME Config</a>.</p>
+<h3 id="empty-list">The game list is empty</h3>
+<ul><li>Check <strong>Rom path</strong> on <span class="opt-path">Options &rarr; MAME Config &rarr; Basics</span> is the folder your ROM zips are in.</li><li>Your ROMs must match your MAME version. Start a game in MAME on its own first (<code>mame pacman</code> in a command prompt, in MAME&rsquo;s folder). If MAME can&rsquo;t run it, MaLa can&rsquo;t either.</li><li>MaLa lists only the games whose ROMs it finds. After changing the ROM folder, say <strong>Yes</strong> when MaLa asks to refresh the game list.</li><li>Check the game list isn&rsquo;t hidden (<span class="opt-path">Options &rarr; Game Lists</span>, "Hide this list") and that no filter is set (<span class="opt-path">Options &rarr; GUI &rarr; Filter</span>).</li></ul>
+<h3 id="smartscreen">Windows says "Windows protected your PC"</h3>
+<p>MaLa isn&rsquo;t code-signed, so Windows doesn&rsquo;t recognise it yet. Click <strong>More info</strong>, then <strong>Run anyway</strong>. To stop most of these warnings, right-click the zip before you extract it, choose <strong>Properties</strong>, tick <strong>Unblock</strong> and click OK.</p>
+<h3 id="antivirus">My antivirus quarantined a MaLa file</h3>
+<p>Only download MaLa from <a href="/download.html">malafe.net</a> or the MaLa releases page on GitHub. If the file came from there, restore it from quarantine and add the MaLa folder to your antivirus exclusions. If you are unsure, email first.</p>
+<h3 id="xp">Windows XP says "not a valid Win32 application"</h3>
+<p>MaLa 2.0 needs Windows 10 or 11 (most of it also runs on Windows 7, which isn&rsquo;t supported). On Windows XP, use <a href="/download.html#v191">MaLa 1.9</a>.</p>
+<h2 id="playing">Playing</h2>
+<h3 id="game-quits">A game starts, then MaLa comes straight back</h3>
+<p>Run the same game in the emulator on its own. If it doesn&rsquo;t run there, fix the emulator first. For an emulator other than MAME, set its window state to <strong>Normal</strong> on <span class="opt-path">Options &rarr; Other Emu Config &rarr; Execution</span> while testing, so you can read any error it shows. For MAME, the same setting is <strong>Dos Window state</strong> on <span class="opt-path">Options &rarr; MAME Config &rarr; Basics</span>.</p>
+<h3 id="no-pictures">No pictures or videos</h3>
+<ul><li>Check <strong>Show pictures</strong> and <strong>Show videos</strong> are ticked: <span class="opt-path">Options &rarr; GUI &rarr; Options &rarr; Pictures and Video</span>. When they are off, Options says so beside the picture and video folders.</li><li>Check the folders on <span class="opt-path">Options &rarr; MAME Config &rarr; Pictures and Videos</span> (or the emulator&rsquo;s own on <span class="opt-path">Options &rarr; Other Emu Config &rarr; Options</span>).</li><li>Files are named after the game&rsquo;s ROM name: <code>pacman.png</code>, <code>pacman.mp4</code>. Videos can be <code>.avi</code>, <code>.mp4</code> or animated <code>.gif</code>.</li><li>If the layout&rsquo;s own pictures (background, logo) are missing, check the layout folder on <span class="opt-path">Options &rarr; GUI &rarr; Layout</span>. MaLa looks for layout pictures in that folder, whatever folder the layout file names.</li></ul>
+<h3 id="joystick">The joystick doesn&rsquo;t do anything</h3>
+<p>Tick <strong>Use joystick</strong> on <span class="opt-path">Options &rarr; Controller &rarr; Joystick</span>, then use the <strong>Check</strong> tab there to see which buttons Windows reports as you press them. See <a href="/help/2.0/options/controller/#joystick">Controller</a>.</p>
+<h3 id="slow-start">MaLa takes a long time to appear when Windows starts</h3>
+<p>Windows holds back every startup program until the PC has gone quiet. MaLa appears by itself; give it a minute. <strong>Start MaLa sooner</strong> on <span class="opt-path">Options &rarr; GUI &rarr; MaLa Start</span> shortens the wait. See <a href="/help/2.0/options/gui/#start">GUI</a>.</p>
+<h3 id="starts-twice">MaLa starts twice, or the second start does nothing</h3>
+<p>Your cabinet may start MaLa two ways: <strong>Start with windows</strong> in Options, and your own shortcut or scheduled task. Only one MaLa runs, so this does no harm, but switch one of them off.</p>
+<h2 id="upgrade">Upgrading from 1.x</h2>
+<h3 id="old-paths">After upgrading, MaLa shows a window about another MaLa install</h3>
+<p>Your settings were copied from your old MaLa folder and some of them still point into it. Use <span class="opt-path">Options &rarr; Backup / Paths &rarr; Paths</span> <strong>Use this install&rsquo;s folders</strong>: it makes a backup, points those settings at the same folders in your new install where they exist there, and restarts MaLa. See <a href="/help/2.0/options/backup-and-paths/#paths">Backup / Paths</a>.</p>
+<h3 id="plugin-settings">A plugin still uses my old folder</h3>
+<p>Plugins keep their own settings files, which MaLa can&rsquo;t check. Open each plugin&rsquo;s settings from <span class="opt-path">Options &rarr; Event Plugins</span> (<strong>Configure</strong>) and save them again from the new folder.</p>
+<h3 id="go-back">Can I go back to MaLa 1.x?</h3>
+<p>Yes, if you installed 2.0 in a copy: your original folder is untouched, so just run 1.x from there. MaLa 1.x can&rsquo;t read some of the files MaLa 2.0 writes, so don&rsquo;t point 1.x at a 2.0 folder. MaLa 2.0 also saved your 1.x files in the <code>v1_backup</code> folder of the copy.</p>
+<h2 id="log">Sending a log</h2>
+<p>MaLa writes <code>MaLa.log</code> in its own folder. When something goes wrong:</p>
+<ol><li>Make the problem happen again.</li><li>Email <code>MaLa.log</code> to <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>, with a line on what you did and what you expected. Logs roll over when they get big, so send <code>MaLa.1.log</code> to <code>MaLa.4.log</code> too if they are there.</li><li>Say which Windows version you have, and which emulator or tool you were using.</li></ol>
+<p>If the problem happened the <strong>first</strong> time MaLa 2.0 started on your settings, send the log from that run before starting MaLa again. See <a href="/help/2.0/options/logging/">Credits, Help and Logging</a> for the logging level.</p>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>
