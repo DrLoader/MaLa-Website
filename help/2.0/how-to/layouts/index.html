@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - Get and install layouts</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html">Support</a><a href="/help/2.0/" class="active">Help</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
+<div class="help-sub">How do I...?</div>
+<p><a href="/help/2.0/how-to/add-an-emulator/">Add another emulator</a></p>
+<p><a href="/help/2.0/how-to/layouts/" class="here">Get and install layouts</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#where">Where to get layouts</a><br><a href="#install">Install a layout</a><br><a href="#pictures">Where the pictures go</a><br><a href="#per-emulator">One layout per emulator or game list</a><br><a href="#missing">The background or pictures are still missing</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; How do I...?</div><h1>Get and install layouts</h1>
+<p>A layout is what MaLa looks like: the background, where the game list, pictures and videos go, the fonts and colours. A layout is a <code>.mll</code> file plus its pictures.</p>
+<h2 id="where">Where to get layouts</h2>
+<ul><li>The <a href="/layouts.html">Layouts page</a> on this site has over 60 layouts made by the MaLa community, each with screenshots and a download.</li><li>Make your own, or change one you have, with the layout editor, <code>MalaLayout.exe</code> in MaLa&rsquo;s folder.</li></ul>
+<h2 id="install">Install a layout</h2>
+<p>MaLa looks for layouts in the <strong>layout folder</strong> set on <span class="opt-path">Options &rarr; GUI &rarr; Layout</span>. If that is empty, the layout folder is MaLa&rsquo;s own folder.</p>
+<ol><li>Unzip the download somewhere you can see it first.</li><li>Put the <code>.mll</code> file straight into the layout folder. MaLa only lists <code>.mll</code> files that are directly in it, not in folders below it.</li><li>Put the pictures where MaLa will look for them (next section).</li><li>If the download has font files (<code>.ttf</code>), install them: right-click each one and choose <strong>Install</strong>.</li><li>In MaLa, open <span class="opt-path">Options &rarr; GUI &rarr; Layout</span> and pick the layout from <strong>Available layouts</strong>.</li></ol>
+<h2 id="pictures">Where the pictures go</h2>
+<p>This is the most common layout problem: the layout loads, but the background or logo is missing. It depends on one tick on <span class="opt-path">Options &rarr; GUI &rarr; Layout</span>, <strong>Layout files are located in a folder with the same name as the layout</strong>:</p>
+<table class="cmd-table">
+<tr><th>The tick is...</th><th>The pictures for <code>Neon.mll</code> go in...</th></tr>
+<tr><td><strong>On</strong> (the default)</td><td>a folder called <code>Neon</code> inside the layout folder</td></tr>
+<tr><td><strong>Off</strong></td><td>the layout folder itself, beside the <code>.mll</code></td></tr>
+</table>
+<p>So, with the tick on and MaLa&rsquo;s own folder as the layout folder:</p>
+<table class="cmd-table">
+<tr><th>File</th><th>Goes in</th></tr>
+<tr><td><code>Neon.mll</code></td><td><code>MaLa\</code></td></tr>
+<tr><td><code>background.png</code>, <code>logo.png</code>...</td><td><code>MaLa\Neon\</code></td></tr>
+</table>
+<p>Downloads are packed in different ways. Some have the <code>.mll</code> inside the picture folder: move the <code>.mll</code> up one level, into the layout folder. Some have no folder at all: make one with the layout&rsquo;s name and put the pictures in it.</p>
+<div class="info-box" style="border-color:rgba(0,229,255,.35);background:rgba(0,229,255,.04)"><span class="info-label" style="color:var(--neon-c)">&#9658; NOTE</span>MaLa finds a layout&rsquo;s pictures by their file names only. A folder written inside the layout file is ignored, so a layout made on another PC works as long as its pictures are where the table above says.</div>
+<h2 id="per-emulator">One layout per emulator or game list</h2>
+<p>MaLa can change layout by itself when you switch emulator or game list. Turn on <strong>Auto layout switch</strong> on <span class="opt-path">Options &rarr; GUI &rarr; Layout</span> and name the layouts after the emulator, or the emulator and the list, as MaLa shows them: <code>mame.mll</code>, <code>mame_shooter.mll</code>, <code>snes.mll</code>. The full rules are in <a href="/help/2.0/options/gui/#layout-switch">Layout names for Auto layout switch</a>.</p>
+<h2 id="missing">The background or pictures are still missing</h2>
+<ul><li>Check the <strong>layout folder</strong> on <span class="opt-path">Options &rarr; GUI &rarr; Layout</span> is the folder you put the files in. After copying a MaLa 1.x folder it may still point into the old install.</li><li>Check the tick and the folder name match (the table above). The folder name must be the layout&rsquo;s name exactly.</li><li>Check the pictures&rsquo; file names haven&rsquo;t changed, for example by unzipping into a folder that renamed them.</li><li>Game pictures (snapshots, marquees, videos) are a different thing: they come from the folders on <span class="opt-path">Options &rarr; MAME Config &rarr; Pictures and Videos</span>. See <a href="/help/2.0/faq/#no-pictures">No pictures or videos</a>.</li><li><code>MaLa.log</code> names every layout picture it could not find, once, when the layout loads.</li></ul>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer><script>
+/* Help page view count (stats Worker v29): page, #anchor, and where the reader came from - never the full address, no cookies. */
+(function(){try{var r=document.referrer,s='none',h='';
+if(r){var u=new URL(r),host=u.hostname.replace(/^www\./,'');
+if(host==='malafe.net'){s=u.pathname.indexOf('/help/')===0?'help':'site';}else{s='ext';h=u.hostname;}}
+var q='/stats/helpview?p='+encodeURIComponent(location.pathname)+'&a='+encodeURIComponent(location.hash.slice(1))+'&s='+s+'&h='+encodeURIComponent(h);
+if(navigator.sendBeacon){navigator.sendBeacon(q);}else{fetch(q,{method:'POST',keepalive:true});}}catch(e){}})();
+</script>
+</body></html>

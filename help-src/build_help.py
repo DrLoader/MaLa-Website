@@ -8,6 +8,7 @@ Source files
   help-src/2.0/index.md              -> help/2.0/index.html
   help-src/2.0/faq.md                -> help/2.0/faq/index.html
   help-src/2.0/options/<slug>.md     -> help/2.0/options/<slug>/index.html
+  help-src/2.0/how-to/<slug>.md      -> help/2.0/how-to/<slug>/index.html
 
 Each file starts with a header block, then a blank line, then the body:
   title: GUI                       (the page heading; the browser title is
@@ -228,12 +229,18 @@ def collect():
     for name in sorted(os.listdir(od)):
         if name.endswith('.md'):
             pages.append((os.path.join(od, name), BASE + 'options/' + name[:-3] + '/', 'options'))
+    hd = os.path.join(SRC, 'how-to')
+    if os.path.isdir(hd):
+        for name in sorted(os.listdir(hd)):
+            if name.endswith('.md'):
+                pages.append((os.path.join(hd, name), BASE + 'how-to/' + name[:-3] + '/', 'how-to'))
     result = []
     for p, url, group in pages:
         meta, body = read_page(p)
         result.append(dict(path=p, url=url, group=group, meta=meta, body=body,
                            order=int(meta.get('order', '999'))))
-    result.sort(key=lambda d: (d['group'] != 'top', d['order'], d['url']))
+    group_rank = {'top': 0, 'how-to': 1, 'options': 2}
+    result.sort(key=lambda d: (group_rank[d['group']], d['order'], d['url']))
     slugs = [d['url'].split('/')[-2] for d in result if d['group'] == 'options']
     missing = [s for s in REQUIRED_OPTION_SLUGS if s not in slugs]
     if missing:
@@ -251,6 +258,14 @@ def render(page, pages, template):
         name = d['meta'].get('menu', d['meta']['title'])
         cls = ' class="here"' if d is page else ''
         menu.append('<p><a href="%s"%s>%s</a></p>' % (d['url'], cls, html.escape(name)))
+    if any(d['group'] == 'how-to' for d in pages):
+        menu.append('<div class="help-sub">How do I...?</div>')
+        for d in pages:
+            if d['group'] != 'how-to':
+                continue
+            name = d['meta'].get('menu', d['meta']['title'])
+            cls = ' class="here"' if d is page else ''
+            menu.append('<p><a href="%s"%s>%s</a></p>' % (d['url'], cls, html.escape(name)))
     menu.append('<div class="help-sub">Options window</div>')
     for d in pages:
         if d['group'] != 'options':
@@ -266,6 +281,8 @@ def render(page, pages, template):
     crumbs = '<a href="%s">MaLa 2.0 help</a>' % BASE
     if page['group'] == 'options':
         crumbs += ' &rarr; Options'
+    elif page['group'] == 'how-to':
+        crumbs += ' &rarr; How do I...?'
     if page['url'] == BASE:
         crumbs = 'MaLa 2.0 help'
     title = page['meta']['title']

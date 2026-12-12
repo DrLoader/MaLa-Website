@@ -4,7 +4,7 @@ order: 20
 
 The **Other Emu Config** tab holds every emulator other than MAME. The list on the left is your emulators: **New** adds one, **Del** deletes the selected one, and the arrows change the order MaLa switches through them.
 
-> IMPORTANT: Before you add an emulator to MaLa, start a game in it from a command prompt, with whatever options it needs. MaLa passes that same command for you; it can't work it out. [Getting started](/getting-started.html#other-emulators) has a worked example with Stella.
+> IMPORTANT: Before you add an emulator to MaLa, start a game in it from a command prompt, with whatever options it needs. MaLa passes that same command for you; it can't work it out. [Getting started](/getting-started.html#other-emulators) has a worked example with Stella. Step by step, with what to check when a game won't start: [Add another emulator](/help/2.0/how-to/add-an-emulator/).
 
 ## Basics {#basics}
 

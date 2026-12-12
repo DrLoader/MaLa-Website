@@ -31,7 +31,7 @@ Name the layouts after the emulator and game list (as MaLa shows them), in lower
 
 If there's no layout for the list, MaLa tries the emulator's layout, then `standard.mll`.
 
-> IMPORTANT: MaLa finds a layout's pictures by file name in the **layout folder**, whatever folder the layout file itself names. If a layout's background or logo is missing, check the layout folder first. After copying a MaLa 1.x folder, make sure it points into your new install, not the old one.
+> IMPORTANT: MaLa finds a layout's pictures by file name in the **layout folder**, whatever folder the layout file itself names. If a layout's background or logo is missing, check the layout folder first. After copying a MaLa 1.x folder, make sure it points into your new install, not the old one. Installing a downloaded layout: [Get and install layouts](/help/2.0/how-to/layouts/).
 
 ## Options {#options}
 

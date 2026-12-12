@@ -42,6 +42,10 @@ Run the same game in the emulator on its own. If it doesn't run there, fix the e
 - Files are named after the game's ROM name: `pacman.png`, `pacman.mp4`. Videos can be `.avi`, `.mp4` or animated `.gif`.
 - If the layout's own pictures (background, logo) are missing, check the layout folder on [[Options > GUI > Layout]]. MaLa looks for layout pictures in that folder, whatever folder the layout file names.
 
+### The layout's background or logo is missing {#layout-pictures}
+
+The layout's pictures are not where MaLa looks for them. See [Where the pictures go](/help/2.0/how-to/layouts/#pictures).
+
 ### The joystick doesn't do anything {#joystick}
 
 Tick **Use joystick** on [[Options > Controller > Joystick]], then use the **Check** tab there to see which buttons Windows reports as you press them. See [Controller](/help/2.0/options/controller/#joystick).
@@ -85,6 +89,26 @@ Yes, through a plugin. See the [Plugins page](/plugins.html) and [Event Plugins]
 ### Can I change the names of games? {#names}
 
 Yes, with the [Game List Editor](/help/2.0/game-list-editor/).
+
+### How do I add another emulator? {#add-emulator}
+
+See [Add another emulator](/help/2.0/how-to/add-an-emulator/): test it at a command prompt, add it on [[Options > Other Emu Config]], then refresh its game list.
+
+### How do I get all my games for another emulator into a list? {#other-emulator-games}
+
+Switch to the emulator and choose **Refresh main game list** from the MaLa menu. MaLa lists every file in the emulator's Rom path with one of its extensions in its **All Games** list. For smaller lists, use the [Game List Editor](/help/2.0/game-list-editor/).
+
+### Can games from several emulators be in one list? {#several-emulators}
+
+Not in one game list: each list belongs to one emulator. To reach all your emulators from one place, use [the MaLa Tree](/help/2.0/tree/): one menu, with a node for each emulator's lists. Mixing emulators in one list is planned for a later version.
+
+### Can I use two versions of MAME? {#two-mames}
+
+Yes, as two emulators. Keep MAME on [[Options > MAME Config]], and add the other version, in its own folder, on [[Options > Other Emu Config]] like any other emulator: extension `zip`, command line `-rompath "%path%" %rom%`. Its games are listed by file name. Choosing a MAME version automatically for each game is planned for a later version.
+
+### Where do I get layouts? {#layouts}
+
+From the [Layouts page](/layouts.html). How to install one: [Get and install layouts](/help/2.0/how-to/layouts/).
 
 ### Can each emulator or game list have its own layout? {#layout-per-list}
 

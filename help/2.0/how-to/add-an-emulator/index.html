@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - Add another emulator</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html">Support</a><a href="/help/2.0/" class="active">Help</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
+<div class="help-sub">How do I...?</div>
+<p><a href="/help/2.0/how-to/add-an-emulator/" class="here">Add another emulator</a></p>
+<p><a href="/help/2.0/how-to/layouts/">Get and install layouts</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#test">1. Start a game without MaLa</a><br><a href="#add">2. Add the emulator in MaLa</a><br><a href="#command-line">3. Write the command line</a><br><a href="#games">4. Collect the games</a><br><a href="#troubleshooting">When a game won&rsquo;t start</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a> &rarr; How do I...?</div><h1>Add another emulator</h1>
+<p>MaLa runs any emulator that can start a game from a command line: console emulators, computer emulators, pinball, laserdisc, even PC games. This page takes you from a working emulator to a working game list, then covers what to check when a game won&rsquo;t start. Every setting is described on <a href="/help/2.0/options/other-emulators/">Other Emu Config</a>.</p>
+<h2 id="test">1. Start a game without MaLa</h2>
+<p>MaLa can only pass on a command you already know works. Open a command prompt in the emulator&rsquo;s folder and start one game by hand, with the full path to the game file:</p>
+<p><code>snes9x-x64.exe "D:\Roms\SNES\Super Mario World.sfc"</code></p>
+<p>Try it until the game starts and the emulator closes again the way you want. Note exactly what you typed: the options, and whether the path needed quotes. Some emulators need quotes around the path, others refuse them.</p>
+<h2 id="add">2. Add the emulator in MaLa</h2>
+<ol><li>Right-click anywhere in MaLa and choose <strong>Options</strong>, then the <strong>Other Emu Config</strong> tab.</li><li>Press <strong>New</strong> and give the emulator a name. The name matters later for its own layout (see <a href="/help/2.0/how-to/layouts/#per-emulator">one layout per emulator</a>).</li><li><strong>Executable</strong>: the emulator&rsquo;s program.</li><li><strong>Rom path</strong>: the folder the games are in. Tick <strong>Search in subfolders</strong> if they are in folders below it.</li><li><strong>Rom extensions</strong>: the file types that count as games, without dots, separated by commas: <code>sfc,smc</code>.</li></ol>
+<h2 id="command-line">3. Write the command line</h2>
+<p>The command line is everything you typed after the program name, with the game&rsquo;s path replaced by placeholders:</p>
+<table class="cmd-table">
+<tr><th>You typed</th><th>Command line in MaLa</th></tr>
+<tr><td><code>"D:\Roms\SNES\Super Mario World.sfc"</code></td><td><code>"%path%\%rom%.%ext%"</code></td></tr>
+<tr><td><code>-fullscreen "D:\Roms\SNES\Super Mario World.sfc"</code></td><td><code>-fullscreen "%path%\%rom%.%ext%"</code></td></tr>
+<tr><td><code>D:\Roms\SNES\Super Mario World.sfc</code> (no quotes)</td><td><code>%path%\%rom%.%ext%</code></td></tr>
+</table>
+<p><code>%path%</code> is the folder the game is in, <code>%rom%</code> the file name without its extension, <code>%ext%</code> the extension. All the placeholders are on the <a href="/help/2.0/reference/#placeholders">reference page</a>.</p>
+<div class="info-box" style="border-color:rgba(0,255,136,.4);background:rgba(0,255,136,.05)"><span class="info-label" style="color:var(--neon-g)">&#9658; TIP</span><strong>Presets</strong> has ready-made command lines for 63 common emulators. Pick yours, then compare it with your test from step 1. Emulator versions change their options, so your own test wins.</div>
+<p>MaLa passes the command line to Windows exactly as you write it, quotes and all, and starts the emulator in its own folder.</p>
+<h2 id="games">4. Collect the games</h2>
+<ol><li>Set <strong>Window state</strong> to <strong>Normal</strong> for now, so you can see any message the emulator shows.</li><li>Press <strong>OK</strong>.</li><li>Switch to the new emulator in MaLa and choose <strong>Refresh main game list</strong> from the MaLa menu. MaLa lists every file in the Rom path with one of your extensions in the emulator&rsquo;s <strong>All Games</strong> list.</li><li>Start a game. When it works, set <strong>Window state</strong> the way you want it.</li></ol>
+<p>To make smaller lists (favourites, a genre, the games that work well), add a list on the <a href="/help/2.0/options/game-lists/">Game Lists</a> tab and fill it with the <a href="/help/2.0/game-list-editor/">Game List Editor</a>.</p>
+<h2 id="troubleshooting">When a game won&rsquo;t start</h2>
+<h3 id="read-the-log">Compare the command MaLa used with your test</h3>
+<p>MaLa writes the exact command it ran to its log:</p>
+<ol><li>On <span class="opt-path">Options &rarr; Credits, Help and Logging</span>, set <strong>Logging Level</strong> to <strong>Debug</strong> and press OK. (A MaLa beta is always at Debug.)</li><li>Start the game from MaLa.</li><li>Open <code>MaLa.log</code> in MaLa&rsquo;s folder and look near the end for the line that starts <code>Starte: Command Line =</code>.</li></ol>
+<p>Put that command next to the one that worked in step 1. The difference is nearly always quotes, a missing option or a wrong folder. If Windows could not start the emulator at all, a line starting <code>[Emulator] LAUNCH FAILED</code> says why.</p>
+<h3 id="closes">The emulator starts, then closes straight away</h3>
+<p>Run the same game at the command prompt again. With <strong>Window state</strong> on <strong>Normal</strong> the emulator&rsquo;s own message usually says what is missing: a BIOS file, a setting, or a game file it can&rsquo;t read.</p>
+<h3 id="no-exit-key">The emulator has no way to quit back to MaLa</h3>
+<p>Give it one with a hotkey. On the emulator&rsquo;s <strong>Options</strong> tab, tick <strong>Use hotkeys</strong>, open <strong>Edit hotkeys</strong> and add a key that closes the emulator, or one that sends a different key &ndash; for example Esc sent on as Alt+F4. See <a href="/help/2.0/options/other-emulators/#options">hotkeys</a>.</p>
+<h3 id="batch-and-pc-games">Batch files and PC games</h3>
+<ul><li>A <strong>batch file</strong> can start anything you can type at a command prompt. Leave <strong>Executable</strong> empty, use <code>bat</code> as the extension, and put one batch file per game in the Rom path.</li><li><strong>PC games</strong>: put shortcuts (<code>.lnk</code>) to the games in a folder and use <code>lnk</code> as the extension, with <code>%rom%</code> as the command line.</li></ul>
+<h3 id="help">Still stuck?</h3>
+<p>Email <code>MaLa.log</code> from a Debug run to <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>, with the command that works at the command prompt and the emulator&rsquo;s name and version. See <a href="/help/2.0/faq/#log">Sending a log</a>.</p>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer><script>
+/* Help page view count (stats Worker v29): page, #anchor, and where the reader came from - never the full address, no cookies. */
+(function(){try{var r=document.referrer,s='none',h='';
+if(r){var u=new URL(r),host=u.hostname.replace(/^www\./,'');
+if(host==='malafe.net'){s=u.pathname.indexOf('/help/')===0?'help':'site';}else{s='ext';h=u.hostname;}}
+var q='/stats/helpview?p='+encodeURIComponent(location.pathname)+'&a='+encodeURIComponent(location.hash.slice(1))+'&s='+s+'&h='+encodeURIComponent(h);
+if(navigator.sendBeacon){navigator.sendBeacon(q);}else{fetch(q,{method:'POST',keepalive:true});}}catch(e){}})();
+</script>
+</body></html>

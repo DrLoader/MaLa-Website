@@ -28,6 +28,9 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
 <p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
 <p><a href="/help/2.0/reference/">Placeholders and files</a></p>
+<div class="help-sub">How do I...?</div>
+<p><a href="/help/2.0/how-to/add-an-emulator/">Add another emulator</a></p>
+<p><a href="/help/2.0/how-to/layouts/">Get and install layouts</a></p>
 <div class="help-sub">Options window</div>
 <p><a href="/help/2.0/options/mame/">MAME Config</a></p>
 <p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
@@ -58,6 +61,8 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p>Run the same game in the emulator on its own. If it doesn&rsquo;t run there, fix the emulator first. For an emulator other than MAME, set its window state to <strong>Normal</strong> on <span class="opt-path">Options &rarr; Other Emu Config &rarr; Execution</span> while testing, so you can read any error it shows. For MAME, the same setting is <strong>Dos Window state</strong> on <span class="opt-path">Options &rarr; MAME Config &rarr; Basics</span>.</p>
 <h3 id="no-pictures">No pictures or videos</h3>
 <ul><li>Check <strong>Show pictures</strong> and <strong>Show videos</strong> are ticked: <span class="opt-path">Options &rarr; GUI &rarr; Options &rarr; Pictures and Video</span>. When they are off, Options says so beside the picture and video folders.</li><li>Check the folders on <span class="opt-path">Options &rarr; MAME Config &rarr; Pictures and Videos</span> (or the emulator&rsquo;s own on <span class="opt-path">Options &rarr; Other Emu Config &rarr; Options</span>).</li><li>Files are named after the game&rsquo;s ROM name: <code>pacman.png</code>, <code>pacman.mp4</code>. Videos can be <code>.avi</code>, <code>.mp4</code> or animated <code>.gif</code>.</li><li>If the layout&rsquo;s own pictures (background, logo) are missing, check the layout folder on <span class="opt-path">Options &rarr; GUI &rarr; Layout</span>. MaLa looks for layout pictures in that folder, whatever folder the layout file names.</li></ul>
+<h3 id="layout-pictures">The layout&rsquo;s background or logo is missing</h3>
+<p>The layout&rsquo;s pictures are not where MaLa looks for them. See <a href="/help/2.0/how-to/layouts/#pictures">Where the pictures go</a>.</p>
 <h3 id="joystick">The joystick doesn&rsquo;t do anything</h3>
 <p>Tick <strong>Use joystick</strong> on <span class="opt-path">Options &rarr; Controller &rarr; Joystick</span>, then use the <strong>Check</strong> tab there to see which buttons Windows reports as you press them. See <a href="/help/2.0/options/controller/#joystick">Controller</a>.</p>
 <h3 id="slow-start">MaLa takes a long time to appear when Windows starts</h3>
@@ -80,6 +85,16 @@ main ol li,main ul li{margin-bottom:.4rem}
 <p>Yes, through a plugin. See the <a href="/plugins.html">Plugins page</a> and <a href="/help/2.0/options/plugins/">Event Plugins</a>.</p>
 <h3 id="names">Can I change the names of games?</h3>
 <p>Yes, with the <a href="/help/2.0/game-list-editor/">Game List Editor</a>.</p>
+<h3 id="add-emulator">How do I add another emulator?</h3>
+<p>See <a href="/help/2.0/how-to/add-an-emulator/">Add another emulator</a>: test it at a command prompt, add it on <span class="opt-path">Options &rarr; Other Emu Config</span>, then refresh its game list.</p>
+<h3 id="other-emulator-games">How do I get all my games for another emulator into a list?</h3>
+<p>Switch to the emulator and choose <strong>Refresh main game list</strong> from the MaLa menu. MaLa lists every file in the emulator&rsquo;s Rom path with one of its extensions in its <strong>All Games</strong> list. For smaller lists, use the <a href="/help/2.0/game-list-editor/">Game List Editor</a>.</p>
+<h3 id="several-emulators">Can games from several emulators be in one list?</h3>
+<p>Not in one game list: each list belongs to one emulator. To reach all your emulators from one place, use <a href="/help/2.0/tree/">the MaLa Tree</a>: one menu, with a node for each emulator&rsquo;s lists. Mixing emulators in one list is planned for a later version.</p>
+<h3 id="two-mames">Can I use two versions of MAME?</h3>
+<p>Yes, as two emulators. Keep MAME on <span class="opt-path">Options &rarr; MAME Config</span>, and add the other version, in its own folder, on <span class="opt-path">Options &rarr; Other Emu Config</span> like any other emulator: extension <code>zip</code>, command line <code>-rompath "%path%" %rom%</code>. Its games are listed by file name. Choosing a MAME version automatically for each game is planned for a later version.</p>
+<h3 id="layouts">Where do I get layouts?</h3>
+<p>From the <a href="/layouts.html">Layouts page</a>. How to install one: <a href="/help/2.0/how-to/layouts/">Get and install layouts</a>.</p>
 <h3 id="layout-per-list">Can each emulator or game list have its own layout?</h3>
 <p>Yes: see <a href="/help/2.0/options/gui/#layout-switch">Layout names for Auto layout switch</a>.</p>
 <h3 id="move">Can I move MaLa to another folder or PC?</h3>

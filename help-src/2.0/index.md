@@ -13,6 +13,8 @@ This is the help for **MaLa 2.0** on Windows 10 and 11. The **Help** button in M
 | Set MaLa up for the first time | [Getting started](/getting-started.html) |
 | Upgrade from MaLa 1.x | [Upgrading from MaLa 1.x](#upgrade) below |
 | Fix a problem | [Troubleshooting and FAQ](/help/2.0/faq/) |
+| Add an emulator other than MAME | [Add another emulator](/help/2.0/how-to/add-an-emulator/) |
+| Get and install a layout | [Get and install layouts](/help/2.0/how-to/layouts/) |
 | Look up a setting | The Options pages below, one for each tab |
 | Build a menu tree | [The MaLa Tree](/help/2.0/tree/) |
 | Edit a game list by hand | [The Game List Editor](/help/2.0/game-list-editor/) |
