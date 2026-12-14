@@ -21,7 +21,7 @@ What an LCD shows: **MaLa Start** (four rows of text at start-up), **Game list**
 
 **Config:** light the **coin**, **button** and **player** LEDs for the selected game, turn the LEDs off while the emulator runs, and flash them when a game starts. **LED game files** is a folder of `romname.led` files saying which LEDs a game uses. **TEST - All On** / **All Off** check the wiring.
 
-**Attract Mode:** light patterns that run when nobody is playing. Pick from the **Available attract modes** (made with `MalaAttractMode.exe`), set when they start and how long they run, and choose random selection.
+**Attract Mode:** light patterns that run when nobody is playing. Pick from the **Available attract modes** (made with [MalaAttractLED](/help/2.0/attract-led/)), set when they start and how long they run, and choose random selection.
 
 **Event Sequences:** light patterns for MaLa events, such as starting a game.
 

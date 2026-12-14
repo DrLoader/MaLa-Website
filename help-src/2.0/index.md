@@ -18,6 +18,8 @@ This is the help for **MaLa 2.0** on Windows 10 and 11. The **Help** button in M
 | Look up a setting | The Options pages below, one for each tab |
 | Build a menu tree | [The MaLa Tree](/help/2.0/tree/) |
 | Edit a game list by hand | [The Game List Editor](/help/2.0/game-list-editor/) |
+| Make or change a layout | [The Layout Editor](/help/2.0/layout-editor/) |
+| Design LED light shows for your control panel | [MalaAttractLED](/help/2.0/attract-led/) |
 | Look up a placeholder or a file | [Placeholders and files](/help/2.0/reference/) |
 
 ## The Options window {#options}
@@ -53,20 +55,20 @@ Keep the old folder until you are happy with 2.0: MaLa 1.x cannot read every fil
 
 ## The companion tools {#tools}
 
-These come in the same download, next to `MaLa.exe`:
+These come in the same download, next to `MaLa.exe`. The four editors each have their own page: [Game List Editor](/help/2.0/game-list-editor/), [Layout Editor](/help/2.0/layout-editor/), [MalaAttractLED](/help/2.0/attract-led/) and [Tree Editor](/help/2.0/tree/).
 
 | Program | What it does |
 |---|---|
 | `MalaGamelist.exe` | [Game List Editor](/help/2.0/game-list-editor/) (also opened from [[Options > Game Lists]]) |
-| `MalaLayout.exe` | Layout Editor |
-| `MalaAttractMode.exe` | LED attract mode and control panel editor |
+| `MalaLayout.exe` | [Layout Editor](/help/2.0/layout-editor/) |
+| `MalaAttractLED.exe` | [MalaAttractLED](/help/2.0/attract-led/): LED light shows for your control panel |
 | `MalaTree.exe` | [Tree Editor](/help/2.0/tree/) (also opened from [[Options > GUI > Layout]]) |
 | `MaLaControlCmd.exe` | Control a running MaLa from a script, a shortcut or a Stream Deck button; `MaLaControlCmd.exe --help` lists the commands |
 | `MaLaControlGui.exe` | The same controls as buttons |
 | `MaLaPluginTester.exe` | Tests event plugins (for plugin writers) |
 | `MaLaMultiMon.exe` | Screen setup for multi-screen cabinets (a preview) |
 
-Close MaLa before you use a tool that changes its files (all of them except the two Control programs), then start MaLa again. Use the 2.0 tools with MaLa 2.0, and keep your old 1.x tools with your old folder.
+Close MaLa before you use the Layout Editor or MalaAttractLED, then start MaLa again. The Game List Editor and the Tree Editor can be opened from MaLa's Options while MaLa runs. Use the 2.0 tools with MaLa 2.0, and keep your old 1.x tools with your old folder.
 
 ## Getting help from a person {#contact}
 

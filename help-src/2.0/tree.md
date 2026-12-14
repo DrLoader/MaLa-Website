@@ -2,6 +2,8 @@ title: The MaLa Tree
 menu: The MaLa Tree
 order: 40
 
+> NOTE: The Tree Editor has been redesigned for MaLa 2.0. This page will be updated to match.
+
 The tree is a menu for your cabinet: instead of stepping through emulators and game lists, players pick from menus and sub-menus -- *Arcade*, *Nintendo 64*, *Jukebox* -- down to a game list. With good menu pictures in a menu layout it looks great.
 
 <p><img src="/images/menu01.jpg" alt="A tree menu in MaLa" style="max-width:32%;border:1px solid var(--border)"> <img src="/images/menu02.jpg" alt="A tree menu in MaLa" style="max-width:32%;border:1px solid var(--border)"> <img src="/images/menu03.jpg" alt="A tree menu in MaLa" style="max-width:32%;border:1px solid var(--border)"></p>

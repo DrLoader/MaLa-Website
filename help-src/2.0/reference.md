@@ -41,7 +41,7 @@ Everything MaLa keeps is in its own folder: copying the whole folder copies your
 | `selection.ini` | The last selected list and game |
 | `Most Played Games.ini` | Play counts for Most played |
 | `emulator_presets.ini` | Your own emulator presets (optional) |
-| `*.mlp`, `*.pnx`, `*.pnl` | Settings of the Layout Editor and the Attract Mode Editor |
+| `*.mlp`, `*.pnx`, `*.pnl` | Settings of the Layout Editor and MalaAttractLED |
 | `MaLaMultiMon.ini` | MaLaMultiMon's screen setup |
 | `MaLa.log`, `MaLa.1.log` ... | The log ([Credits, Help and Logging](/help/2.0/options/logging/)) |
 | `plugins\*.mplugin` | Event plugins |

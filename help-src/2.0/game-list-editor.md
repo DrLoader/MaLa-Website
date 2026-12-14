@@ -2,6 +2,8 @@ title: The Game List Editor
 menu: Game List Editor
 order: 50
 
+> NOTE: The Game List Editor has been redesigned for MaLa 2.0. This page will be updated to match.
+
 The Game List Editor (`MalaGamelist.exe`, in the MaLa folder) builds and edits your game lists. Open it from [[Options > Game Lists]] (**Edit game list...**), or start it from the MaLa folder with MaLa closed.
 
 The left side shows all the games for the selected emulator. The right side is the list you are editing.
