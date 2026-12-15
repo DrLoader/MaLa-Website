@@ -22,4 +22,4 @@ See the [Plugins page](/plugins.html) on this site. Plugins come from their auth
 
 ## Writing a plugin {#write}
 
-The `MaLaPluginSDK` folder in the MaLa download has the documentation (`README_SDK.html`) and example plugins in Delphi, C++, C# and Rust. `MaLaPluginTester.exe` tests a plugin without MaLa.
+The `MaLaPluginSDK` folder in the MaLa download has the documentation (`README_SDK.html`) and example plugins in Delphi, C++, C# and Rust. [`MaLaPluginTester.exe`](/help/2.0/plugin-tester/) tests a plugin without MaLa.

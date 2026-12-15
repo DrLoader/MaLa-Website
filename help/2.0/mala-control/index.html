@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - MaLa Control</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html">Support</a><a href="/help/2.0/" class="active">Help</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/layout-editor/">Layout Editor</a></p>
+<p><a href="/help/2.0/attract-led/">MalaAttractLED</a></p>
+<p><a href="/help/2.0/mala-control/" class="here">MaLa Control</a></p>
+<p><a href="/help/2.0/plugin-tester/">Plugin Tester</a></p>
+<p><a href="/help/2.0/multimon/">MaLaMultiMon</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
+<div class="help-sub">How do I...?</div>
+<p><a href="/help/2.0/how-to/add-an-emulator/">Add another emulator</a></p>
+<p><a href="/help/2.0/how-to/layouts/">Get and install layouts</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#start">Getting started</a><br><a href="#commands">Commands</a><br><a href="#exit-codes">Exit codes</a><br><a href="#notes">Good to know</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a></div><h1>MaLa Control</h1>
+<p>MaLa Control is two small programs that send commands to a <strong>running</strong> MaLa. They send the same commands a plugin or a script can send. Use them to test a cabinet from your desk, from a script, or from a Stream Deck-style button box.</p>
+<table class="cmd-table">
+<tr><th>Program</th><th>What it is</th></tr>
+<tr><td><code>MaLaControlGui.exe</code></td><td>A window of buttons, one per command. The bar at the bottom shows whether MaLa is running and answering, and what was sent last.</td></tr>
+<tr><td><code>MaLaControlCmd.exe</code></td><td>The same commands from the command line, for batch files and scripts. If you double-click it, it shows a small menu where you can type commands.</td></tr>
+</table>
+<p>Both are in the MaLa folder, next to <code>MaLa.exe</code>.</p>
+<h2 id="start">Getting started</h2>
+<ol><li>Start MaLa first.</li><li>Click a button in MaLaControlGui, or run a command with MaLaControlCmd.</li><li>The status bar shows what was sent.</li></ol>
+<p>If MaLa has stopped answering, <strong>Kill MaLa</strong> closes it.</p>
+<h2 id="commands">Commands</h2>
+<p><code>MaLaControlCmd.exe &lt;COMMAND&gt; [params]</code></p>
+<table class="cmd-table">
+<tr><th>Group</th><th>Command</th><th>What it does</th></tr>
+<tr><td>Navigation</td><td><code>NEXT</code>, <code>PREVIOUS</code></td><td>Move the selection one down / up</td></tr>
+<tr><td></td><td><code>PAGE_UP</code>, <code>PAGE_DOWN</code></td><td>One page up / down</td></tr>
+<tr><td></td><td><code>LETTER_UP</code>, <code>LETTER_DOWN</code></td><td>Jump to the next / previous letter</td></tr>
+<tr><td></td><td><code>NEXT_EMULATOR</code>, <code>PREV_EMULATOR</code></td><td>Next / previous emulator</td></tr>
+<tr><td></td><td><code>NEXT_LIST</code>, <code>PREV_LIST</code></td><td>Next / previous game list</td></tr>
+<tr><td>Game</td><td><code>START</code></td><td>Start the selected game</td></tr>
+<tr><td></td><td><code>START_RANDOM</code></td><td>Start a random game</td></tr>
+<tr><td></td><td><code>QUIT_GAME</code></td><td>Quit the running game</td></tr>
+<tr><td>Music</td><td><code>MUSIC_START</code>, <code>MUSIC_STOP</code></td><td>Start / stop the background music</td></tr>
+<tr><td></td><td><code>MUSIC_NEXT</code>, <code>MUSIC_PREV</code></td><td>Next / previous song</td></tr>
+<tr><td>Screensaver</td><td><code>SS_START</code>, <code>SS_STOP</code></td><td>Start / stop the screensaver</td></tr>
+<tr><td>Orientation</td><td><code>ROTATE &lt;degrees&gt;</code></td><td>Rotate to 0, 90, 180 or 270</td></tr>
+<tr><td></td><td><code>FLIP</code>, <code>SWITCH_ORIENT</code></td><td>Flip / switch the orientation</td></tr>
+<tr><td>LEDs</td><td><code>LED &lt;n&gt; ON</code>, <code>LED &lt;n&gt; OFF</code></td><td>Turn one LED on / off</td></tr>
+<tr><td></td><td><code>LED_ALL_ON</code>, <code>LED_ALL_OFF</code>, <code>LED_RESET</code></td><td>All LEDs on / off / reset</td></tr>
+<tr><td>Other</td><td><code>EXIT</code></td><td>Shut MaLa down</td></tr>
+<tr><td></td><td><code>KILL [seconds]</code></td><td>Ask MaLa to exit, and force it closed if it is still running after that many seconds (default 10)</td></tr>
+</table>
+<p><code>MaLaControlCmd.exe --help</code> lists the commands. <code>MaLaControlCmd.exe --version</code> shows the version.</p>
+<h2 id="exit-codes">Exit codes</h2>
+<p>For batch files and scripts:</p>
+<table class="cmd-table">
+<tr><th>Code</th><th>Meaning</th></tr>
+<tr><td>0</td><td>Success</td></tr>
+<tr><td>1</td><td>MaLa not found (not running)</td></tr>
+<tr><td>2</td><td>Unknown command or bad parameters</td></tr>
+<tr><td>3</td><td><code>KILL</code> only: MaLa was force-closed after the wait</td></tr>
+<tr><td>4</td><td><code>KILL</code> only: MaLa could not be closed</td></tr>
+</table>
+<h2 id="notes">Good to know</h2>
+<ul><li>While a game is running, MaLa ignores most commands, so a stray command cannot interrupt the game. <code>QUIT_GAME</code> still works.</li><li>The <strong>Load hot list</strong> and <strong>Set focus on MaLa</strong> buttons have no effect at present.</li><li>The MaLa download has a <code>MaLaControlExamples</code> folder (a batch file, two Python scripts and a read-me) showing scripted use.</li></ul>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer><script>
+/* Help page view count (stats Worker v29): page, #anchor, and where the reader came from - never the full address, no cookies. */
+(function(){try{var r=document.referrer,s='none',h='';
+if(r){var u=new URL(r),host=u.hostname.replace(/^www\./,'');
+if(host==='malafe.net'){s=u.pathname.indexOf('/help/')===0?'help':'site';}else{s='ext';h=u.hostname;}}
+var q='/stats/helpview?p='+encodeURIComponent(location.pathname)+'&a='+encodeURIComponent(location.hash.slice(1))+'&s='+s+'&h='+encodeURIComponent(h);
+if(navigator.sendBeacon){navigator.sendBeacon(q);}else{fetch(q,{method:'POST',keepalive:true});}}catch(e){}})();
+</script>
+</body></html>

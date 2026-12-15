@@ -15,7 +15,7 @@ The plan is up to three screens on one cabinet:
 
 ## MaLaMultiMon {#malamultimon}
 
-`MaLaMultiMon.exe`, in the MaLa download, is a preview of the setup tool. You can already use it to see your monitors, choose which screen does what and show test cards on them. It saves only its own file, `MaLaMultiMon.ini`, and never changes MaLa's settings.
+`MaLaMultiMon.exe`, in the MaLa download, is a preview of the setup tool. You can already use it to see your monitors, choose which screen does what and show test cards on them. It saves only its own file, `MaLaMultiMon.ini`, and never changes MaLa's settings. See [MaLaMultiMon](/help/2.0/multimon/) for how to use it.
 
 Its **Make main display...** button changes which monitor Windows uses as its main display (most emulators open on the main display). It asks first, and goes back by itself after 15 seconds unless you press **Keep**.
 

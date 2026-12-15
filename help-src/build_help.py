@@ -53,6 +53,13 @@ REQUIRED_OPTION_SLUGS = [
     'plugins', 'logging',
 ]
 
+# The tool pages the companion tools open (Help > Online help, F1).
+# These addresses are compiled into the tools; the build stops if any has no page.
+REQUIRED_TOOL_SLUGS = [
+    'tree', 'game-list-editor', 'layout-editor', 'attract-led',
+    'mala-control', 'plugin-tester', 'multimon',
+]
+
 BOX_STYLES = {
     'NOTE': ('rgba(0,229,255,.35)', 'rgba(0,229,255,.04)', 'var(--neon-c)'),
     'TIP': ('rgba(0,255,136,.4)', 'rgba(0,255,136,.05)', 'var(--neon-g)'),
@@ -245,6 +252,10 @@ def collect():
     missing = [s for s in REQUIRED_OPTION_SLUGS if s not in slugs]
     if missing:
         sys.exit('No page for the Help button address(es): ' + ', '.join(missing))
+    top = [d['url'].split('/')[-2] for d in result if d['group'] == 'top']
+    missing = [s for s in REQUIRED_TOOL_SLUGS if s not in top]
+    if missing:
+        sys.exit('No page for the tool help address(es): ' + ', '.join(missing))
     return result
 
 

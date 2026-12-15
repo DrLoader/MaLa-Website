@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - MaLaMultiMon</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html">Support</a><a href="/help/2.0/" class="active">Help</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/layout-editor/">Layout Editor</a></p>
+<p><a href="/help/2.0/attract-led/">MalaAttractLED</a></p>
+<p><a href="/help/2.0/mala-control/">MaLa Control</a></p>
+<p><a href="/help/2.0/plugin-tester/">Plugin Tester</a></p>
+<p><a href="/help/2.0/multimon/" class="here">MaLaMultiMon</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
+<div class="help-sub">How do I...?</div>
+<p><a href="/help/2.0/how-to/add-an-emulator/">Add another emulator</a></p>
+<p><a href="/help/2.0/how-to/layouts/">Get and install layouts</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#start">Getting started</a><br><a href="#keys">Keys</a><br><a href="#notes">Good to know</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a></div><h1>MaLaMultiMon</h1>
+<p>MaLaMultiMon (<code>MaLaMultiMon.exe</code>, in the MaLa folder) is MaLa&rsquo;s screen setup tool. It tells MaLa which monitor is the <strong>game</strong> screen, and which monitors to use for up to two more screens: <strong>setup</strong>, <strong>marquee</strong> or <strong>video</strong>. It writes only its own file, <code>MaLaMultiMon.ini</code>, beside the program, and never changes MaLa&rsquo;s settings.</p>
+<div class="info-box" style="border-color:rgba(255,221,0,.35);background:rgba(255,221,0,.04)"><span class="info-label" style="color:var(--neon-y)">&#9658; IMPORTANT</span>MaLa 2.0 does not use these settings yet. They are for multi-screen support (Tri-Screen), planned for MaLa 2.1. MaLaMultiMon comes with 2.0 so you can set up and check your screens ahead of time. See <a href="/help/2.0/options/screens/">Screens</a>.</div>
+<h2 id="start">Getting started</h2>
+<ol><li>Pick a monitor for each screen. Screen 1 is always the game screen.</li><li>Press <strong>I</strong> to show each monitor&rsquo;s number on that monitor, or <strong>T</strong> to show test cards.</li><li>Your changes are saved as you make them.</li></ol>
+<h2 id="keys">Keys</h2>
+<table class="cmd-table">
+<tr><th>Key</th><th>What it does</th></tr>
+<tr><td><strong>I</strong></td><td>Identify: shows each monitor&rsquo;s number on that monitor</td></tr>
+<tr><td><strong>T</strong></td><td>Test cards on / off</td></tr>
+<tr><td><strong>R</strong></td><td>Save a report</td></tr>
+<tr><td><strong>C</strong></td><td>Confirm a monitor that was matched by model only</td></tr>
+<tr><td><strong>F5</strong></td><td>Scan the monitors again</td></tr>
+<tr><td><strong>Esc</strong></td><td>Step back: identify first, then test cards, then close</td></tr>
+</table>
+<h2 id="notes">Good to know</h2>
+<ul><li>MaLaMultiMon recognises monitors by serial number first, then by the port they are plugged into, then by model. If two monitors look the same, it never guesses between them: it tells you.</li><li><strong>Make main display...</strong> appears when the game screen is not the Windows main display. Most emulators open on the main display. The button changes the main display for this session only, then asks within 15 seconds whether to keep the change. Nothing is kept unless you say so. You don&rsquo;t have to use it: some cabinets keep another main display on purpose.</li><li><strong>Cloned (mirrored) displays</strong> can&rsquo;t be used. Set Windows to <strong>Extend these displays</strong>, then press <strong>F5</strong>.</li><li>On a low-resolution CRT, the test card&rsquo;s circle can look slightly oval. That comes from the CRT&rsquo;s pixel shape and is not a fault.</li><li><strong>R</strong> writes <code>MaLaMultiMon_report.txt</code>. Send it along with any question about your screens.</li></ul>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer><script>
+/* Help page view count (stats Worker v29): page, #anchor, and where the reader came from - never the full address, no cookies. */
+(function(){try{var r=document.referrer,s='none',h='';
+if(r){var u=new URL(r),host=u.hostname.replace(/^www\./,'');
+if(host==='malafe.net'){s=u.pathname.indexOf('/help/')===0?'help':'site';}else{s='ext';h=u.hostname;}}
+var q='/stats/helpview?p='+encodeURIComponent(location.pathname)+'&a='+encodeURIComponent(location.hash.slice(1))+'&s='+s+'&h='+encodeURIComponent(h);
+if(navigator.sendBeacon){navigator.sendBeacon(q);}else{fetch(q,{method:'POST',keepalive:true});}}catch(e){}})();
+</script>
+</body></html>

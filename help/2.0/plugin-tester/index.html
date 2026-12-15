@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Help - MaLa Plugin Tester</title><link rel="stylesheet" href="/style.css?v=6">
+<style>
+.cmd-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+.cmd-table td,.cmd-table th{padding:.4rem .7rem;border:1px solid var(--border);color:var(--text);vertical-align:top}
+.cmd-table th{background:var(--panel);color:var(--neon-c);font-family:'Orbitron',sans-serif;font-size:.7rem;text-align:left}
+.cmd-table tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.opt-path{color:var(--neon-y);white-space:nowrap}
+.help-crumbs{font-size:.75rem;color:var(--text-dim);margin-bottom:.5rem}
+.help-sub{font-size:.65rem;color:var(--neon-y);margin:.8rem 0 .3rem;text-transform:uppercase;letter-spacing:.05em}
+.sidebar a.here{color:var(--neon-g)}
+main h2{margin-top:1.8rem}
+main ol li,main ul li{margin-bottom:.4rem}
+.help-shot{margin:1rem 0 1.5rem;text-align:center}
+.help-shot img{max-width:100%;height:auto;border:1px solid var(--border);box-shadow:0 0 12px rgba(0,229,255,.15)}
+.help-shot figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.4rem}
+.help-foot{margin-top:2rem;font-size:.8rem;color:var(--text-dim);border-top:1px solid var(--border);padding-top:.8rem}
+@media (max-width:700px){main,aside{min-width:0}.cmd-table{display:block;overflow-x:auto}.opt-path{white-space:normal}}
+</style></head>
+<body><header class="banner-header"><a href="/index.html"><img src="/images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="/index.html">About</a><a href="/story.html">Story</a><a href="/download.html">Download</a><a href="/getting-started.html">Getting Started</a><a href="/screenshots.html">Screenshots</a><a href="/hardware.html">Hardware</a><a href="/layouts.html">Layouts</a><a href="/plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="/presets.html">Emu Presets</a><a href="/history.html">History</a><a href="/wip.html">WIP</a><a href="/roadmap.html">Roadmap</a><a href="/docs.html">Support</a><a href="/help/2.0/" class="active">Help</a><a href="/usercabs.html">User Cabs</a><a href="/links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">MaLa 2.0 Help</div>
+<p><a href="/getting-started.html">Getting started</a></p>
+<p><a href="/help/2.0/">Help home</a></p>
+<p><a href="/help/2.0/faq/">Troubleshooting and FAQ</a></p>
+<p><a href="/help/2.0/tree/">The MaLa Tree</a></p>
+<p><a href="/help/2.0/game-list-editor/">Game List Editor</a></p>
+<p><a href="/help/2.0/layout-editor/">Layout Editor</a></p>
+<p><a href="/help/2.0/attract-led/">MalaAttractLED</a></p>
+<p><a href="/help/2.0/mala-control/">MaLa Control</a></p>
+<p><a href="/help/2.0/plugin-tester/" class="here">Plugin Tester</a></p>
+<p><a href="/help/2.0/multimon/">MaLaMultiMon</a></p>
+<p><a href="/help/2.0/reference/">Placeholders and files</a></p>
+<div class="help-sub">How do I...?</div>
+<p><a href="/help/2.0/how-to/add-an-emulator/">Add another emulator</a></p>
+<p><a href="/help/2.0/how-to/layouts/">Get and install layouts</a></p>
+<div class="help-sub">Options window</div>
+<p><a href="/help/2.0/options/mame/">MAME Config</a></p>
+<p><a href="/help/2.0/options/other-emulators/">Other Emu Config</a></p>
+<p><a href="/help/2.0/options/gui/">GUI</a></p>
+<p><a href="/help/2.0/options/controller/">Controller</a></p>
+<p><a href="/help/2.0/options/game-lists/">Game Lists</a></p>
+<p><a href="/help/2.0/options/sounds-and-music/">Sounds and Music</a></p>
+<p><a href="/help/2.0/options/hardware/">Hardware</a></p>
+<p><a href="/help/2.0/options/screens/">Screens</a></p>
+<p><a href="/help/2.0/options/backup-and-paths/">Backup / Paths</a></p>
+<p><a href="/help/2.0/options/plugins/">Event Plugins</a></p>
+<p><a href="/help/2.0/options/logging/">Credits, Help and Logging</a></p>
+</div><div class="sidebar-section"><div class="sidebar-heading">On This Page</div><p><a href="#start">Getting started</a><br><a href="#notes">Good to know</a></p></div></aside><main><div class="help-crumbs"><a href="/help/2.0/">MaLa 2.0 help</a></div><h1>MaLa Plugin Tester</h1>
+<p>The MaLa Plugin Tester (<code>MaLaPluginTester.exe</code>, in the MaLa folder) is for plugin authors. It loads MaLa plugins (<code>.mplugin</code> files) and sends them the same events MaLa would, such as game started or game list changed. It does this <strong>without MaLa running</strong>, and logs what the plugin did.</p>
+<h2 id="start">Getting started</h2>
+<ol><li>Add a plugin, or put it in the <code>plugins</code> folder beside the program. Plugins in that folder load by themselves.</li><li>Fill in the game, emulator and list details, or <strong>Load</strong> a saved set. At start, the tester loads <code>SamplePlugInData.ini</code> from its own folder if that file is there.</li><li>Fire events, and read in the log what the plugin did.</li></ol>
+<h2 id="notes">Good to know</h2>
+<ul><li>The plugin SDK (the <code>MaLaPluginSDK</code> folder in the MaLa download) explains every event, with example plugins in Delphi, C++, C# and Rust. See also <span class="opt-path">Options &rarr; Plugins</span> on <a href="/help/2.0/options/plugins/">Plugins</a>.</li><li>While testing, you can enable, disable, reload or remove each plugin. A plugin&rsquo;s <strong>Configure</strong> button opens its own settings window, the same as in MaLa&rsquo;s Options.</li><li>Some plugin settings windows are set up in a way that would leave MaLa stuck behind them. When the tester sees this, it writes <strong>DIALOG OWNER PROBLEM</strong> in the log. The SDK explains the fix.</li><li>The tester keeps its own log, <code>MaLaPluginTester.log</code>, beside the program. It is overwritten each time the tester starts.</li></ul>
+<div class="help-foot">Something wrong or missing on this page? Email <a href="mailto:malatesters@malafe.net">malatesters@malafe.net</a>. This help is for MaLa 2.0; help for MaLa 1.x is on the <a href="https://wiki.arcadecontrols.com/index.php/Mala_Wiki" target="_blank">MaLa Wiki</a>.</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="/download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="/download.html#v191">v1.9</a>.</p>
+<p><a href="/roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer><script>
+/* Help page view count (stats Worker v29): page, #anchor, and where the reader came from - never the full address, no cookies. */
+(function(){try{var r=document.referrer,s='none',h='';
+if(r){var u=new URL(r),host=u.hostname.replace(/^www\./,'');
+if(host==='malafe.net'){s=u.pathname.indexOf('/help/')===0?'help':'site';}else{s='ext';h=u.hostname;}}
+var q='/stats/helpview?p='+encodeURIComponent(location.pathname)+'&a='+encodeURIComponent(location.hash.slice(1))+'&s='+s+'&h='+encodeURIComponent(h);
+if(navigator.sendBeacon){navigator.sendBeacon(q);}else{fetch(q,{method:'POST',keepalive:true});}}catch(e){}})();
+</script>
+</body></html>
