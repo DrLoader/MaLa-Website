@@ -5,7 +5,7 @@
 <body><header class="banner-header"><a href="index.html"><img src="images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
   <div class="nav-inner nav-row1"><a href="index.html">About</a><a href="story.html">Story</a><a href="download.html">Download</a><a href="getting-started.html">Getting Started</a><a href="screenshots.html">Screenshots</a><a href="hardware.html" class="active">Hardware</a><a href="layouts.html">Layouts</a><a href="plugins.html">Plugins</a></div>
   <div class="nav-inner"><a href="presets.html">Emu Presets</a><a href="history.html">History</a><a href="wip.html">WIP</a><a href="roadmap.html">Roadmap</a><a href="docs.html">Support</a><a href="help/2.0/">Help</a><a href="usercabs.html">User Cabs</a><a href="links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
-</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Hardware</div><p><a href="#pacdrive">Ultimarc PacDrive</a></p><p><a href="#iowarrior">IO-Warrior boards</a></p><p><a href="#mala-boards">Original MaLa boards</a></p><p><a href="#future">Planned: USB LCDs</a></p><p><a href="#plugins">Via plugins</a></p><p><a href="#sdk">IO-Warrior SDK</a></p></div><div class="sidebar-section">
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Hardware</div><p><a href="#pacdrive">Ultimarc PacDrive</a></p><p><a href="#future">Coming next: USB LCDs</a></p><p><a href="#iowarrior">IO-Warrior boards</a></p><p><a href="#mala-boards">Original MaLa boards</a></p><p><a href="#plugins">Via plugins</a></p><p><a href="#sdk">IO-Warrior SDK</a></p></div><div class="sidebar-section">
 <div class="sidebar-heading">Built With</div>
 <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank"><img src="images/delphi-logo.png" alt="Embarcadero Delphi" style="width:64px;height:64px;display:block;margin:0 auto .5rem"></a>
 <p style="text-align:center;font-size:.75rem">MaLa is built with <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Embarcadero Delphi</a></p>
@@ -20,6 +20,22 @@
 <h3><a href="https://www.ultimarc.com/output/led-and-output-controllers/pac-drive/" target="_blank">Ultimarc PacDrive</a></h3>
 <p>USB LED controller: 16 outputs, driven by MaLa itself, no plugin required.</p>
 </div>
+
+<h2 id="future">Coming next: USB LCDs</h2>
+<p>The next step for MaLa's own hardware support is <strong>USB character LCDs</strong> - plug a small text display into a USB port and MaLa shows the game list, the game being played and its controls on it, with no extra board and no plugin. The first displays planned are from two makers:</p>
+<div class="link-card">
+<h3><a href="https://www.crystalfontz.com/c/usb-lcd-displays/1" target="_blank">Crystalfontz USB LCD displays</a></h3>
+<p>USB character LCDs in sizes such as 16&times;2, 20&times;2 and 20&times;4.</p>
+</div>
+<div class="link-card">
+<h3><a href="https://www.matrixorbital.ca/pd/economy/economy-lcd-series" target="_blank">Matrix Orbital character LCDs</a></h3>
+<p>Character LCDs from 16&times;2 up to 24&times;2 and 20&times;4.</p>
+</div>
+<img src="images/usb-lcd-20x4.svg" alt="Illustration of a 20 by 4 USB character LCD" style="max-width:100%;width:420px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
+<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Illustration: a 20&times;4 USB character LCD</p>
+<img src="images/usb-lcd-16x2.svg" alt="Illustration of a 16 by 2 USB character LCD" style="max-width:100%;width:340px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
+<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Illustration: a 16&times;2 USB character LCD</p>
+<p>These are plans, not promises, and there is no date yet. No more LED boards are planned: the PacDrive and IO-Warrior boards stay the LED hardware MaLa drives itself, and other LED controllers such as the LEDWiz are covered by <a href="#plugins">plugins</a>.</p>
 
 <h2 id="iowarrior">IO-Warrior boards</h2>
 <p><a href="https://www.codemercs.com/en/io" target="_blank">IO-Warrior</a> is a family of USB interface chips made by Code Mercenaries. A board built on an IO-Warrior chip can light your buttons with LEDs and run a character LCD (from 1&times;16 up to 4&times;40 characters) showing game information, all controlled by game data and connected by USB. MaLa works with the IO-Warrior chips themselves (IOW24, IOW40, IOW56, IOW28 and IOW100), so any board built on one of them works, not just the original MaLa boards shown below.</p>
@@ -51,9 +67,6 @@
 <li><a href="videos/attract.avi">Attract mode</a></li>
 <li><a href="videos/AttractMode2.avi">Massive attract mode</a> - 6 joysticks, 1 spinner, 1 trackball, 47 buttons</li>
 </ul>
-
-<h2 id="future">Planned: more USB LCDs</h2>
-<p>The plan is for MaLa to drive more <strong>USB character LCDs</strong> itself, starting with displays from <strong>Matrix Orbital</strong> and <strong>Crystalfontz</strong>. These are plans, not promises, and there is no date yet. No more LED boards are planned: PacDrive and IO-Warrior stay the LED boards MaLa drives itself, and other LED controllers such as the LEDWiz are covered by plugins.</p>
 
 <h2 id="plugins">Other hardware via plugins</h2>
 <p>Other hardware works through the <a href="plugins.html">MaLa plugin system</a>, including:</p>
