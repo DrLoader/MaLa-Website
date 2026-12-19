@@ -8,7 +8,7 @@ The **Credits, Help and Logging** tab has the credits, links to this website and
 
 ## The log file {#log}
 
-MaLa writes what it does to `MaLa.log` in its own folder. When the file gets big, MaLa starts a new one and keeps the older ones as `MaLa.1.log` to `MaLa.4.log`.
+MaLa writes what it does to `MaLa.log` in its own folder. When the file gets big, MaLa starts a new one and keeps the older ones as `MaLa.1.log` to `MaLa.5.log`.
 
 | Logging Level | What is written |
 |---|---|
@@ -21,7 +21,7 @@ Choose the level you want. Leave it at **Normal** for everyday use, and switch t
 
 1. Set the level to **Debug** and press OK.
 2. Make the problem happen again.
-3. Email `MaLa.log` (and `MaLa.1.log` to `MaLa.4.log`, if they are there) to [malatesters@malafe.net](mailto:malatesters@malafe.net).
+3. Email `MaLa.log` (and `MaLa.1.log` to `MaLa.5.log`, if they are there) to [malatesters@malafe.net](mailto:malatesters@malafe.net).
 
 Please say:
 

@@ -127,7 +127,7 @@ See the [reference page](/help/2.0/reference/#formats).
 MaLa writes `MaLa.log` in its own folder. When something goes wrong:
 
 1. Make the problem happen again.
-2. Email `MaLa.log` to [malatesters@malafe.net](mailto:malatesters@malafe.net), with a line on what you did and what you expected. Logs roll over when they get big, so send `MaLa.1.log` to `MaLa.4.log` too if they are there.
+2. Email `MaLa.log` to [malatesters@malafe.net](mailto:malatesters@malafe.net), with a line on what you did and what you expected. Logs roll over when they get big, so send `MaLa.1.log` to `MaLa.5.log` too if they are there.
 3. Say which Windows version you have, and which emulator or tool you were using.
 
 If the problem happened the **first** time MaLa 2.0 started on your settings, send the log from that run before starting MaLa again. See [Credits, Help and Logging](/help/2.0/options/logging/) for the logging level.
