@@ -11,12 +11,12 @@
 <div class="sidebar-heading">Built With</div>
 <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank"><img src="images/delphi-logo.png" alt="Embarcadero Delphi" style="width:64px;height:64px;display:block;margin:0 auto .5rem"></a>
 <p style="text-align:center;font-size:.75rem">MaLa is built with <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Embarcadero Delphi</a></p>
-</div></aside><main><h1>Development &mdash; Work In Progress</h1>
-<h2>MaLa v2.0 — Nearly There</h2>
+</div></aside><main><h1>MaLa 2.0 &mdash; What&rsquo;s New</h1>
+<h2>MaLa v2.0 — Released</h2>
 
 <div class="info-box" style="border-color:rgba(0,255,136,.4);background:rgba(0,255,136,.05)">
-<span class="info-label">► NEARLY THERE</span>
-MaLa v2.0 is nearly finished — a major modernisation of the existing MaLa codebase for modern Windows systems.
+<span class="info-label">► RELEASED</span>
+MaLa v2.0 was released in December 2026 — a major modernisation of the existing MaLa codebase for modern Windows systems. <a href="download.html">Download it here</a>.
 </div>
 
 <div class="info-box" style="border-color:rgba(255,221,0,.4);background:rgba(255,221,0,.05)">
@@ -35,9 +35,9 @@ The first release of MaLa v2.0 isn&rsquo;t about flashy new features. Its main p
 <li><strong>Video that just plays</strong> &mdash; the new <strong>FFVCL</strong> video engine plays MP4 and other modern formats out of the box, with no codec packs or DirectShow hunting required.</li>
 <li><strong>Animated GIFs</strong> play smoothly as layout videos, and can now also be used as game preview videos &mdash; name the GIF after the ROM and put it in your videos folder, and MaLa uses it when a game has no AVI or MP4. A GIF is drawn as a solid rectangle, as in 1.x, so design a GIF background to match your layout.</li>
 <li><strong>Emulator presets</strong> &mdash; many more <a href="presets.html">built-in emulator presets</a> added, so setting up a new emulator is now just a couple of clicks.</li>
-<li><strong>Plugin manager</strong> &mdash; Options &rarr; Event Plugins lists every plugin, lets you untick one to disable it, and shows which events each one supports. The updated <a href="plugins.html">plugin API</a> adds an improved event system, with SDK examples for <strong>C++, C#, <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Delphi</a> and Rust</strong>.</li>
+<li><strong>Plugin manager</strong> &mdash; Options &rarr; Event Plugins lists every plugin, lets you untick one to disable it, and shows which events each one supports. <a href="plugins.html">Plugins</a> built for MaLa 1.x work without being rebuilt, and the plugin SDK has examples for <strong>C++, C#, <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Delphi</a> and Rust</strong>.</li>
 <li><strong>Redesigned LED editor</strong> &mdash; click a row to light that LED, assign functions inline, and use All On / All Off. If a configured LED or LCD board isn't connected, you can clear or reassign its slot without plugging the original back in. Native support for <strong>IOWarrior LCD and LED</strong> hardware.</li>
-<li><strong>MAME version-change detection</strong> &mdash; point MaLa at a newer or older MAME and it notices, then offers to rebuild your game lists.</li>
+<li><strong>MAME version-change detection</strong> &mdash; point MaLa at a newer or older MAME and it notices, then offers to create a new mame.ini, backing up the old one first.</li>
 <li><strong>MaLa Control</strong> &mdash; a command-line tool for remote-controlling a running MaLa instance from scripts or automation, including a clean-shutdown-then-force-kill <strong>KILL</strong> command.</li>
 <li><strong>Start MaLa sooner</strong> &mdash; an optional tick-box (GUI &rarr; MaLa Start, under &ldquo;Start with windows&rdquo;) that stops Windows holding startup apps back, so an autostarted MaLa appears sooner after boot. Off by default, and unticking puts Windows back as it was.</li>
 <li><strong>More MAME settings</strong> &mdash; the Mame Config window gains sliders for brightness, pause brightness, gamma, full-screen brightness, analog deadzone, and vector beam, flicker and intensity.</li>
@@ -60,13 +60,13 @@ The first release of MaLa v2.0 isn&rsquo;t about flashy new features. Its main p
 <li>Other emulators launch reliably, including those with quoted command lines, and the screensaver and LED attract mode stay out of the way while a game is being played</li>
 <li>Quick to respond with Debug logging on &mdash; button presses stay snappy even when the log is recording everything</li>
 <li>Full <strong>Unicode support</strong> &mdash; international game titles, including Japanese, now display correctly</li>
-<li>Companion tools rebuilt and included in the download &mdash; the Game List Editor and MaLa Tree open straight from MaLa's Options; the layout editor, Attract Mode editor and the others run on their own</li>
+<li>Companion tools rebuilt and included in the download &mdash; the Game List Editor and MaLa Tree open straight from MaLa's Options; the Layout Editor, MalaAttractLED and the others run on their own</li>
 </ul>
 <div class="version-section-label">Timeline</div>
-<p style="font-size:.82rem;color:var(--text-dim)">No date has been set for the final v2.0 release yet, but it is close. Beta testing began in September 2026 and is now in its final stage. Watch this page and the <a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">BYOAC Forum</a> for updates.</p>
+<p style="font-size:.82rem;color:var(--text-dim)">Beta testing began in September 2026, and MaLa v2.0 was released in December 2026. Thanks to everyone who tested it. For news, watch this site and the <a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">BYOAC Forum</a>.</p>
 </div><div class="info-box" style="border-color:rgba(0,229,255,.3);background:rgba(0,229,255,.04);margin-top:1.5rem">
 <span class="info-label" style="color:var(--neon-c)">► A FIRST LOOK</span>
-MaLa's layouts and gameplay screens are staying visually the same by design &mdash; your existing layouts will look and feel exactly as they do now. What's actually changing is under the hood, plus the menus and config windows. Here are some of the new options from the current build.
+MaLa's layouts and gameplay screens stay visually the same by design &mdash; your existing layouts will look and feel exactly as they do now. What has changed is under the hood, plus the menus and config windows. Here are some of the new options.
 </div>
 <img src="images/wip-style-dropdown.png" alt="MaLa Options - GUI, Display, Misc: choose a VCL Style" style="max-width:100%;border:1px solid var(--border);margin-top:1rem;display:block;filter:saturate(.9)" onerror="this.style.display='none'">
 <p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Options &rarr; GUI &rarr; Display &rarr; Misc: tick &ldquo;Use modern VCL Style&rdquo; and pick a style from the dropdown (restart to apply).</p>
@@ -82,11 +82,11 @@ MaLa's layouts and gameplay screens are staying visually the same by design &mda
 <p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Options &rarr; Backup / Paths &rarr; Restore: pick exactly what to put back from a backup, from settings and MAME files to layouts, filters and LED configs.</p>
 <div class="info-box" style="border-color:rgba(0,255,136,.4);background:rgba(0,255,136,.05);margin-top:1.5rem">
 <span class="info-label" style="color:var(--neon-g)">► WHAT'S NEXT</span>
-MaLa 2.0 Final is about a solid foundation, so expect fixes rather than new features before it. Potentially coming after that, in rough order: multiple languages, more than one screen, better Stream Deck support and auto-quit. See the <a href="roadmap.html" style="color:var(--neon-g)">Roadmap</a> for what could come beyond 2.0.
+Next up is MaLa 2.1. Potentially coming, in rough order: multiple languages, more than one screen, better Stream Deck support and auto-quit. See the <a href="roadmap.html" style="color:var(--neon-g)">Roadmap</a> for what could come beyond 2.0.
 <br><br>Got an idea for MaLa? Email <a href="mailto:submissions@malafe.net" style="color:var(--neon-g)">submissions@malafe.net</a>, or add it to the <a href="http://forum.arcadecontrols.com/index.php?topic=170428.0" target="_blank" style="color:var(--neon-g)">MaLa 2.0+ - New Feature ideas</a> thread on the BYOAC forum.
 </div><div class="info-box" style="border-color:rgba(255,221,0,.3);background:rgba(255,221,0,.04);margin-top:1.5rem">
-<span class="info-label" style="color:var(--neon-y)">► DISCLAIMER</span>
-MaLa v2.0 is still under active development. Features and implementation details may change as testing continues. The core goal of maintaining compatibility with existing MaLa layouts, configurations and plugins remains unchanged.
+<span class="info-label" style="color:var(--neon-y)">► COMPATIBILITY</span>
+Future versions will add features and may change details, but the core goal of keeping compatibility with existing MaLa layouts, configurations and plugins remains unchanged.
 </div>
 </main><aside class="sidebar sidebar-right">
 <div class="sidebar-section"><div class="sidebar-heading">Download</div>
