@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaLa Frontend :: Multi-Screen</title><link rel="stylesheet" href="style.css?v=6"></head>
+<body><header class="banner-header"><a href="index.html"><img src="images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
+  <div class="nav-inner nav-row1"><a href="index.html">About</a><a href="story.html">Story</a><a href="download.html">Download</a><a href="getting-started.html">Getting Started</a><a href="screenshots.html">Screenshots</a><a href="hardware.html">Hardware</a><a href="multiscreen.html" class="active">Multi-Screen</a><a href="layouts.html">Layouts</a><a href="plugins.html">Plugins</a></div>
+  <div class="nav-inner"><a href="presets.html">Emu Presets</a><a href="history.html">History</a><a href="wip.html">WIP</a><a href="roadmap.html">Roadmap</a><a href="docs.html">Support</a><a href="help/2.0/">Help</a><a href="usercabs.html">User Cabs</a><a href="links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Multi-Screen</div>
+<p><a href="#what">What it is</a></p><p><a href="#uses">What it means for you</a></p><p><a href="#how">How MaLa keeps track</a></p><p><a href="#good-to-know">Good to know</a></p><p><a href="#arcooda">Tested with Arcooda</a></p><p><a href="#try">Try it now</a></p></div>
+<div class="sidebar-section"><div class="sidebar-heading">Note</div><p>Multi-screen support is planned for MaLa 2.1. These are plans, not promises, and there is no date yet. MaLa 2.0 uses one screen, as before.</p></div><div class="sidebar-section">
+<div class="sidebar-heading">Built With</div>
+<a href="https://www.embarcadero.com/products/delphi/starter" target="_blank"><img src="images/delphi-logo.png" alt="Embarcadero Delphi" style="width:64px;height:64px;display:block;margin:0 auto .5rem"></a>
+<p style="text-align:center;font-size:.75rem">MaLa is built with <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Embarcadero Delphi</a></p>
+</div></aside><main><h1>Multi-Screen</h1>
+<p>One cabinet, up to three screens. Multi-screen support is the big new feature planned for <strong>MaLa 2.1</strong>: the game on one screen, MaLa's setup on another, and a marquee or video on a third.</p>
+<div class="info-box" style="border-color:rgba(0,229,255,.3);background:rgba(0,229,255,.04)"><span class="info-label" style="color:var(--neon-c)">&#9658; COMING IN MALA 2.1</span>Multi-screen support is planned for MaLa 2.1. These are plans, not promises, and there is no date yet. MaLa 2.0 uses one screen, as before - but the screen setup tool already comes with it, so you can <a href="#try">get your screens ready now</a>.</div>
+<img src="images/multiscreen-cabinet.svg" alt="Illustration of a cabinet with game, marquee and setup screens" style="max-width:100%;width:520px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
+<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Illustration: game, marquee and setup screens on one cabinet</p>
+
+<h2 id="what">What it is</h2>
+<p>You choose what each screen does:</p>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem">
+<tr style="border-bottom:1px solid var(--border)"><th style="text-align:left;padding:.4rem;color:var(--neon-c)">Screen</th><th style="text-align:left;padding:.4rem;color:var(--neon-c)">Shows</th></tr>
+<tr style="border-bottom:1px solid var(--border)"><td style="padding:.4rem"><strong>Game</strong></td><td style="padding:.4rem">The game list and the games. Always screen 1.</td></tr>
+<tr style="border-bottom:1px solid var(--border)"><td style="padding:.4rem"><strong>Setup</strong></td><td style="padding:.4rem">Options and MaLa's other windows.</td></tr>
+<tr style="border-bottom:1px solid var(--border)"><td style="padding:.4rem"><strong>Marquee</strong></td><td style="padding:.4rem">The selected game's marquee picture.</td></tr>
+<tr><td style="padding:.4rem"><strong>Video</strong></td><td style="padding:.4rem">A video screen, for example attract videos.</td></tr>
+</table>
+<p>Screens 2 and 3 are each optional, and each can be Setup, Marquee or Video. Only one screen can be Setup.</p>
+
+<h2 id="uses">What it means for you</h2>
+<h3>A marquee that changes with the game</h3>
+<p>Put a bar-shaped LCD in the marquee spot above the screen and it shows the marquee of whichever game is selected. No printed marquees to swap, and every game gets its own.</p>
+<img src="images/multiscreen-marquee.svg" alt="Illustration of a marquee screen changing with the selected game" style="max-width:100%;width:520px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
+<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Illustration: the marquee screen follows the game list</p>
+<h3>A video screen</h3>
+<p>A second screen can play videos while you browse - eye-catching on a cabinet that stands in a games room.</p>
+<h3>A comfortable setup screen</h3>
+<p>Keep the game screen exactly right for the games - even a low-resolution arcade CRT - and open Options on a sharp, high-resolution monitor beside it. Options and MaLa's other windows are hard to read at 320&times;240, or don't fit at all; on a desktop monitor they are easy, and the game screen never has to change resolution just to set MaLa up.</p>
+<img src="images/multiscreen-crt-setup.svg" alt="Illustration of a CRT game screen beside an LCD setup screen" style="max-width:100%;width:520px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
+<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Illustration: a 15 kHz CRT for the games, an LCD for setup</p>
+
+<h2 id="how">How MaLa keeps track of your screens</h2>
+<ul>
+<li><strong>Each monitor is remembered by its own identity</strong> - its serial number first, then the port it is plugged into, then its model. When Windows renumbers its displays, your screens stay where you put them. If two monitors look identical, MaLa never guesses between them: it says so.</li>
+<li><strong>The main display:</strong> most emulators open on the Windows main display, so the game screen should usually be the main display. The setup tool can change that for you, and nothing is kept unless you say so. You don't have to: some cabinets keep another main display on purpose.</li>
+<li><strong>Never mid-game:</strong> screen settings are never changed while a game is running, and MaLa never pulls focus away from the game.</li>
+<li><strong>A missing screen is not a disaster:</strong> if a marquee or video screen is unplugged, MaLa runs without it; if the game screen is missing, MaLa falls back to the Windows main display and tells you.</li>
+</ul>
+
+<h2 id="good-to-know">Good to know</h2>
+<p><strong>The good:</strong></p>
+<ul>
+<li>A marquee for every game, without extra hardware or a plugin.</li>
+<li>Setup on a readable screen, while the game screen stays tuned for the games.</li>
+<li>Nothing to redo when Windows shuffles its display numbers.</li>
+</ul>
+<p><strong>Things to plan for:</strong></p>
+<ul>
+<li>Each screen needs its own video output, so check your video card (or cards) has enough.</li>
+<li>Screens must be <strong>extended</strong>, not cloned: Windows' "Duplicate these displays" can't be used.</li>
+<li>Mixing Windows scaling settings (100% on one screen, 150% on another) is being tested.</li>
+<li>A 15 kHz arcade CRT needs the right driver, such as CRT Emudriver, as it does today.</li>
+<li>MaLa 2.0 doesn't use the screen settings yet - that comes with 2.1.</li>
+</ul>
+
+<h2 id="arcooda">Tested with Arcooda</h2>
+<p>We have been testing multi-screen setups with <a href="https://www.arcooda.com/buy/Arcade-Parts/monitors" target="_blank">Arcooda</a>, on their arcade monitors and multi-screen cabinets, including a bar-shaped marquee screen - and it is going very well.</p>
+<div class="link-card">
+<h3><a href="https://www.arcooda.com/buy/Arcade-Parts/monitors" target="_blank">Arcooda arcade monitors</a></h3>
+<p>Arcade monitors, including marquee-sized screens.</p>
+</div>
+
+<h2 id="try">Try it now: MaLaMultiMon</h2>
+<p><strong>MaLaMultiMon</strong>, the screen setup tool, already comes in the <a href="download.html">MaLa 2.0 download</a>. Use it to see your monitors, choose which screen does what and show test cards on them, so your screens are ready when 2.1 arrives. It saves only its own file and never changes MaLa's settings.</p>
+<img src="images/multiscreen-multimon.png" alt="MaLaMultiMon, the screen setup tool" style="max-width:100%;width:495px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
+<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">MaLaMultiMon, the screen setup tool in the MaLa 2.0 download</p>
+<img src="images/multiscreen-options.png" alt="The Screens tab in MaLa 2.0's Options" style="max-width:100%;width:510px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
+<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">The Screens tab in MaLa 2.0's Options</p>
+<p>How to use it: <a href="help/2.0/multimon/">MaLaMultiMon help</a> and the <a href="help/2.0/options/screens/">Screens page</a> in the MaLa 2.0 help.</p>
+<div class="info-box" style="margin-top:1.5rem">
+<span class="info-label">&#9658; GOT A MULTI-SCREEN CABINET?</span>
+Tell us about it - what screens you have and what you would use each one for. Email <a href="mailto:malatesters@malafe.net?subject=MaLa%20multi-screen">malatesters@malafe.net</a>.
+</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
+<p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="download.html#v191">v1.9</a>.</p>
+<p><a href="roadmap.html">Roadmap &rarr;</a></p></div>
+</aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>

@@ -21,4 +21,6 @@ Its **Make main display...** button changes which monitor Windows uses as its ma
 
 Screens that copy each other (Windows' "Duplicate these displays") can't be used for MaLa: choose **Extend these displays** in Windows' display settings.
 
+What multi-screen will do, with pictures: the [Multi-Screen page](/multiscreen.html) on malafe.net.
+
 Questions or a multi-screen cabinet to test on? Email [malatesters@malafe.net](mailto:malatesters@malafe.net).
