@@ -4,7 +4,7 @@ order: 110
 
 The **Credits, Help and Logging** tab has the credits, links to this website and the forum, and the setting for MaLa's log file.
 
-![Credits, Help and Logging. In a beta the logging level is locked at Debug.](logging.png)
+![Credits, Help and Logging. This picture was taken in a beta, where the logging level is locked at Debug.](logging.png)
 
 ## The log file {#log}
 
@@ -15,7 +15,7 @@ MaLa writes what it does to `MaLa.log` in its own folder. When the file gets big
 | **Normal** | Errors, and the changes you confirm. A few lines per session. |
 | **Debug** | Everything MaLa does. Use it when you report a problem. |
 
-In a MaLa 2.0 beta the level is locked at **Debug**, so every tester's log is a full one.
+Choose the level you want. Leave it at **Normal** for everyday use, and switch to **Debug** only while you track down a problem: a Debug log grows quickly. (Beta builds of MaLa lock the level at **Debug**, so a tester's log is always a full one.)
 
 ## Reporting a problem {#report}
 
