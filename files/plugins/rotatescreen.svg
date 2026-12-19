@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ffdd00"/></marker></defs>
+<rect width="400" height="300" fill="#111"/>
+<g filter="url(#g)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="30" y="85" width="140" height="105" rx="6" stroke="#00e5ff" stroke-width="3"/>
+<rect x="42" y="97" width="116" height="81" rx="2" stroke="#00e5ff" stroke-width="1.5" opacity=".6"/>
+<rect x="262" y="60" width="105" height="140" rx="6" stroke="#00ff88" stroke-width="3"/>
+<rect x="274" y="72" width="81" height="116" rx="2" stroke="#00ff88" stroke-width="1.5" opacity=".6"/>
+<path d="M150 70 C 185 25 235 25 252 62" stroke="#ffdd00" stroke-width="3" marker-end="url(#a)"/>
+<g stroke="#ff00aa" stroke-width="3">
+<circle cx="214" cy="236" r="18"/><circle cx="214" cy="236" r="6"/>
+<path d="M214 210 v-6 M214 262 v6 M188 236 h-6 M240 236 h6 M196 218 l-4 -4 M232 254 l4 4 M232 218 l4 -4 M196 254 l-4 4"/>
+<path d="M240 236 h22 v-36" stroke-dasharray="4 6"/>
+</g>
+</g>
+<g font-family="Consolas,'Courier New',monospace" font-size="13" text-anchor="middle">
+<text x="100" y="215" fill="#00e5ff">horizontal</text>
+<text x="314" y="225" fill="#00ff88">vertical</text>
+<text x="214" y="290" fill="#ff00aa">motor</text>
+</g>
+</svg>

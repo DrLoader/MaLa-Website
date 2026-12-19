@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ffdd00"/></marker></defs>
+<rect width="400" height="300" fill="#111"/>
+<g filter="url(#g)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 105 h40 l12 14 h58 v100 h-110 z" stroke="#ff00aa" stroke-width="3"/>
+<path d="M150 219 h-110" stroke="#ff00aa" stroke-width="3"/>
+<path d="M162 140 C 205 140 205 75 245 75" stroke="#ffdd00" stroke-width="3" marker-end="url(#a)"/>
+<path d="M162 162 L 245 162" stroke="#ffdd00" stroke-width="3" marker-end="url(#a)"/>
+<path d="M162 184 C 205 184 205 249 245 249" stroke="#ffdd00" stroke-width="3" marker-end="url(#a)"/>
+<g stroke="#00e5ff" stroke-width="3">
+<rect x="255" y="52" width="105" height="48" rx="4"/><line x1="255" y1="64" x2="360" y2="64"/>
+<rect x="255" y="138" width="105" height="48" rx="4"/><line x1="255" y1="150" x2="360" y2="150"/>
+<rect x="255" y="224" width="105" height="48" rx="4"/><line x1="255" y1="236" x2="360" y2="236"/>
+</g>
+</g>
+<g font-family="Consolas,'Courier New',monospace" font-size="14" text-anchor="middle">
+<text x="95" y="172" fill="#ff00aa">Launch</text>
+<text x="95" y="194" fill="#8898b8" font-size="12">shortcuts</text>
+<text x="200" y="30" fill="#00ff88">MaLa starts</text>
+</g>
+</svg>

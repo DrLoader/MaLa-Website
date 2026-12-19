@@ -5,62 +5,77 @@
 <body><header class="banner-header"><a href="index.html"><img src="images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
   <div class="nav-inner nav-row1"><a href="index.html">About</a><a href="story.html">Story</a><a href="download.html">Download</a><a href="getting-started.html">Getting Started</a><a href="screenshots.html">Screenshots</a><a href="hardware.html" class="active">Hardware</a><a href="layouts.html">Layouts</a><a href="plugins.html">Plugins</a></div>
   <div class="nav-inner"><a href="presets.html">Emu Presets</a><a href="history.html">History</a><a href="wip.html">WIP</a><a href="roadmap.html">Roadmap</a><a href="docs.html">Support</a><a href="help/2.0/">Help</a><a href="usercabs.html">User Cabs</a><a href="links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
-</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Hardware</div><p><a href="#pacdrive">Ultimarc PacDrive</a></p><p><a href="#iowarrior">IOWarrior Hardware</a></p><p><a href="#plugins">Via Plugins</a></p></div><div class="sidebar-section">
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Hardware</div><p><a href="#pacdrive">Ultimarc PacDrive</a></p><p><a href="#iowarrior">IO-Warrior boards</a></p><p><a href="#mala-boards">Original MaLa boards</a></p><p><a href="#future">Planned: USB LCDs</a></p><p><a href="#plugins">Via plugins</a></p><p><a href="#sdk">IO-Warrior SDK</a></p></div><div class="sidebar-section">
 <div class="sidebar-heading">Built With</div>
 <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank"><img src="images/delphi-logo.png" alt="Embarcadero Delphi" style="width:64px;height:64px;display:block;margin:0 auto .5rem"></a>
 <p style="text-align:center;font-size:.75rem">MaLa is built with <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Embarcadero Delphi</a></p>
-</div></aside><main><h1>Hardware Support</h1>
-<div class="info-box" style="border-color:rgba(255,221,0,.3);background:rgba(255,221,0,.04);margin-bottom:1.5rem"><span class="info-label" style="color:var(--neon-y)">► VERSION NOTE</span>This page documents hardware support established in <strong>MaLa v1.74</strong>. MaLa v2.0 retains the existing plugin system and is currently validating native LED/LCD hardware compatibility during Beta development.</div>
+</div></aside><main>
+<h1>Hardware Support</h1>
+<p>MaLa drives two kinds of LED and LCD hardware itself, with no plugin needed: the <strong>Ultimarc PacDrive</strong> and boards built on the <strong>IO-Warrior</strong> chip from Code Mercenaries. MaLa uses up to two boards at once. Set them up on MaLa's <a href="help/2.0/options/hardware/">Options &gt; Hardware</a> tab. Other hardware works through <a href="#plugins">plugins</a>.</p>
 
 <h2 id="pacdrive">Ultimarc PacDrive</h2>
 <img src="images/pacdrive.jpg" alt="Ultimarc PacDrive" style="max-width:400px;border:1px solid var(--border);display:block;margin-bottom:.4rem;filter:saturate(.7)">
-<p>The <a href="https://www.ultimarc.com/output/led-and-output-controllers/pac-drive/" target="_blank">PacDrive</a> by Ultimarc is a USB LED controller natively supported by MaLa. Connect up to 16 LEDs to light your cabinet buttons — controlled by game data. No plugin required.</p>
-<div class="link-card"><h3><a href="https://www.ultimarc.com/output/led-and-output-controllers/pac-drive/" target="_blank">Ultimarc PacDrive</a></h3><p>USB LED controller — 16 outputs, native MaLa support, no plugin required.</p></div>
-
-<h2 id="iowarrior">IOWarrior Hardware</h2>
-<div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.5rem">
-<img src="images/th_01Mala01.jpg" alt="IOWarrior Hardware 1" style="width:130px;height:98px;border:1px solid var(--border);filter:saturate(.7)">
-<img src="images/th_01Mala02.jpg" alt="IOWarrior Hardware 2" style="width:130px;height:98px;border:1px solid var(--border);filter:saturate(.7)">
-<img src="images/th_01Mala03.jpg" alt="IOWarrior Hardware 3" style="width:130px;height:98px;border:1px solid var(--border);filter:saturate(.7)">
+<p>The <a href="https://www.ultimarc.com/output/led-and-output-controllers/pac-drive/" target="_blank">PacDrive</a> by Ultimarc is a USB LED controller that MaLa drives itself. Connect up to 16 LEDs to light your cabinet buttons, controlled by game data. No plugin required.</p>
+<div class="link-card">
+<h3><a href="https://www.ultimarc.com/output/led-and-output-controllers/pac-drive/" target="_blank">Ultimarc PacDrive</a></h3>
+<p>USB LED controller: 16 outputs, driven by MaLa itself, no plugin required.</p>
 </div>
-<p>MaLa-compatible hardware boards using the IOWarrior chip allow you to connect an LCD (from 1×16 up to 4×40 characters) and up to 64 LEDs to your cabinet. The LCD can display game information and LEDs can light your buttons — controlled by game data. Connects via USB.</p>
-<h2>Available Configurations</h2>
+
+<h2 id="iowarrior">IO-Warrior boards</h2>
+<p><a href="https://www.codemercs.com/en/io" target="_blank">IO-Warrior</a> is a family of USB interface chips made by Code Mercenaries. A board built on an IO-Warrior chip can light your buttons with LEDs and run a character LCD (from 1&times;16 up to 4&times;40 characters) showing game information, all controlled by game data and connected by USB. MaLa works with the IO-Warrior chips themselves (IOW24, IOW40, IOW56, IOW28 and IOW100), so any board built on one of them works, not just the original MaLa boards shown below.</p>
+<div class="link-card">
+<h3><a href="https://www.codemercs.com/en/io" target="_blank">IO-Warrior by Code Mercenaries</a></h3>
+<p>The IO-Warrior chips, starter kits and modules, with the SDK and drivers.</p>
+</div>
+
+<h2 id="mala-boards">The original MaLa hardware boards</h2>
+<div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.5rem">
+<img src="images/th_01Mala01.jpg" alt="Original MaLa hardware board 1" style="width:130px;height:98px;border:1px solid var(--border);filter:saturate(.7)">
+<img src="images/th_01Mala02.jpg" alt="Original MaLa hardware board 2" style="width:130px;height:98px;border:1px solid var(--border);filter:saturate(.7)">
+<img src="images/th_01Mala03.jpg" alt="Original MaLa hardware board 3" style="width:130px;height:98px;border:1px solid var(--border);filter:saturate(.7)">
+</div>
+<p>These are the original MaLa hardware boards from the MaLa 1.x days, built around the IO-Warrior chip. They are shown here for history: any IO-Warrior based board does the same job. They came in these configurations:</p>
 <ul>
-<li>LCD + 16 LEDs (1 board)</li><li>32 LEDs (1 board)</li>
-<li>LCD + 48 LEDs (2 boards)</li><li>64 LEDs (2 boards)</li>
+<li>LCD + 16 LEDs (1 board)</li>
+<li>32 LEDs (1 board)</li>
+<li>LCD + 48 LEDs (2 boards)</li>
+<li>64 LEDs (2 boards)</li>
 </ul>
-<h2>Pictures</h2>
-<img src="images/big_led16.jpg" alt="LCD/16LED Version" style="max-width:400px;border:1px solid var(--border);display:block;margin-bottom:.4rem;filter:saturate(.7)">
-<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">LCD / 16 LED Version</p>
-<img src="images/big_led32.jpg" alt="32LED Version" style="max-width:400px;border:1px solid var(--border);display:block;margin-bottom:.4rem;filter:saturate(.7)">
-<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">32 LED Version</p>
-
-
-<h2>Videos</h2>
-<p>IOWarrior Hardware in action on Win98SE (PIII 650MHz) — Xvid AVI format:</p>
+<img src="images/big_led16.jpg" alt="Original MaLa board, LCD and 16 LED version" style="max-width:400px;border:1px solid var(--border);display:block;margin-bottom:.4rem;filter:saturate(.7)">
+<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Original MaLa board: LCD / 16 LED version</p>
+<img src="images/big_led32.jpg" alt="Original MaLa board, 32 LED version" style="max-width:400px;border:1px solid var(--border);display:block;margin-bottom:.4rem;filter:saturate(.7)">
+<p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Original MaLa board: 32 LED version</p>
+<p>The original boards in action, on Windows 98SE (PIII 650MHz) with MaLa 1.x - Xvid AVI format:</p>
 <ul>
 <li><a href="videos/choose.avi">Selecting games</a></li>
 <li><a href="videos/attract.avi">Attract mode</a></li>
-<li><a href="videos/AttractMode2.avi">Massive attract mode</a> — 6 Joysticks, 1 Spinner, 1 Trackball, 47 Buttons</li>
+<li><a href="videos/AttractMode2.avi">Massive attract mode</a> - 6 joysticks, 1 spinner, 1 trackball, 47 buttons</li>
 </ul>
 
-<h2 id="plugins">Other Hardware via Plugins</h2>
-<p>Additional hardware is supported through the <a href="plugins.html">MaLa plugin system</a>, including:</p>
+<h2 id="future">Planned: more USB LCDs</h2>
+<p>The plan is for MaLa to drive more <strong>USB character LCDs</strong> itself, starting with displays from <strong>Matrix Orbital</strong> and <strong>Crystalfontz</strong>. These are plans, not promises, and there is no date yet. No more LED boards are planned: PacDrive and IO-Warrior stay the LED boards MaLa drives itself, and other LED controllers such as the LEDWiz are covered by plugins.</p>
+
+<h2 id="plugins">Other hardware via plugins</h2>
+<p>Other hardware works through the <a href="plugins.html">MaLa plugin system</a>, including:</p>
 <ul>
-<li><strong>LEDWiz</strong> — GGG LED controller with RGB support via the <a href="plugins.html">LedWiz plugin</a></li>
-<li><strong>LEDBlinky</strong> — Advanced LED control for LEDWiz and PacDrive via the <a href="plugins.html">LEDBlinky plugin</a></li>
-<li><strong>UltraStik 360</strong> — Programmable joystick, auto-switches between 8-way, 4-way and 2-way per game</li>
-<li><strong>Serial LCD displays</strong> — BetaBrite and serial LCD support via the <a href="plugins.html">Serial Display plugin</a></li>
-<li><strong>RotateScreen</strong> — Auto-rotate your monitor when MaLa switches orientation</li>
+<li><strong>LEDWiz</strong> - GGG LED controller with RGB support, via the <a href="plugins.html">LedWiz plugin</a></li>
+<li><strong>LEDBlinky</strong> - advanced LED control for LEDWiz and PacDrive, via the <a href="plugins.html">LEDBlinky plugin</a></li>
+<li><strong>UltraStik 360</strong> - programmable joystick, switched between 8-way, 4-way and 2-way per game, via the <a href="plugins.html">UltraStik Mapper plugin</a></li>
+<li><strong>Serial LCDs and LED signs</strong> - an LCD or VFD and an LED sign like a BetaBrite, via the <a href="plugins.html">Serial Display plugin</a></li>
+<li><strong>RotateScreen</strong> - turns the monitor with a motor when MaLa switches between horizontal and vertical games</li>
 </ul>
 <p>See the <a href="plugins.html">Plugins page</a> for all available hardware plugins.</p>
 
-<h2>IOWarrior SDK</h2>
-<p>The IOWarrior Hardware is based on the IOWarrior chip by Code Mercenaries. Use this SDK to support MaLa Hardware in your own applications. Available for Windows, MacOS, Linux and Java.</p>
-<div class="link-card"><h3><a href="http://www.codemercs.com/IOWdownloadsE.html" target="_blank">IOWarrior SDK Download Page</a></h3><p>Official SDK download page — Code Mercenaries.</p></div></main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
+<h2 id="sdk">IO-Warrior SDK</h2>
+<p>Code Mercenaries publishes the IO-Warrior SDK for Windows, macOS and Linux, if you want to drive IO-Warrior hardware from your own programs.</p>
+<div class="link-card">
+<h3><a href="https://www.codemercs.com/en/io" target="_blank">IO-Warrior SDK and downloads</a></h3>
+<p>Official page - Code Mercenaries.</p>
+</div>
+</main><aside class="sidebar sidebar-right"><div class="sidebar-section"><div class="sidebar-heading">MaLa Status</div>
 <p><span style="color:var(--neon-c)">Windows 10 and 11:</span> <a href="download.html#beta">v2.0 beta</a>. No date yet for the final release.</p>
 <p><span style="color:var(--neon-y)">Windows XP and older:</span> <a href="download.html#v191">v1.9</a>.</p>
 <p><a href="roadmap.html">Roadmap &rarr;</a></p></div>
-<div class="sidebar-section"><div class="sidebar-heading">IOWarrior SDK</div>
-<p>Building apps that use IOWarrior Hardware? The IOWarrior SDK is available for Windows, MacOS, Linux and Java.</p>
-<p><a href="http://www.codemercs.com/IOWdownloadsE.html" target="_blank">→ SDK Download</a></p></div></aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>
+<div class="sidebar-section"><div class="sidebar-heading">IO-Warrior SDK</div>
+<p>Building programs that use IO-Warrior hardware? The IO-Warrior SDK is available for Windows, macOS and Linux.</p>
+<p><a href="https://www.codemercs.com/en/io" target="_blank">→ SDK Download</a></p></div></aside></div><footer><div class="footer-brand">MaLa Frontend</div>Copyright &copy; 2006&ndash;2026 Stefan Windus and Simon Loader</footer></body></html>
