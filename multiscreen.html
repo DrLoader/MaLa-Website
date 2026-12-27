@@ -12,9 +12,9 @@
 <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank"><img src="images/delphi-logo.png" alt="Embarcadero Delphi" style="width:64px;height:64px;display:block;margin:0 auto .5rem"></a>
 <p style="text-align:center;font-size:.75rem">MaLa is built with <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Embarcadero Delphi</a></p>
 </div></aside><main><h1>Multi-Screen</h1>
-<p>One cabinet, up to three screens. Multi-screen support is the big new feature planned for <strong>MaLa 2.1</strong>: the game on one screen, MaLa's setup on another, and a marquee or video on a third.</p>
+<p>One cabinet, up to three screens. Multi-screen support is the big new feature planned for <strong>MaLa 2.1</strong>: the game on one screen, MaLa's setup on another, and a marquee that changes with the game on a third - with games opening on the right screen.</p>
 <div class="info-box" style="border-color:rgba(0,229,255,.3);background:rgba(0,229,255,.04)"><span class="info-label" style="color:var(--neon-c)">&#9658; COMING IN MALA 2.1</span>Multi-screen support is planned for MaLa 2.1. These are plans, not promises, and there is no date yet. MaLa 2.0 uses one screen, as before - but the screen setup tool already comes with it, so you can <a href="#try">get your screens ready now</a>.</div>
-<div class="info-box" style="border-color:rgba(0,255,136,.3);background:rgba(0,255,136,.04)"><span class="info-label" style="color:var(--neon-g)">&#9658; WORK HAS STARTED</span>The first part is built and being tested on a three-screen cabinet: a switch on the Screens tab in Options turns multi-screen on, Options opens on the Setup screen, and the game list, screensaver and MaLa&rsquo;s messages stay on the Game screen. Next: starting games on the Game screen, then marquee pictures.</div>
+<div class="info-box" style="border-color:rgba(0,255,136,.3);background:rgba(0,255,136,.04)"><span class="info-label" style="color:var(--neon-g)">&#9658; WORK HAS STARTED</span>The first part is built and being tested on a three-screen cabinet: a switch on the Screens tab in Options turns multi-screen on, Options opens on the Setup screen, and the game list, screensaver and MaLa&rsquo;s messages stay on the Game screen. The marquee screen is built too, but not yet tested on a real marquee screen. Next: games opening on the Game screen, then living marquees.</div>
 <img src="images/multiscreen-cabinet.svg" alt="Illustration of a cabinet with game, marquee and setup screens" style="max-width:100%;width:520px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
 <p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Illustration: game, marquee and setup screens on one cabinet</p>
 
@@ -24,18 +24,17 @@
 <tr style="border-bottom:1px solid var(--border)"><th style="text-align:left;padding:.4rem;color:var(--neon-c)">Screen</th><th style="text-align:left;padding:.4rem;color:var(--neon-c)">Shows</th></tr>
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:.4rem"><strong>Game</strong></td><td style="padding:.4rem">The game list and the games. Always screen 1.</td></tr>
 <tr style="border-bottom:1px solid var(--border)"><td style="padding:.4rem"><strong>Setup</strong></td><td style="padding:.4rem">Options and MaLa's other windows.</td></tr>
-<tr style="border-bottom:1px solid var(--border)"><td style="padding:.4rem"><strong>Marquee</strong></td><td style="padding:.4rem">The selected game's marquee picture.</td></tr>
-<tr><td style="padding:.4rem"><strong>Video</strong></td><td style="padding:.4rem">A video screen, for example attract videos.</td></tr>
+<tr><td style="padding:.4rem"><strong>Marquee</strong></td><td style="padding:.4rem">The selected game's marquee picture.</td></tr>
 </table>
-<p>Screens 2 and 3 are each optional, and each can be Setup, Marquee or Video. Only one screen can be Setup.</p>
+<p>Screens 2 and 3 are each optional, and each can be Setup or Marquee. Only one screen can be Setup.</p>
 
 <h2 id="uses">What it means for you</h2>
 <h3>A marquee that changes with the game</h3>
 <p>Put a bar-shaped LCD in the marquee spot above the screen and it shows the marquee of whichever game is selected. No printed marquees to swap, and every game gets its own.</p>
 <img src="images/multiscreen-marquee.svg" alt="Illustration of a marquee screen changing with the selected game" style="max-width:100%;width:520px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
 <p style="font-size:.78rem;color:var(--text-dim);margin-bottom:1rem">Illustration: the marquee screen follows the game list</p>
-<h3>A video screen</h3>
-<p>A second screen can play videos while you browse - eye-catching on a cabinet that stands in a games room.</p>
+<h3>Living marquees</h3>
+<p>After still pictures, the marquee screen could come alive: short moving pictures or videos made to fit the marquee space, rather than gameplay videos stretched to fit - eye-catching on a cabinet that stands in a games room.</p>
 <h3>A comfortable setup screen</h3>
 <p>Keep the game screen exactly right for the games - even a low-resolution arcade CRT - and open Options on a sharp, high-resolution monitor beside it. Options and MaLa's other windows are hard to read at 320&times;240, or don't fit at all; on a desktop monitor they are easy, and the game screen never has to change resolution just to set MaLa up.</p>
 <img src="images/multiscreen-crt-setup.svg" alt="Illustration of a CRT game screen beside an LCD setup screen" style="max-width:100%;width:520px;border:1px solid var(--border);display:block;margin-bottom:.4rem">
@@ -44,9 +43,9 @@
 <h2 id="how">How MaLa keeps track of your screens</h2>
 <ul>
 <li><strong>Each monitor is remembered by its own identity</strong> - its serial number first, then the port it is plugged into, then its model. When Windows renumbers its displays, your screens stay where you put them. If two monitors look identical, MaLa never guesses between them: it says so.</li>
-<li><strong>The main display:</strong> most emulators open on the Windows main display, so the game screen should usually be the main display. The setup tool can change that for you, and nothing is kept unless you say so. You don't have to: some cabinets keep another main display on purpose.</li>
+<li><strong>The main display:</strong> most emulators open on the Windows main display, so the game screen should usually be the main display. MaLa 2.1 will help: it can tell MAME which screen to open on, and gives a hint if a game opens on the wrong screen. The setup tool can change that for you, and nothing is kept unless you say so. You don't have to: some cabinets keep another main display on purpose.</li>
 <li><strong>Never mid-game:</strong> screen settings are never changed while a game is running, and MaLa never pulls focus away from the game.</li>
-<li><strong>A missing screen is not a disaster:</strong> if a marquee or video screen is unplugged, MaLa runs without it; if the game screen is missing, MaLa falls back to the Windows main display and tells you.</li>
+<li><strong>A missing screen is not a disaster:</strong> if the marquee screen is unplugged, MaLa runs without it, and if the setup screen is, Options opens on the game screen; if the game screen is missing, MaLa falls back to the Windows main display and tells you.</li>
 </ul>
 
 <h2 id="good-to-know">Good to know</h2>

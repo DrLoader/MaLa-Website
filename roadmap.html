@@ -4,7 +4,7 @@
 <body><header class="banner-header"><a href="index.html"><img src="images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
   <div class="nav-inner nav-row1"><a href="index.html">About</a><a href="story.html">Story</a><a href="download.html">Download</a><a href="getting-started.html">Getting Started</a><a href="screenshots.html">Screenshots</a><a href="hardware.html">Hardware</a><a href="multiscreen.html">Multi-Screen</a><a href="layouts.html">Layouts</a><a href="plugins.html">Plugins</a></div>
   <div class="nav-inner"><a href="presets.html">Emu Presets</a><a href="history.html">History</a><a href="wip.html">What&rsquo;s New</a><a href="roadmap.html" class="active">Roadmap</a><a href="docs.html">Support</a><a href="help/2.0/">Help</a><a href="usercabs.html">User Cabs</a><a href="links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
-</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Note</div><p>Nothing on this page is promised. The first few ideas are in rough order, which can change; the rest are in no particular order.</p></div><div class="sidebar-section">
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Note</div><p>Nothing on this page is promised. The big ones for MaLa 2.1 come first, then the others likely in 2.1, in rough order, which can change. The other ideas are in no particular order.</p></div><div class="sidebar-section">
 <div class="sidebar-heading">Built With</div>
 <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank"><img src="images/delphi-logo.png" alt="Embarcadero Delphi" style="width:64px;height:64px;display:block;margin:0 auto .5rem"></a>
 <p style="text-align:center;font-size:.75rem">MaLa is built with <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Embarcadero Delphi</a></p>
@@ -20,26 +20,39 @@
 <p>Also in 2.0: the rebuilt companion tools, included in the download (the Game List Editor and MaLa Tree open straight from MaLa&rsquo;s Options).</p>
 <h2>Beyond 2.0</h2>
 <p>With a stable foundation in place, here is what could come next. These are plans and ideas, not promises.</p>
-<h3>Potentially next, in rough order</h3>
+<h3>The big ones for MaLa 2.1</h3>
+<ul>
+<li><strong>More than one screen</strong> <span style="font-size:.7rem;color:var(--neon-g);border:1px solid var(--neon-g);padding:0 .35rem;margin-left:.2rem">IN PROGRESS</span><strong>.</strong> Choose what each screen does: a game screen for MaLa and your games, a setup screen for Options, and a marquee screen that changes with the game. Moving &ldquo;living marquees&rdquo; could follow. MaLa remembers each monitor by its own identity, so the screens stay where you put them when Windows renumbers its displays. <a href="multiscreen.html">More on the Multi-Screen page &rarr;</a></li>
+<li><strong>Multiple languages.</strong> Spanish first, then Italian, with others if there is demand. You can change the wording yourself, and help checking translations is welcome.</li>
+<li><strong>Finding missing pictures.</strong> MaLa lists the MAME games that have no snap, marquee or other picture, and ADB-Tools from <a href="https://adb.arcadeitalia.net" target="_blank">Arcade Database</a>, by motoschifo, downloads the ones you need. <a href="https://forum.arcadecontrols.com/index.php/topic,182020.0.html" target="_blank">See the chat on the BYOAC forum &rarr;</a></li>
+</ul>
+<h3>Also likely in 2.1, in rough order</h3>
 <ol>
-<li><strong>More than one screen</strong> <span style="font-size:.7rem;color:var(--neon-g);border:1px solid var(--neon-g);padding:0 .35rem;margin-left:.2rem">IN PROGRESS</span><strong>.</strong> If you have more than one monitor, choose which one MaLa uses as the game screen, and keep another for something of your own choosing: a marquee, a display for controls, or a full-screen picture or video. MaLa remembers each monitor by its own identity, so the screens stay where you put them when Windows renumbers its displays. <a href="multiscreen.html">More on the Multi-Screen page &rarr;</a></li>
-<li><strong>Auto-quit.</strong> Quit a game automatically after a set time, for example one that has been left idle.</li>
-<li><strong>Multiple languages.</strong> Spanish first, with Italian likely next and others if there is demand. Community translations welcome.</li>
-<li><strong>Better Stream Deck support,</strong> building on MaLa Control, which is already in 2.0 &mdash; see below.</li>
+<li>A &ldquo;no starting screen&rdquo; option.</li>
+<li>Options that fits short screens.</li>
+<li>A &ldquo;Send report&rdquo; button that zips up your logs.</li>
+<li>Auto-quit for games left idle.</li>
+<li>Multiple emulators in one game list.</li>
+<li>Better Stream Deck support, building on MaLa Control, which is already in 2.0 &mdash; see below.</li>
+<li>Several MAME versions side by side.</li>
+<li>Running without MAME.</li>
 </ol>
-<p>The ideas below are in no particular order.</p>
+<h3>Other ideas</h3>
+<p>These are in no particular order.</p>
 <h3>Hardware and control</h3>
 <ul>
 <li><strong>USB character LCD support.</strong> Built-in support for USB character LCD displays.</li>
+<li><strong>Cocktail screen rotation.</strong></li>
 </ul>
 <h3>Games and game lists</h3>
 <ul>
-<li><strong>Run without MAME.</strong> Use MaLa with other emulators and the jukebox only, with no MAME installed.</li>
 <li><strong>Portable game lists</strong> that survive a move to another folder or drive.</li>
 <li><strong>Game name, ROM name, or both,</strong> and a clone fallback when a parent ROM is missing.</li>
 <li><strong>Print or export</strong> a game list.</li>
 <li><strong>Hide lists from MaLa&rsquo;s own menu,</strong> behind an admin input.</li>
-<li><strong>Multiple emulators in one game list,</strong> and several MAME versions side by side.</li>
+<li><strong>Wrap-around scrolling</strong> in game lists.</li>
+<li><strong>Searching from the joystick.</strong></li>
+<li><strong>Games that start through a launcher.</strong></li>
 <li><strong>Playlists,</strong> horizontal game lists and a windowed mode.</li>
 </ul>
 <h3>Layouts</h3>
@@ -47,12 +60,12 @@
 <li>Animation, transparency, auto-scaling and background video in layouts.</li>
 <li>Hi-score display and more game information on screen.</li>
 <li>Word wrap in layout text.</li>
+<li>Showing pictures that have the wrong file type.</li>
 </ul>
-<h3>MaLa on Linux?</h3>
+<h3>Linux and the Raspberry Pi</h3>
 <div class="info-box" style="border-color:rgba(0,229,255,.3);background:rgba(0,229,255,.04)">
-<span class="info-label">&#9658; BEING CONSIDERED</span>
-A version of MaLa for Linux is being considered, for example to run on a Raspberry Pi or other low-spec hardware. It would be a separate program designed to use the same file formats, so your game lists and layouts could carry across. There is no decision yet, and feedback will help. <strong>If this interests you, please reach out and tell me what you would run it on.</strong>
-<p style="margin:.7rem 0 0"><a href="mailto:submissions@malafe.net?subject=MaLa%20for%20Linux" class="dl-btn">&#9993; Tell me about it</a></p>
+A Linux version of MaLa is unlikely, as there are already many good projects doing that job. But a Raspberry Pi could work beside MaLa, for example to run a marquee screen, a setup screen or a control panel. Nothing is planned yet. <strong>If you have an idea, please tell me.</strong>
+<p style="margin:.7rem 0 0"><a href="mailto:submissions@malafe.net?subject=MaLa%20and%20Raspberry%20Pi" class="dl-btn">&#9993; Tell me your idea</a></p>
 </div>
 <h2>Using MaLa with a Stream Deck</h2>
 <p>MaLa 2.0 includes <strong>MaLa Control</strong>, a small program that controls a running MaLa without a keyboard, so a Stream Deck button, a script or a shortcut can drive it. For example, this moves to the next game:</p>
