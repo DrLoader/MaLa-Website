@@ -12,53 +12,54 @@
 .hero-bezel{background:linear-gradient(180deg,#181830,#10101e);border:2px solid #3a2a60;border-top:3px solid var(--neon-m);border-bottom:none;padding:16px 18px 10px}
 .hero-screen{position:relative;width:264px;height:198px;background:#000;border-radius:10px/12px;overflow:hidden;box-shadow:0 0 0 3px #05050a,0 0 18px rgba(0,229,255,.25),inset 0 0 30px rgba(0,0,0,.8)}
 .hero-screen::after{content:'';position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px),radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.10),transparent 55%);pointer-events:none;z-index:9}
-.hs{position:absolute;inset:0;opacity:0;animation:18s linear infinite both}
+.hs{position:absolute;inset:0;opacity:0;animation:19s linear infinite both}
 .hs img{width:100%;height:100%;object-fit:cover;display:block}
-.hs.s1{opacity:1;animation-name:hs1}.hs.s2{animation-name:hs2}.hs.s3{animation-name:hs3}.hs.s4{animation-name:hs4}.hs.s5{animation-name:hs5}
-.hs.s4{background:radial-gradient(ellipse at 50% 0,#1b2a5a,#070a1c 70%);padding:12px 14px;font-family:'Share Tech Mono',monospace;color:#cfe3ff}
+.hs.s1{opacity:1;animation-name:hs1}.hs.s2{animation-name:hs2}.hs.s3{animation-name:hs3}.hs.s4{animation-name:hs4}.hs.s5{animation-name:hs5}.hs.s6{animation-name:hs6}.hs.s7{animation-name:hs7}
+.hs.tall{background:#0a1a3a}.hs.tall img{object-fit:contain}
+.hs.s6{background:radial-gradient(ellipse at 50% 0,#1b2a5a,#070a1c 70%);padding:12px 14px;font-family:'Share Tech Mono',monospace;color:#cfe3ff}
 .hgl-head{font-family:'Press Start 2P',monospace;font-size:.5rem;color:var(--neon-y);letter-spacing:.1em;border-bottom:1px solid rgba(0,229,255,.35);padding-bottom:6px;margin-bottom:6px}
 .hgl-wrap{position:relative}.hgl{position:relative;list-style:none;font-size:.82rem;margin:0;padding:0}
 .hgl li{position:relative;z-index:1;margin:0;height:20px;line-height:20px;padding:0 .5em;white-space:nowrap}
-.hgl-bar{position:absolute;left:0;right:0;top:0;height:20px;border-radius:3px;animation:hbar 18s linear infinite both,hsel 18s linear infinite both;box-shadow:0 0 8px rgba(0,229,255,.5)}
+.hgl-bar{position:absolute;left:0;right:0;top:0;height:20px;border-radius:3px;animation:hbar 19s linear infinite both,hsel 19s linear infinite both;box-shadow:0 0 8px rgba(0,229,255,.5)}
 .hgl-foot{position:absolute;left:14px;right:14px;bottom:10px;font-family:'Press Start 2P',monospace;font-size:.42rem;color:var(--neon-g);text-align:center;animation:hblink 1s step-end infinite}
-.hs.s5{background:#05051a}
+.hs.s7{background:#05051a}
 .hg-bricks{position:absolute;left:14px;right:14px;top:30px;display:grid;grid-template-columns:repeat(9,1fr);gap:3px}
 .hg-bricks i{height:9px;border-radius:1px}
 .hg-bricks i:nth-child(-n+9){background:#ff4466}.hg-bricks i:nth-child(n+10):nth-child(-n+18){background:#ffaa22}.hg-bricks i:nth-child(n+19):nth-child(-n+27){background:#ffee33}.hg-bricks i:nth-child(n+28){background:#33ddff}
-.hg-bricks i.gone{animation:hgone 18s linear infinite both}
+.hg-bricks i.gone{animation:hgone 19s linear infinite both}
 .hg-score{position:absolute;left:0;right:0;top:9px;text-align:center;font-family:'Press Start 2P',monospace;font-size:.42rem;color:#fff}
 .hg-area{position:absolute;left:24px;right:31px;top:78px;bottom:30px}
 .hg-bx{position:absolute;top:0;bottom:0;width:7px;animation:hbx 2.3s linear infinite alternate}
 .hg-ball{position:absolute;left:0;width:7px;height:7px;background:#fff;border-radius:50%;box-shadow:0 0 6px #fff;animation:hby 1.15s cubic-bezier(.3,0,.7,1) infinite alternate}
 .hg-padw{position:absolute;left:24px;right:31px;bottom:16px;height:7px}
 .hg-paddle{position:absolute;top:0;width:46px;height:7px;margin-left:-20px;border-radius:4px;background:linear-gradient(90deg,#999,#fff,#999);animation:hbx 2.3s linear infinite alternate}
-.hg-ready{position:absolute;left:0;right:0;top:110px;text-align:center;font-family:'Press Start 2P',monospace;font-size:.55rem;color:var(--neon-y);text-shadow:0 0 8px var(--neon-y);animation:hready 18s linear infinite both}
-.hflash{position:absolute;inset:0;background:#fff;opacity:0;z-index:8;animation:hflash 18s linear infinite both}
+.hg-ready{position:absolute;left:0;right:0;top:110px;text-align:center;font-family:'Press Start 2P',monospace;font-size:.55rem;color:var(--neon-y);text-shadow:0 0 8px var(--neon-y);animation:hready 19s linear infinite both}
+.hflash{position:absolute;inset:0;background:#fff;opacity:0;z-index:8;animation:hflash 19s linear infinite both}
 .hero-lcd{position:relative;margin:10px auto 0;width:200px;height:34px;background:#0b2a12;border:2px solid #222;border-radius:3px;box-shadow:inset 0 0 8px rgba(0,0,0,.7),0 0 10px rgba(0,255,136,.15);font-family:'Share Tech Mono',monospace;font-size:.7rem;line-height:1.15;color:#6dff9e;text-shadow:0 0 4px rgba(0,255,136,.7);letter-spacing:.06em}
-.hero-lcd div{position:absolute;inset:3px 8px;opacity:0;animation:18s linear infinite both;white-space:nowrap}
+.hero-lcd div{position:absolute;inset:3px 8px;opacity:0;animation:19s linear infinite both;white-space:nowrap}
 .hero-lcd .l1{opacity:1;animation-name:hl1}.hero-lcd .l2{animation-name:hl2}.hero-lcd .l3{animation-name:hl3}
 .hero-panel{position:relative;height:96px;background:linear-gradient(180deg,#262650,#16162e);clip-path:polygon(0 0,100% 0,100% 100%,0 100%);border:2px solid #3a2a60;border-top:3px solid var(--neon-c);border-radius:0 0 4px 4px}
 .hero-stick{position:absolute;left:34px;top:22px;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#333,#111);box-shadow:inset 0 0 0 2px #444}
-.hero-stick::before{content:'';position:absolute;left:19px;top:-6px;width:6px;height:30px;background:linear-gradient(90deg,#666,#ccc,#666);border-radius:3px;transform-origin:50% 100%;animation:hstick 18s ease-in-out infinite both}
-.hero-stick::after{content:'';position:absolute;left:10px;top:-22px;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff7a9c,#e0004c 60%,#80002a);box-shadow:0 0 10px rgba(255,0,90,.5);animation:hknob 18s ease-in-out infinite both}
+.hero-stick::before{content:'';position:absolute;left:19px;top:-6px;width:6px;height:30px;background:linear-gradient(90deg,#666,#ccc,#666);border-radius:3px;transform-origin:50% 100%;animation:hstick 19s ease-in-out infinite both}
+.hero-stick::after{content:'';position:absolute;left:10px;top:-22px;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff7a9c,#e0004c 60%,#80002a);box-shadow:0 0 10px rgba(255,0,90,.5);animation:hknob 19s ease-in-out infinite both}
 .hero-btns{position:absolute;left:112px;top:16px;display:grid;grid-template-columns:repeat(3,30px);gap:10px 14px}
 .hero-btns i{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#556,#223);box-shadow:inset 0 -3px 0 rgba(0,0,0,.4),0 0 0 2px #111}
 .hero-btns i{animation:hbtn 2.4s step-end infinite}
 .hero-btns i:nth-child(1){--c:#ff3355;animation-delay:0s}.hero-btns i:nth-child(2){--c:#ffdd00;animation-delay:.4s}.hero-btns i:nth-child(3){--c:#00e5ff;animation-delay:.8s}
 .hero-btns i:nth-child(6){--c:#00ff88;animation-delay:1.2s}.hero-btns i:nth-child(5){--c:#ff00aa;animation-delay:1.6s}.hero-btns i:nth-child(4){--c:#ff8800;animation-delay:2s}
 .hero-start{position:absolute;right:16px;top:14px;display:flex;flex-direction:column;gap:8px;align-items:center;font-family:'Press Start 2P',monospace;font-size:.3rem;color:var(--text-dim)}
-.hero-start i{display:block;width:16px;height:16px;border-radius:3px;background:#333;box-shadow:0 0 0 2px #111;animation:hstart 18s linear infinite both}
+.hero-start i{display:block;width:16px;height:16px;border-radius:3px;background:#333;box-shadow:0 0 0 2px #111;animation:hstart 19s linear infinite both}
 .hero-base{height:22px;background:#12122a;border:2px solid #3a2a60;border-top:none;display:flex;justify-content:center;gap:28px;align-items:center}
 .hero-base i{width:22px;height:9px;border-radius:2px;background:#300;box-shadow:inset 0 0 0 2px #500,0 0 6px rgba(255,60,60,.5)}
 .hero-text h2{margin-top:0;color:var(--neon-c);font-size:1.15rem}
 .hero-caps{position:relative;min-height:7.5rem}
-.hero-cap{position:absolute;inset:0 0 auto 0;opacity:0;animation:18s linear infinite both}
+.hero-cap{position:absolute;inset:0 0 auto 0;opacity:0;animation:19s linear infinite both}
 .hero-cap.c1{opacity:1;animation-name:hc1}.hero-cap.c2{animation-name:hc2}.hero-cap.c3{animation-name:hc3}
 .hero-cap strong{display:block;font-family:'Press Start 2P',monospace;font-size:.62rem;color:var(--neon-y);letter-spacing:.08em;margin-bottom:.55rem}
 .hero-cap p{margin:0;font-size:.95rem}
 .hero-steps{display:flex;gap:.4rem;margin-top:.6rem}
 .hero-steps i{height:4px;flex:1;background:var(--border);border-radius:2px;position:relative;overflow:hidden}
-.hero-steps i::after{content:'';position:absolute;inset:0;background:var(--neon-g);opacity:0;animation:18s linear infinite both}
+.hero-steps i::after{content:'';position:absolute;inset:0;background:var(--neon-g);opacity:0;animation:19s linear infinite both}
 .hero-steps i:nth-child(1)::after{animation-name:hc1}.hero-steps i:nth-child(2)::after{animation-name:hc2}.hero-steps i:nth-child(3)::after{animation-name:hc3}
 .hero-links{margin-top:1rem;font-size:.85rem}
 @keyframes hmarq{0%,100%{opacity:1}46%{opacity:1}47%{opacity:.55}48%{opacity:1}50%{opacity:.7}51%{opacity:1}}
@@ -68,25 +69,27 @@
 @keyframes hby{from{top:0}to{top:calc(100% - 7px)}}
 @media (prefers-reduced-motion: reduce){.hero *,.hero *::before,.hero *::after{animation:none!important}}
 @media (max-width:640px){.hero{grid-template-columns:1fr;text-align:left}.hero-caps{min-height:8.5rem}}
-@keyframes hs1{0%{opacity:1} 14.44%{opacity:1} 16.67%{opacity:0} 97.78%{opacity:0} 100%{opacity:1}}
-@keyframes hs2{0%{opacity:0} 16.67%{opacity:0} 18.89%{opacity:1} 31.11%{opacity:1} 33.33%{opacity:0} 100%{opacity:0}}
-@keyframes hs3{0%{opacity:0} 33.33%{opacity:0} 35.56%{opacity:1} 47.78%{opacity:1} 50.00%{opacity:0} 100%{opacity:0}}
-@keyframes hs4{0%{opacity:0} 50.00%{opacity:0} 52.22%{opacity:1} 73.33%{opacity:1} 75.56%{opacity:0} 100%{opacity:0}}
-@keyframes hs5{0%{opacity:0} 75.56%{opacity:0} 77.78%{opacity:1} 97.78%{opacity:1} 100%{opacity:0}}
-@keyframes hc1{0%{opacity:1} 47.22%{opacity:1} 50.00%{opacity:0} 97.22%{opacity:0} 100%{opacity:1}}
-@keyframes hc2{0%{opacity:0} 50.00%{opacity:0} 52.78%{opacity:1} 72.78%{opacity:1} 75.56%{opacity:0} 100%{opacity:0}}
-@keyframes hc3{0%{opacity:0} 75.56%{opacity:0} 78.33%{opacity:1} 97.22%{opacity:1} 100%{opacity:0}}
-@keyframes hl1{0%{opacity:1} 49.17%{opacity:1} 50.00%{opacity:0} 99.17%{opacity:0} 100%{opacity:1}}
-@keyframes hl2{0%{opacity:0} 50.00%{opacity:0} 50.83%{opacity:1} 74.72%{opacity:1} 75.56%{opacity:0} 100%{opacity:0}}
-@keyframes hl3{0%{opacity:0} 75.56%{opacity:0} 76.39%{opacity:1} 99.17%{opacity:1} 100%{opacity:0}}
-@keyframes hbar{0.00%{transform:translateY(0%)}56.94%{transform:translateY(0%)}57.22%{transform:translateY(100%)}61.94%{transform:translateY(100%)}62.22%{transform:translateY(200%)}66.94%{transform:translateY(200%)}67.22%{transform:translateY(300%)}100.00%{transform:translateY(300%)}}
-@keyframes hsel{0%{background:rgba(0,229,255,.25)}70.00%{background:rgba(0,229,255,.25)}70.83%{background:rgba(255,221,0,.85)}71.94%{background:rgba(0,229,255,.25)}72.78%{background:rgba(255,221,0,.85)}73.89%{background:rgba(255,221,0,.85)}100%{background:rgba(255,221,0,.85)}}
-@keyframes hflash{0%{opacity:0}74.72%{opacity:0}75.56%{opacity:1}78.33%{opacity:0}100%{opacity:0}}
-@keyframes hgone{0%{opacity:1}84.44%{opacity:1}85.00%{opacity:0}99.44%{opacity:0}100%{opacity:1}}
-@keyframes hready{0%{opacity:0}77.22%{opacity:0}78.33%{opacity:1}85.56%{opacity:1}86.67%{opacity:0}100%{opacity:0}}
-@keyframes hstick{0%{transform:rotate(0deg) scaleY(1)}55.56%{transform:rotate(0deg) scaleY(1)}56.39%{transform:rotate(0deg) scaleY(.8)}58.06%{transform:rotate(0deg) scaleY(.8)}58.89%{transform:rotate(0deg) scaleY(1)}60.56%{transform:rotate(0deg) scaleY(1)}61.39%{transform:rotate(0deg) scaleY(.8)}63.06%{transform:rotate(0deg) scaleY(.8)}63.89%{transform:rotate(0deg) scaleY(1)}65.56%{transform:rotate(0deg) scaleY(1)}66.39%{transform:rotate(0deg) scaleY(.8)}68.06%{transform:rotate(0deg) scaleY(.8)}68.89%{transform:rotate(0deg) scaleY(1)}100%{transform:rotate(0deg) scaleY(1)}}
-@keyframes hknob{0%{transform:translateY(0)}55.56%{transform:translateY(0)}56.39%{transform:translateY(6px)}58.06%{transform:translateY(6px)}58.89%{transform:translateY(0)}60.56%{transform:translateY(0)}61.39%{transform:translateY(6px)}63.06%{transform:translateY(6px)}63.89%{transform:translateY(0)}65.56%{transform:translateY(0)}66.39%{transform:translateY(6px)}68.06%{transform:translateY(6px)}68.89%{transform:translateY(0)}100%{transform:translateY(0)}}
-@keyframes hstart{0%{background:#333;box-shadow:0 0 0 2px #111}50.00%{background:#333;box-shadow:0 0 0 2px #111}50.28%{background:#ffdd00;box-shadow:0 0 0 2px #111,0 0 12px #ffdd00}70.00%{background:#ffdd00;box-shadow:0 0 0 2px #111,0 0 12px #ffdd00}70.56%{background:#fff;box-shadow:0 0 0 2px #111,0 0 18px #fff}73.89%{background:#fff;box-shadow:0 0 0 2px #111,0 0 18px #fff}74.44%{background:#333;box-shadow:0 0 0 2px #111}100%{background:#333;box-shadow:0 0 0 2px #111}}
+@keyframes hs1{0%{opacity:1} 8.42%{opacity:1} 10.53%{opacity:0} 97.89%{opacity:0} 100%{opacity:1}}
+@keyframes hs2{0%{opacity:0} 10.53%{opacity:0} 12.63%{opacity:1} 18.95%{opacity:1} 21.05%{opacity:0} 100%{opacity:0}}
+@keyframes hs3{0%{opacity:0} 21.05%{opacity:0} 23.16%{opacity:1} 29.47%{opacity:1} 31.58%{opacity:0} 100%{opacity:0}}
+@keyframes hs4{0%{opacity:0} 31.58%{opacity:0} 33.68%{opacity:1} 40.00%{opacity:1} 42.11%{opacity:0} 100%{opacity:0}}
+@keyframes hs5{0%{opacity:0} 42.11%{opacity:0} 44.21%{opacity:1} 50.53%{opacity:1} 52.63%{opacity:0} 100%{opacity:0}}
+@keyframes hs6{0%{opacity:0} 52.63%{opacity:0} 54.74%{opacity:1} 74.74%{opacity:1} 76.84%{opacity:0} 100%{opacity:0}}
+@keyframes hs7{0%{opacity:0} 76.84%{opacity:0} 78.95%{opacity:1} 97.89%{opacity:1} 100%{opacity:0}}
+@keyframes hc1{0%{opacity:1} 50.00%{opacity:1} 52.63%{opacity:0} 97.37%{opacity:0} 100%{opacity:1}}
+@keyframes hc2{0%{opacity:0} 52.63%{opacity:0} 55.26%{opacity:1} 74.21%{opacity:1} 76.84%{opacity:0} 100%{opacity:0}}
+@keyframes hc3{0%{opacity:0} 76.84%{opacity:0} 79.47%{opacity:1} 97.37%{opacity:1} 100%{opacity:0}}
+@keyframes hl1{0%{opacity:1} 51.84%{opacity:1} 52.63%{opacity:0} 99.21%{opacity:0} 100%{opacity:1}}
+@keyframes hl2{0%{opacity:0} 52.63%{opacity:0} 53.42%{opacity:1} 76.05%{opacity:1} 76.84%{opacity:0} 100%{opacity:0}}
+@keyframes hl3{0%{opacity:0} 76.84%{opacity:0} 77.63%{opacity:1} 99.21%{opacity:1} 100%{opacity:0}}
+@keyframes hbar{0%{transform:translateY(0)}59.21%{transform:translateY(0%)}59.47%{transform:translateY(100%)}63.95%{transform:translateY(100%)}64.21%{transform:translateY(200%)}68.68%{transform:translateY(200%)}68.95%{transform:translateY(300%)}100%{transform:translateY(300%)}}
+@keyframes hsel{0%{background:rgba(0,229,255,.25)}71.58%{background:rgba(0,229,255,.25)}72.37%{background:rgba(255,221,0,.85)}73.42%{background:rgba(0,229,255,.25)}74.21%{background:rgba(255,221,0,.85)}100%{background:rgba(255,221,0,.85)}}
+@keyframes hflash{0%{opacity:0}76.05%{opacity:0}76.84%{opacity:1}79.47%{opacity:0}100%{opacity:0}}
+@keyframes hgone{0%{opacity:1}85.26%{opacity:1}85.79%{opacity:0}99.47%{opacity:0}100%{opacity:1}}
+@keyframes hready{0%{opacity:0}78.42%{opacity:0}79.47%{opacity:1}86.32%{opacity:1}87.37%{opacity:0}100%{opacity:0}}
+@keyframes hstick{0%{transform:scaleY(1)}57.89%{transform:scaleY(1)}58.68%{transform:scaleY(.8)}60.26%{transform:scaleY(.8)}61.05%{transform:scaleY(1)}62.63%{transform:scaleY(1)}63.42%{transform:scaleY(.8)}65.00%{transform:scaleY(.8)}65.79%{transform:scaleY(1)}67.37%{transform:scaleY(1)}68.16%{transform:scaleY(.8)}69.74%{transform:scaleY(.8)}70.53%{transform:scaleY(1)}100%{transform:scaleY(1)}}
+@keyframes hknob{0%{transform:translateY(0)}57.89%{transform:translateY(0)}58.68%{transform:translateY(6px)}60.26%{transform:translateY(6px)}61.05%{transform:translateY(0)}62.63%{transform:translateY(0)}63.42%{transform:translateY(6px)}65.00%{transform:translateY(6px)}65.79%{transform:translateY(0)}67.37%{transform:translateY(0)}68.16%{transform:translateY(6px)}69.74%{transform:translateY(6px)}70.53%{transform:translateY(0)}100%{transform:translateY(0)}}
+@keyframes hstart{0%{background:#333;box-shadow:0 0 0 2px #111}52.63%{background:#333;box-shadow:0 0 0 2px #111}52.89%{background:#ffdd00;box-shadow:0 0 0 2px #111,0 0 12px #ffdd00}71.58%{background:#ffdd00;box-shadow:0 0 0 2px #111,0 0 12px #ffdd00}72.11%{background:#fff;box-shadow:0 0 0 2px #111,0 0 18px #fff}75.26%{background:#fff;box-shadow:0 0 0 2px #111,0 0 18px #fff}75.79%{background:#333;box-shadow:0 0 0 2px #111}100%{background:#333;box-shadow:0 0 0 2px #111}}
 </style>
 </head>
 <body>
@@ -127,11 +130,13 @@
 <div class="hero-marq">Ma<span>La</span></div>
 <div class="hero-bezel">
 <div class="hero-screen">
-<div class="hs s1"><img src="images/screenshot1.jpg" alt=""></div>
-<div class="hs s2"><img src="files/layouts/infernolab_mala_layout1.jpg" alt=""></div>
-<div class="hs s3"><img src="files/layouts/videoval2.jpg" alt=""></div>
-<div class="hs s4"><div class="hgl-head">ARCADE</div><div class="hgl-wrap"><span class="hgl-bar"></span><ul class="hgl"><li>1942</li><li>1943</li><li>Alien Syndrome</li><li>Arkanoid</li><li>Asteroids</li><li>Bubble Bobble</li><li>Centipede</li></ul></div><div class="hgl-foot">PRESS 1P START</div></div>
-<div class="hs s5"><div class="hg-score">1UP&nbsp;&nbsp;00450</div><div class="hg-bricks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="gone"></i><i class="gone"></i><i class="gone"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="gone"></i><i></i><i></i><i></i><i></i><i></i></div><div class="hg-area"><div class="hg-bx"><div class="hg-ball"></div></div></div><div class="hg-padw"><div class="hg-paddle"></div></div><div class="hg-ready">PLAYER 1</div></div>
+<div class="hs s1"><img src="files/layouts/aliendashboard.jpg" alt=""></div>
+<div class="hs s2"><img src="files/layouts/blue.jpg" alt=""></div>
+<div class="hs s3"><img src="files/layouts/invaders1.jpg" alt=""></div>
+<div class="hs s4 tall"><img src="files/layouts/3newdk_layouts2.jpg" alt=""></div>
+<div class="hs s5"><img src="files/layouts/fantasy1.jpg" alt=""></div>
+<div class="hs s6"><div class="hgl-head">ARCADE</div><div class="hgl-wrap"><span class="hgl-bar"></span><ul class="hgl"><li>1942</li><li>1943</li><li>Alien Syndrome</li><li>Arkanoid</li><li>Asteroids</li><li>Bubble Bobble</li><li>Centipede</li></ul></div><div class="hgl-foot">PRESS 1P START</div></div>
+<div class="hs s7"><div class="hg-score">1UP&nbsp;&nbsp;00450</div><div class="hg-bricks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="gone"></i><i class="gone"></i><i class="gone"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="gone"></i><i></i><i></i><i></i><i></i><i></i></div><div class="hg-area"><div class="hg-bx"><div class="hg-ball"></div></div></div><div class="hg-padw"><div class="hg-paddle"></div></div><div class="hg-ready">PLAYER 1</div></div>
 <div class="hflash"></div>
 </div>
 <div class="hero-lcd"><div class="l1">WELCOME TO MaLa<br>PICK A LAYOUT</div><div class="l2">GAME LIST<br>ARCADE</div><div class="l3">NOW PLAYING<br>ARKANOID</div></div>
