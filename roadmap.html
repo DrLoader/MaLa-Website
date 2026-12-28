@@ -4,7 +4,7 @@
 <body><header class="banner-header"><a href="index.html"><img src="images/banner2.png" alt="MaLa — Multi Emulator Front-End :: Arcade Cabinet Software" class="banner-img"></a></header><nav>
   <div class="nav-inner nav-row1"><a href="index.html">About</a><a href="story.html">Story</a><a href="download.html">Download</a><a href="getting-started.html">Getting Started</a><a href="screenshots.html">Screenshots</a><a href="hardware.html">Hardware</a><a href="multiscreen.html">Multi-Screen</a><a href="layouts.html">Layouts</a><a href="plugins.html">Plugins</a></div>
   <div class="nav-inner"><a href="presets.html">Emu Presets</a><a href="history.html">History</a><a href="wip.html">What&rsquo;s New</a><a href="roadmap.html" class="active">Roadmap</a><a href="docs.html">Support</a><a href="help/2.0/">Help</a><a href="usercabs.html">User Cabs</a><a href="links.html">Links</a><a href="http://forum.arcadecontrols.com/index.php/board,43.0.html" target="_blank">Forum</a></div>
-</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Note</div><p>Nothing on this page is promised. The big ones for MaLa 2.1 come first, then the others likely in 2.1, in rough order, which can change. The other ideas are in no particular order.</p></div><div class="sidebar-section">
+</nav><div class="wrapper"><aside class="sidebar"><div class="sidebar-section"><div class="sidebar-heading">Note</div><p>Nothing on this page is promised. The 2.1 lists have no set order, and the ideas for later versions are in no particular order.</p></div><div class="sidebar-section">
 <div class="sidebar-heading">Built With</div>
 <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank"><img src="images/delphi-logo.png" alt="Embarcadero Delphi" style="width:64px;height:64px;display:block;margin:0 auto .5rem"></a>
 <p style="text-align:center;font-size:.75rem">MaLa is built with <a href="https://www.embarcadero.com/products/delphi/starter" target="_blank">Embarcadero Delphi</a></p>
@@ -21,47 +21,66 @@
 <h2>Beyond 2.0</h2>
 <p>With a stable foundation in place, here is what could come next. These are plans and ideas, not promises.</p>
 <h3>The big ones for MaLa 2.1</h3>
+<p>These three are built and being tested, and will ship in MaLa 2.1.</p>
 <ul>
-<li><strong>More than one screen</strong> <span style="font-size:.7rem;color:var(--neon-g);border:1px solid var(--neon-g);padding:0 .35rem;margin-left:.2rem">IN PROGRESS</span><strong>.</strong> Choose what each screen does: a game screen for MaLa and your games, a setup screen for Options, and a marquee screen that changes with the game. Built and tested on three real screens; still to come are &ldquo;living marquees&rdquo;, short looping videos. MaLa remembers each monitor by its own identity, so the screens stay where you put them when Windows renumbers its displays. <a href="multiscreen.html">More on the Multi-Screen page &rarr;</a></li>
-<li><strong>Multiple languages</strong> <span style="font-size:.7rem;color:var(--neon-g);border:1px solid var(--neon-g);padding:0 .35rem;margin-left:.2rem">IN PROGRESS</span><strong>.</strong> Spanish first, then Italian, with others if there is demand. You can change the wording yourself, and help checking translations is welcome.</li>
-<li><strong>Finding missing pictures.</strong> MaLa lists the MAME games that have no snap, marquee or other picture, and ADB-Tools from <a href="https://adb.arcadeitalia.net" target="_blank">Arcade Database</a>, by motoschifo, downloads the ones you need. <a href="https://forum.arcadecontrols.com/index.php/topic,182020.0.html" target="_blank">See the chat on the BYOAC forum &rarr;</a></li>
+<li><strong>More than one screen</strong> <span style="font-size:.7rem;color:var(--neon-g);border:1px solid var(--neon-g);padding:0 .35rem;margin-left:.2rem">BUILT &middot; IN TESTING</span><strong>.</strong> Choose what each screen does: a game screen for MaLa and your games, a setup screen for Options, and a marquee screen that changes with the game. &ldquo;Living marquees&rdquo;, short looping videos made for the marquee, can play there too. Tested on three real screens. MaLa remembers each monitor by its own identity, so the screens stay where you put them when Windows renumbers its displays. <a href="multiscreen.html">More on the Multi-Screen page &rarr;</a></li>
+<li><strong>Multiple languages</strong> <span style="font-size:.7rem;color:var(--neon-g);border:1px solid var(--neon-g);padding:0 .35rem;margin-left:.2rem">BUILT &middot; IN TESTING</span><strong>.</strong> MaLa, Options included, in Spanish, Italian, German and Portuguese (Brazil), with others if there is demand. A speaker of each language is checking the wording. You can change the wording yourself.</li>
+<li><strong>Finding missing pictures</strong> <span style="font-size:.7rem;color:var(--neon-g);border:1px solid var(--neon-g);padding:0 .35rem;margin-left:.2rem">BUILT &middot; IN TESTING</span><strong>.</strong> MaLa lists the MAME games that have no snap, marquee, video or other picture and saves the list, and ADB-Tools from <a href="https://adb.arcadeitalia.net" target="_blank">Arcade Database</a>, by motoschifo, downloads the ones you need. In a later version, MaLa could fetch them from Arcade Database itself when the PC is online. <a href="https://forum.arcadecontrols.com/index.php/topic,182020.0.html" target="_blank">See the chat on the BYOAC forum &rarr;</a></li>
 </ul>
-<h3>Also likely in 2.1, in rough order</h3>
-<ol>
-<li>A &ldquo;no starting screen&rdquo; option.</li>
-<li>Options that fits short screens.</li>
-<li>A &ldquo;Send report&rdquo; button that zips up your logs.</li>
+<h3>Also planned for 2.1, in no particular order</h3>
+<ul>
 <li>Auto-quit for games left idle.</li>
-<li>Multiple emulators in one game list.</li>
 <li>Better Stream Deck support, building on MaLa Control, which is already in 2.0 &mdash; see below.</li>
-<li>Several MAME versions side by side.</li>
 <li>Running without MAME.</li>
-</ol>
-<h3>Other ideas</h3>
+<li>Showing pictures that have the wrong file type, such as a PNG named <code>.jpg</code>.</li>
+<li>When a game fails to start, the log says why.</li>
+<li>The joystick Exit button closes the Info window.</li>
+<li>History.dat display fixes.</li>
+<li>A warning when MaLa is run from inside the zip, where its settings are not kept.</li>
+<li>What&rsquo;s New stays away once you have pressed OK.</li>
+<li>A mistyped number in <code>mala.ini</code> no longer stops MaLa starting.</li>
+<li>Safer saving, and safer recovery of a damaged emulator list.</li>
+<li>Easier moves from an older MaLa folder: plugin and tool settings that still point at the old folder are found, and an autostart that is already set up is respected.</li>
+<li>MaLa Control fixes.</li>
+</ul>
+<h3>Ideas for later versions</h3>
 <p>These are in no particular order.</p>
 <h3>Hardware and control</h3>
 <ul>
 <li><strong>USB character LCD support.</strong> Built-in support for USB character LCD displays.</li>
 <li><strong>Cocktail screen rotation.</strong></li>
+<li><strong>Closing an emulator</strong> that ignores its normal close key.</li>
+<li><strong>Key combinations</strong> as inputs.</li>
 </ul>
 <h3>Games and game lists</h3>
 <ul>
-<li><strong>Portable game lists</strong> that survive a move to another folder or drive.</li>
+<li><strong>A &ldquo;no starting screen&rdquo; option.</strong></li>
+<li><strong>Multiple emulators in one game list,</strong> each with its own logo.</li>
+<li><strong>Several MAME versions side by side.</strong></li>
 <li><strong>Game name, ROM name, or both,</strong> and a clone fallback when a parent ROM is missing.</li>
+<li><strong>Parents-only lists</strong> with the clones in a sub-menu.</li>
+<li><strong>Sorting a list</strong> by year, or in your own order.</li>
 <li><strong>Print or export</strong> a game list.</li>
-<li><strong>Hide lists from MaLa&rsquo;s own menu,</strong> behind an admin input.</li>
 <li><strong>Wrap-around scrolling</strong> in game lists.</li>
 <li><strong>Searching from the joystick.</strong></li>
 <li><strong>Games that start through a launcher.</strong></li>
-<li><strong>Playlists,</strong> horizontal game lists and a windowed mode.</li>
+<li><strong>Playlists.</strong></li>
+<li><strong>Attract mode</strong> that cycles through chosen lists.</li>
+<li><strong>A &ldquo;Send report&rdquo; button</strong> that zips up your logs.</li>
+<li><strong>Options that fits short screens.</strong></li>
+<li><strong>MaLa fetching missing pictures</strong> from Arcade Database itself.</li>
 </ul>
 <h3>Layouts</h3>
 <ul>
 <li>Animation, transparency, auto-scaling and background video in layouts.</li>
+<li>Text or pictures on top of video.</li>
 <li>Hi-score display and more game information on screen.</li>
 <li>Word wrap in layout text.</li>
-<li>Showing pictures that have the wrong file type.</li>
+<li>Fixed-size layouts centred on the screen.</li>
+<li>The snap when a game has no video.</li>
+<li>More preview video types (WMV, FLV).</li>
 </ul>
+
 <h3>Linux and the Raspberry Pi</h3>
 <div class="info-box" style="border-color:rgba(0,229,255,.3);background:rgba(0,229,255,.04)">
 A Linux version of MaLa is unlikely, as there are already many good projects doing that job. But a Raspberry Pi could work beside MaLa, for example to run a marquee screen, a setup screen or a control panel. Nothing is planned yet. <strong>If you have an idea, please tell me.</strong>
