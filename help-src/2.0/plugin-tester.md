@@ -4,6 +4,8 @@ order: 56
 
 The MaLa Plugin Tester (`MaLaPluginTester.exe`, in the MaLa folder) is for plugin authors. It loads MaLa plugins (`.mplugin` files) and sends them the same events MaLa would, such as game started or game list changed. It does this **without MaLa running**, and logs what the plugin did.
 
+![The Plugin Tester: plugins and events on the left, the game details in the middle, the log below](plugin-tester.png)
+
 ## Getting started {#start}
 
 1. Add a plugin, or put it in the `plugins` folder beside the program. Plugins in that folder load by themselves.

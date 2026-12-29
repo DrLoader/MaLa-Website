@@ -11,6 +11,8 @@ MaLa Control is two small programs that send commands to a **running** MaLa. The
 
 Both are in the MaLa folder, next to `MaLa.exe`.
 
+![MaLa Control's window of buttons](mala-control.png)
+
 ## Getting started {#start}
 
 1. Start MaLa first.

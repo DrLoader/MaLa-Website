@@ -6,6 +6,8 @@ MalaAttractLED (`MalaAttractLED.exe`, in the MaLa folder) designs the light show
 
 > NOTE: MalaAttractLED is new in MaLa 2.0. A full guide is coming soon.
 
+![MalaAttractLED: the panel's lights in the middle, the frames below and the animate tools on the right](attract-led.png)
+
 ## Before you start {#start}
 
 - Close MaLa first: MalaAttractLED won't open or save MaLa's LED files while MaLa is running.

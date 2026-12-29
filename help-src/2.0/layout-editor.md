@@ -6,6 +6,8 @@ The Layout Editor (`MalaLayout.exe`, in the MaLa folder) makes and changes MaLa'
 
 > NOTE: The Layout Editor has been redesigned for MaLa 2.0. A full guide to the new version is coming soon.
 
+![The Layout Editor: objects on the left, the layout in the middle, settings on the right](layout-editor.png)
+
 ## Before you start {#start}
 
 - Close MaLa first: the Layout Editor won't change layouts while MaLa is running. Start MaLa again afterwards to see your changes.
